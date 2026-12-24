@@ -1,0 +1,1822 @@
+# This file is distributed under the GPL-2.0-or-later license.
+msgid ""
+msgstr ""
+"Project-Id-Version: cpKamra Restore\n"
+"Language: sl_SI\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: cpkamra-restore\n"
+"Plural-Forms: nplurals=4; plural=(n%100==1 ? 0 : n%100==2 ? 1 : n%100==3 || n%100==4 ? 2 : 3);\n"
+
+#. Plugin Name of the plugin
+#: cpkamra-restore.php
+msgid "cpKamra Restore"
+msgstr "cpKamra obnovitev"
+
+#. Description of the plugin
+#: cpkamra-restore.php
+msgid "Restores this site from the backups that your hosting provider makes with cpKamra on its cPanel server."
+msgstr "Obnovi to spletišče iz varnostnih kopij, ki jih tvoj ponudnik gostovanja ustvarja s cpKamra na svojem strežniku cPanel."
+
+#: includes/Admin/Admin.php includes/Admin/DashboardWidget.php
+#: includes/Admin/SiteHealth.php includes/Admin/StatusPage.php
+msgid "cpKamra status"
+msgstr "Stanje cpKamra"
+
+#: includes/Admin/Admin.php
+msgid "Status"
+msgstr "Stanje"
+
+#: includes/Admin/Admin.php
+msgid "Restore from a backup"
+msgstr "Obnovitev iz varnostne kopije"
+
+#: includes/Admin/Admin.php includes/Admin/ChooserView.php
+#: includes/Admin/RestorePage.php includes/Admin/RestoreText.php
+msgid "Restore"
+msgstr "Obnovitev"
+
+#: includes/Admin/Admin.php includes/Admin/SettingsPage.php
+msgid "cpKamra settings"
+msgstr "Nastavitve cpKamra"
+
+#: includes/Admin/Admin.php
+msgid "Settings"
+msgstr "Nastavitve"
+
+#: includes/Admin/BackupBox.php
+msgid "Your hosting provider has not turned on starting backups for this account."
+msgstr "Tvoj ponudnik gostovanja za ta račun ni vklopil zaganjanja varnostnega kopiranja."
+
+#: includes/Admin/BackupBox.php
+msgid "A backup of this account is running."
+msgstr "Varnostno kopiranje tega računa poteka."
+
+#: includes/Admin/BackupBox.php
+msgid "A backup of this account waits for its turn."
+msgstr "Varnostno kopiranje tega računa je v čakalni vrsti."
+
+#: includes/Admin/BackupBox.php includes/Admin/JobView.php
+msgid "Refresh"
+msgstr "Osveži stran"
+
+#: includes/Admin/BackupBox.php
+msgid "Back up now"
+msgstr "Varnostno kopiraj zdaj"
+
+#. translators: 1: number of backups left, 2: number of backups a day
+#: includes/Admin/BackupBox.php
+#, php-format
+msgid "Saves the whole account, not only this site. Left in 24 hours: %1$d of %2$d."
+msgstr "Shrani celoten račun, ne samo tega spletišča. V 24 urah še na voljo: %1$d od %2$d."
+
+#: includes/Admin/BackupBox.php
+msgid "No backup can be started now."
+msgstr "Trenutno ni mogoče zagnati varnostnega kopiranja."
+
+#. translators: %s: date and time
+#: includes/Admin/BackupBox.php
+#, php-format
+msgid "The next backup can be started from %s."
+msgstr "Naslednje varnostno kopiranje bo mogoče zagnati od: %s."
+
+#: includes/Admin/Checks.php
+msgid "Changes to files"
+msgstr "Spreminjanje datotek"
+
+#: includes/Admin/Checks.php
+msgid "WordPress allows plugins to change files."
+msgstr "WordPress vtičnikom dovoli spreminjanje datotek."
+
+#: includes/Admin/Checks.php
+msgid "WordPress does not allow plugins to change files here (DISALLOW_FILE_MODS in wp-config.php, or another plugin). A restore writes files, so it is not offered."
+msgstr "WordPress tukaj vtičnikom ne dovoli spreminjanja datotek (DISALLOW_FILE_MODS v wp-config.php ali drug vtičnik). Obnovitev zapisuje datoteke, zato ni na voljo."
+
+#: includes/Admin/Checks.php
+msgid "cpKamra on this server"
+msgstr "cpKamra na tem strežniku"
+
+#: includes/Admin/Checks.php
+msgid "Checked once PHP can ask it."
+msgstr "Preveri se, ko bo PHP lahko poslal vprašanje."
+
+#: includes/Admin/Checks.php
+msgid "Found."
+msgstr "Najdeno."
+
+#: includes/Admin/Checks.php
+msgid "PHP functions"
+msgstr "Funkcije PHP"
+
+#: includes/Admin/Checks.php
+msgid "PHP can open the connection."
+msgstr "PHP lahko odpre povezavo."
+
+#: includes/Admin/Checks.php
+msgid "User of PHP"
+msgstr "Uporabnik PHP"
+
+#: includes/Admin/Checks.php
+msgid "PHP runs as the owner of the files of this site."
+msgstr "PHP teče kot lastnik datotek tega spletišča."
+
+#: includes/Admin/Checks.php
+msgid "Answer of cpKamra"
+msgstr "Odgovor cpKamra"
+
+#: includes/Admin/Checks.php
+msgid "Turned on for this account"
+msgstr "Vklopljeno za ta račun"
+
+#: includes/Admin/Checks.php
+msgid "Checked once the connection is possible."
+msgstr "Preveri se, ko bo povezava mogoča."
+
+#: includes/Admin/Checks.php
+msgid "Checked once cpKamra answers."
+msgstr "Preveri se, ko cpKamra odgovori."
+
+#. translators: 1: what is wrong, 2: the message of cpKamra
+#: includes/Admin/Checks.php
+#, php-format
+msgid "%1$s It says: %2$s"
+msgstr "%1$s Sporočilo cpKamra: %2$s"
+
+#: includes/Admin/Checks.php
+msgid "cpKamra answers."
+msgstr "cpKamra odgovarja."
+
+#: includes/Admin/Checks.php
+msgid "Restoring from WordPress is turned on."
+msgstr "Obnovitev iz WordPressa je vklopljena."
+
+#: includes/Admin/Checks.php
+msgid "Restoring from WordPress is not turned on."
+msgstr "Obnovitev iz WordPressa ni vklopljena."
+
+#: includes/Admin/Checks.php includes/Admin/ChooserView.php
+msgid "Folders of the site"
+msgstr "Mape spletišča"
+
+#. translators: 1: comma-separated folders, 2: the home directory of the account
+#: includes/Admin/Checks.php
+#, php-format
+msgid "Not below the home directory of the account (%2$s), so cpKamra cannot restore them: %1$s"
+msgstr "Niso pod domačo mapo računa (%2$s), zato jih cpKamra ne more obnoviti: %1$s"
+
+#. translators: 1: comma-separated folders of the site, 2: comma-separated folders elsewhere
+#: includes/Admin/Checks.php
+#, php-format
+msgid "%1$s. WordPress also uses folders elsewhere, which a restore leaves as they are: %2$s"
+msgstr "%1$s. WordPress uporablja tudi mape drugje; obnovitev jih pusti, kot so: %2$s"
+
+#: includes/Admin/ChooserView.php
+msgid "← Restore the whole site from this backup instead"
+msgstr "← Namesto tega obnovi celotno spletišče iz te varnostne kopije"
+
+#: includes/Admin/ChooserView.php
+msgid "Choose what to restore"
+msgstr "Izberi, kaj želiš obnoviti"
+
+#: includes/Admin/ChooserView.php
+msgid "Folder:"
+msgstr "Mapa:"
+
+#: includes/Admin/ChooserView.php
+msgid "There is nothing to show in this folder."
+msgstr "V tej mapi ni ničesar za prikaz."
+
+#: includes/Admin/ChooserView.php
+msgid "Name"
+msgstr "Ime"
+
+#: includes/Admin/ChooserView.php includes/Admin/PointView.php
+#: includes/Admin/PointsTable.php
+msgid "Size"
+msgstr "Velikost"
+
+#: includes/Admin/ChooserView.php
+msgid "Last changed"
+msgstr "Zadnja sprememba"
+
+#: includes/Admin/ChooserView.php includes/Admin/RestoreText.php
+msgid "Download"
+msgstr "Prenos"
+
+#. translators: %s: name of a file or folder
+#: includes/Admin/ChooserView.php
+#, php-format
+msgid "Restore %s"
+msgstr "Obnovi %s"
+
+#. translators: %s: name of a folder
+#: includes/Admin/ChooserView.php
+#, php-format
+msgid "Open the folder %s"
+msgstr "Odpri mapo %s"
+
+#: includes/Admin/ChooserView.php
+msgid "(a link)"
+msgstr "(povezava)"
+
+#. translators: %s: name of a file or folder
+#: includes/Admin/ChooserView.php
+msgctxt "verb"
+msgid "Download"
+msgstr "Prenesi"
+
+#: includes/Admin/ChooserView.php
+#, php-format
+msgid "Download %s"
+msgstr "Prenesi %s"
+
+#: includes/Admin/ChooserView.php
+msgid "← Previous page"
+msgstr "← Prejšnja stran"
+
+#. translators: 1: number of this page, 2: number of pages, 3: number of files and folders
+#: includes/Admin/ChooserView.php
+#, php-format
+msgid "Page %1$s of %2$s (%3$s files and folders)"
+msgstr "Stran %1$s od %2$s (datoteke in mape: %3$s)"
+
+#: includes/Admin/ChooserView.php
+msgid "Next page →"
+msgstr "Naslednja stran →"
+
+#: includes/Admin/ChooserView.php
+msgid "Restore the chosen files and folders"
+msgstr "Obnovi izbrane datoteke in mape"
+
+#: includes/Admin/ChooserView.php
+msgid "Tick files and folders above. The choice stays while you open other folders."
+msgstr "Zgoraj označi datoteke in mape. Izbira se ohrani, ko odpiraš druge mape."
+
+#: includes/Admin/ChooserView.php
+msgid "Chosen so far:"
+msgstr "Izbrano do zdaj:"
+
+#. translators: %s: path of a file or folder
+#: includes/Admin/ChooserView.php
+msgid "Remove"
+msgstr "Odstrani"
+
+#: includes/Admin/ChooserView.php
+#, php-format
+msgid "Remove %s from the choice"
+msgstr "Odstrani %s iz izbire"
+
+#. translators: %s: date and time
+#: includes/Admin/ChooserView.php
+#, php-format
+msgid "The chosen files are overwritten. A chosen folder becomes what it was on %s: what was changed or added in it since then is lost. The database stays as it is."
+msgstr "Izbrane datoteke se prepišejo. Izbrana mapa bo spet takšna, kot je bila v času varnostne kopije (%s): kar je bilo v njej od takrat spremenjeno ali dodano, se izgubi. Baza podatkov ostane, kot je."
+
+#: includes/Admin/ChooserView.php
+msgid "I understand that the present content of these files and folders will be overwritten."
+msgstr "Razumem, da se bo trenutna vsebina teh datotek in map prepisala."
+
+#: includes/Admin/DashboardWidget.php includes/Admin/SiteHealth.php
+msgid "cpKamra backups"
+msgstr "Varnostne kopije cpKamra"
+
+#: includes/Admin/DashboardWidget.php includes/Admin/StatusPage.php
+msgid "Last backup of the account:"
+msgstr "Zadnja varnostna kopija računa:"
+
+#: includes/Admin/DownloadAction.php
+msgid "Download the file"
+msgstr "Prenesi datoteko"
+
+#: includes/Admin/DownloadAction.php
+msgid "You are not allowed to do this."
+msgstr "Za to nimaš dovoljenja."
+
+#: includes/Admin/DownloadAction.php
+msgid "The file cannot be sent: another plugin has already sent something to the browser."
+msgstr "Datoteke ni mogoče poslati: drug vtičnik je brskalniku že nekaj poslal."
+
+#: includes/Admin/JobView.php includes/Admin/Labels.php
+msgid "cpKamra does not answer at the moment"
+msgstr "cpKamra trenutno ne odgovarja"
+
+#: includes/Admin/JobView.php
+msgid "It may be restarting. A restore goes on without this page."
+msgstr "Morda se prav zdaj znova zaganja. Obnovitev se nadaljuje tudi brez te strani."
+
+#: includes/Admin/JobView.php includes/Admin/PointView.php
+#: includes/Admin/RestorePage.php
+msgid "← All backups"
+msgstr "← Vse varnostne kopije"
+
+#: includes/Admin/JobView.php
+msgid "You can leave this page: the server does the restore. Visitors see a maintenance page while the site is being changed. If your login ends, log in again and this page shows the result. The backup screen in cPanel shows it too."
+msgstr "To stran lahko zapustiš: obnovitev izvaja strežnik. Obiskovalci med spreminjanjem spletišča vidijo stran o vzdrževanju. Če tvoja prijava poteče, se znova prijavi in ta stran bo pokazala rezultat. Pokaže ga tudi stran z varnostnimi kopijami v cPanelu."
+
+#: includes/Admin/JobView.php
+msgid "Cancel"
+msgstr "Prekliči"
+
+#: includes/Admin/JobView.php
+msgid "What it did before that:"
+msgstr "Kaj je bilo narejeno pred tem:"
+
+#: includes/Admin/JobView.php
+msgid "PHP does not let this plugin clear its cache of compiled files here. If the site goes on with old code, ask your hosting provider to reload PHP."
+msgstr "PHP temu vtičniku tukaj ne dovoli izprazniti predpomnilnika prevedenih datotek. Če spletišče še naprej teče s staro kodo, prosi svojega ponudnika gostovanja, naj znova naloži PHP."
+
+#: includes/Admin/JobView.php
+msgid "Look at the site now. A page cache (a caching plugin, the web server or a CDN) may still show old pages: clear it if you use one."
+msgstr "Zdaj si oglej spletišče. Predpomnilnik strani (vtičnik za predpomnjenje, spletni strežnik ali CDN) lahko še prikazuje stare strani: če ga uporabljaš, ga izprazni."
+
+#: includes/Admin/JobView.php
+msgid "Open the site"
+msgstr "Odpri spletišče"
+
+#: includes/Admin/JobView.php
+msgid "You can start the restore again, or ask your hosting provider for help. The backup screen in cPanel shows this restore too."
+msgstr "Obnovitev lahko znova zaženeš ali prosiš za pomoč svojega ponudnika gostovanja. To obnovitev pokaže tudi stran z varnostnimi kopijami v cPanelu."
+
+#: includes/Admin/JobView.php
+msgid "The file stays on the server for some days and counts against your disk quota until it is deleted."
+msgstr "Datoteka ostane na strežniku nekaj dni in se do izbrisa šteje v tvojo diskovno kvoto."
+
+#: includes/Admin/Labels.php
+msgid "There is no cpKamra on this server"
+msgstr "Na tem strežniku ni cpKamra"
+
+#: includes/Admin/Labels.php
+msgid "PHP cannot ask cpKamra on this server"
+msgstr "PHP na tem strežniku ne more vprašati cpKamra"
+
+#: includes/Admin/Labels.php includes/Admin/SettingsPage.php
+msgid "Your hosting provider has not turned this on for this account"
+msgstr "Tvoj ponudnik gostovanja tega za ta račun ni vklopil"
+
+#: includes/Admin/Labels.php
+msgid "cpKamra is ready on this account"
+msgstr "cpKamra je za ta račun pripravljen"
+
+#: includes/Admin/Labels.php
+msgid "This plugin works on cPanel servers where the hosting provider runs cpKamra. Nothing is wrong with your site; without cpKamra the plugin has nothing to do and can be removed."
+msgstr "Ta vtičnik deluje na strežnikih cPanel, na katerih ponudnik gostovanja uporablja cpKamra. S tvojim spletiščem ni nič narobe; brez cpKamra vtičnik nima kaj početi in ga lahko odstraniš."
+
+#: includes/Admin/Labels.php
+msgid "It may be restarting. Your site is not affected; look again in a few minutes."
+msgstr "Morda se prav zdaj znova zaganja. Na tvoje spletišče to ne vpliva; poglej znova čez nekaj minut."
+
+#: includes/Admin/Labels.php
+msgid "cpKamra runs on this server, but restoring from WordPress is not turned on for this account. Your site is not affected."
+msgstr "cpKamra teče na tem strežniku, vendar obnovitev iz WordPressa za ta račun ni vklopljena. Na tvoje spletišče to ne vpliva."
+
+#: includes/Admin/Labels.php
+msgid "The backups of this account are made by your hosting provider with cpKamra."
+msgstr "Varnostne kopije tega računa ustvarja tvoj ponudnik gostovanja s cpKamra."
+
+#: includes/Admin/Labels.php
+msgid "Does this server run cpKamra 1.3 or later? If it does, please make its socket available to the PHP of this account."
+msgstr "Ali na tem strežniku teče cpKamra 1.3 ali novejši? Če teče, prosim, omogočite dostop do njegove vtičnice (socket) za PHP tega računa."
+
+#: includes/Admin/Labels.php
+msgid "Please allow the PHP functions stream_socket_client and stream_select for this site (disable_functions in the PHP settings)."
+msgstr "Prosim, dovolite funkciji PHP stream_socket_client in stream_select za to spletišče (disable_functions v nastavitvah PHP)."
+
+#: includes/Admin/Labels.php
+msgid "Please let the PHP of this site run as the user of the cPanel account, for example with PHP-FPM, LSAPI or suPHP."
+msgstr "Prosim, nastavite, da PHP tega spletišča teče kot uporabnik računa cPanel, na primer s PHP-FPM, LSAPI ali suPHP."
+
+#: includes/Admin/Labels.php
+msgid "If this does not change: please check whether the cpKamra service (cpkamrad) runs on this server, and its log."
+msgstr "Če se to ne spremeni: prosim, preverite, ali storitev cpKamra (cpkamrad) teče na tem strežniku, in njen dnevnik."
+
+#. translators: 1: name of a setting, 2: name of a cPanel feature
+#: includes/Admin/Labels.php
+#, php-format
+msgid "Please turn on restoring from WordPress in cpKamra (the setting %1$s of the server), and check that this account may use cpKamra (the feature %2$s in the Feature Manager of WHM). It needs cpKamra 1.3 or later."
+msgstr "Prosim, v cpKamra vklopite obnovitev iz WordPressa (nastavitev strežnika %1$s) in preverite, ali sme ta račun uporabljati cpKamra (funkcija %2$s v Feature Managerju v WHM). Potreben je cpKamra 1.3 ali novejši."
+
+#: includes/Admin/Labels.php
+msgid "The socket of cpKamra is not on this server, or PHP cannot see it."
+msgstr "Vtičnice (socket) cpKamra ni na tem strežniku ali pa je PHP ne vidi."
+
+#: includes/Admin/Labels.php
+msgid "The PHP function stream_socket_client or stream_select is disabled."
+msgstr "Funkcija PHP stream_socket_client ali stream_select je onemogočena."
+
+#: includes/Admin/Labels.php
+msgid "PHP runs as another user than the owner of the files of this site. cpKamra recognizes the account by that user, so the plugin does not ask it."
+msgstr "PHP teče kot drug uporabnik in ne kot lastnik datotek tega spletišča. cpKamra po tem uporabniku prepozna račun, zato ga vtičnik ne vpraša."
+
+#: includes/Admin/Labels.php
+msgid "PHP runs as root here. The plugin does not ask cpKamra then: it must act as the account only."
+msgstr "PHP tukaj teče kot root. Vtičnik takrat ne vpraša cpKamra: delovati sme samo v imenu računa."
+
+#: includes/Admin/Labels.php
+msgid "PHP cannot tell which user it runs as, so the plugin does not ask cpKamra."
+msgstr "PHP ne more ugotoviti, kot kateri uporabnik teče, zato vtičnik ne vpraša cpKamra."
+
+#: includes/Admin/Labels.php
+msgid "cpKamra does not accept connections."
+msgstr "cpKamra ne sprejema povezav."
+
+#: includes/Admin/Labels.php
+msgid "cpKamra did not answer in time."
+msgstr "cpKamra ni pravočasno odgovoril."
+
+#: includes/Admin/Labels.php
+msgid "cpKamra answered with an error."
+msgstr "cpKamra je odgovoril z napako."
+
+#: includes/Admin/Labels.php
+msgid "The file is no longer there: a download is deleted after some days."
+msgstr "Datoteke ni več: prenos se po nekaj dneh izbriše."
+
+#: includes/Admin/Labels.php
+msgid "cpKamra gave an answer that this plugin does not understand."
+msgstr "cpKamra je dal odgovor, ki ga ta vtičnik ne razume."
+
+#. translators: %s: a message of cpKamra
+#: includes/Admin/Labels.php
+#, php-format
+msgid "cpKamra says: %s"
+msgstr "Sporočilo cpKamra: %s"
+
+#: includes/Admin/Labels.php
+msgid "None yet"
+msgstr "Je še ni"
+
+#. translators: %s: when, e.g. "5 hours ago (December 24, 2026 2:00 am)"
+#: includes/Admin/Labels.php
+#, php-format
+msgid "%s: it failed"
+msgstr "%s: neuspešno"
+
+#. translators: 1, 2: when, e.g. "5 hours ago (December 24, 2026 2:00 am)"
+#: includes/Admin/Labels.php
+#, php-format
+msgid "%1$s: it failed. The one before: %2$s"
+msgstr "%1$s: neuspešno. Prejšnja: %2$s"
+
+#. translators: %s: when, e.g. "5 hours ago (December 24, 2026 2:00 am)"
+#: includes/Admin/Labels.php
+#, php-format
+msgid "%s: some parts of the account could not be saved"
+msgstr "%s: nekaterih delov računa ni bilo mogoče shraniti"
+
+#. translators: %s: time span, e.g. "5 hours"
+#: includes/Admin/Labels.php
+#, php-format
+msgid "%s ago"
+msgstr "Starost: %s"
+
+#. translators: 1: time span, e.g. "5 hours", 2: date and time
+#: includes/Admin/Labels.php
+#, php-format
+msgid "%1$s ago (%2$s)"
+msgstr "%2$s (čas od takrat: %1$s)"
+
+#: includes/Admin/PointView.php
+msgid "WordPress does not allow plugins to change files here (DISALLOW_FILE_MODS in wp-config.php, or another plugin). A restore writes files, so it is not offered. You can look into the backups and download from them."
+msgstr "WordPress tukaj vtičnikom ne dovoli spreminjanja datotek (DISALLOW_FILE_MODS v wp-config.php ali drug vtičnik). Obnovitev zapisuje datoteke, zato ni na voljo. Varnostne kopije lahko pregledaš in iz njih prenašaš."
+
+#: includes/Admin/PointView.php includes/Restore/Order.php
+msgid "cpKamra does not offer this for this site."
+msgstr "cpKamra tega za to spletišče ne ponuja."
+
+#. translators: %s: date and time of a backup
+#: includes/Admin/PointView.php
+#, php-format
+msgid "Backup of %s"
+msgstr "Varnostna kopija: %s"
+
+#: includes/Admin/PointView.php
+msgid "Restore the site"
+msgstr "Obnovi spletišče"
+
+#: includes/Admin/PointView.php
+msgid "Or only a part of it"
+msgstr "Ali samo del"
+
+#: includes/Admin/PointView.php
+msgid "Look into the backup"
+msgstr "Poglej v varnostno kopijo"
+
+#: includes/Admin/PointView.php includes/Admin/PointsTable.php
+msgid "What it holds"
+msgstr "Vsebina"
+
+#. translators: %s: date and time
+#: includes/Admin/PointView.php
+msgid "Files"
+msgstr "Datoteke"
+
+#: includes/Admin/PointView.php
+#, php-format
+msgid "Saved on %s: the backups after it found no change in them, or no longer have them."
+msgstr "Shranjeno: %s. Poznejše varnostne kopije v njih niso našle sprememb ali pa jih nimajo več."
+
+#. translators: 1: WordPress version of the backup, 2: WordPress version of the site
+#: includes/Admin/PointView.php
+#, php-format
+msgid "%1$s (the site has %2$s now)"
+msgstr "%1$s (spletišče ima zdaj %2$s)"
+
+#. translators: %s: WordPress version
+#: includes/Admin/PointView.php
+#, php-format
+msgid "%s, as the site has now"
+msgstr "%s, enako kot zdaj na spletišču"
+
+#: includes/Admin/PointView.php includes/Admin/PointsTable.php
+#: includes/Admin/StatusPage.php
+msgid "Note"
+msgstr "Opomba"
+
+#: includes/Admin/PointView.php
+msgid "Everything"
+msgstr "Vse"
+
+#: includes/Admin/PointView.php
+msgid "The files and the database: the site as it was."
+msgstr "Datoteke in baza podatkov: spletišče, kakršno je bilo."
+
+#: includes/Admin/PointView.php
+msgid "Only the database"
+msgstr "Samo baza podatkov"
+
+#: includes/Admin/PointView.php
+msgid "Posts, pages, comments, orders, users and settings. The files stay."
+msgstr "Prispevki, strani, komentarji, naročila, uporabniki in nastavitve. Datoteke ostanejo."
+
+#: includes/Admin/PointView.php
+msgid "Only the files"
+msgstr "Samo datoteke"
+
+#: includes/Admin/PointView.php
+msgid "WordPress, plugins, themes and uploads. The database stays."
+msgstr "WordPress, vtičniki, teme in naložene datoteke. Baza podatkov ostane."
+
+#: includes/Admin/PointView.php
+msgid "What to restore"
+msgstr "Kaj obnoviti"
+
+#. translators: %s: date and time of a backup
+#: includes/Admin/PointView.php
+#, php-format
+msgid "This overwrites the site. What was changed or added after %s is lost: posts, comments, orders, users, uploads, updates."
+msgstr "To prepiše spletišče. Kar je bilo spremenjeno ali dodano po varnostni kopiji (%s), se izgubi: prispevki, komentarji, naročila, uporabniki, naložene datoteke, posodobitve."
+
+#: includes/Admin/PointView.php
+msgid "Visitors see a maintenance page while the site is being changed."
+msgstr "Obiskovalci med spreminjanjem spletišča vidijo stran o vzdrževanju."
+
+#: includes/Admin/PointView.php
+msgid "Restoring the database ends your login. Log in again with the password you had at the time of the backup."
+msgstr "Obnovitev baze podatkov konča tvojo prijavo. Znova se prijavi z geslom, ki je veljalo v času varnostne kopije."
+
+#: includes/Admin/PointView.php
+msgid "These stay as they are: wp-config.php, this plugin, and what your hosting provider leaves out of the backups."
+msgstr "Nespremenjeno ostane: wp-config.php, ta vtičnik in kar tvoj ponudnik gostovanja izpusti iz varnostnih kopij."
+
+#: includes/Admin/PointView.php
+msgid "PHP is set here not to look for changes of files (opcache.validate_timestamps is off). Some visitors may get the old site, or a mix of both, until the restore has ended."
+msgstr "PHP je tukaj nastavljen tako, da ne preverja sprememb datotek (opcache.validate_timestamps je izklopljen). Dokler se obnovitev ne konča, lahko nekateri obiskovalci dobijo staro spletišče ali mešanico obeh."
+
+#: includes/Admin/PointView.php
+msgid "I understand that the present content of the site will be overwritten."
+msgstr "Razumem, da se bo trenutna vsebina spletišča prepisala."
+
+#: includes/Admin/PointView.php
+msgid "Restore this backup"
+msgstr "Obnovi to varnostno kopijo"
+
+#. translators: %s: comma-separated folders, some with their domains
+#: includes/Admin/PointView.php
+#, php-format
+msgid "Other sites below the folder of this site are not part of it and stay as they are: %s"
+msgstr "Druga spletišča pod mapo tega spletišča niso njegov del in ostanejo, kot so: %s"
+
+#. translators: 1: WordPress version of the backup, 2: WordPress version of the site
+#: includes/Admin/PointView.php
+#, php-format
+msgid "The backup has WordPress %1$s, the site has %2$s."
+msgstr "V varnostni kopiji je WordPress %1$s, na spletišču pa %2$s."
+
+#: includes/Admin/PointView.php
+msgid "Only the database: WordPress asks for an update of the database at the next login."
+msgstr "Samo baza podatkov: WordPress ob naslednji prijavi zahteva posodobitev baze podatkov."
+
+#: includes/Admin/PointView.php
+msgid "Only the files: the older WordPress then runs with the database of the newer one, which may not work. Restore everything instead."
+msgstr "Samo datoteke: starejši WordPress potem teče z bazo podatkov novejšega, kar morda ne bo delovalo. Raje obnovi vse."
+
+#: includes/Admin/PointView.php
+msgid "Only the database: the older WordPress then runs with the database of a newer one, which may not work. Restore everything instead."
+msgstr "Samo baza podatkov: starejši WordPress potem teče z bazo podatkov novejšega, kar morda ne bo delovalo. Raje obnovi vse."
+
+#. translators: %s: WordPress version
+#: includes/Admin/PointView.php
+#, php-format
+msgid "With the files, put back WordPress %s too."
+msgstr "Z datotekami vrni tudi WordPress %s."
+
+#: includes/Admin/PointView.php
+msgid "Single files and folders, for example one plugin or the uploads of a month: restore them, or download them as they were."
+msgstr "Posamezne datoteke in mape, na primer en vtičnik ali naložene datoteke enega meseca: obnovi jih ali jih prenesi takšne, kot so bile."
+
+#: includes/Admin/PointView.php
+msgid "Choose files and folders…"
+msgstr "Izberi datoteke in mape …"
+
+#: includes/Admin/PointView.php
+msgid "The database as a file (.sql.gz), for a look at it elsewhere. It holds all data of the site, the users too: keep it safe."
+msgstr "Baza podatkov kot datoteka (.sql.gz) za ogled drugje. Vsebuje vse podatke spletišča, tudi podatke uporabnikov: hrani jo na varnem."
+
+#: includes/Admin/PointView.php
+msgid "Download the database"
+msgstr "Prenesi bazo podatkov"
+
+#: includes/Admin/PointsTable.php includes/Admin/RestoreText.php
+msgid "Backup"
+msgstr "Varnostna kopija"
+
+#: includes/Admin/PointsTable.php
+msgid "There is no backup of this site yet. Your hosting provider makes the backups on a schedule."
+msgstr "Varnostne kopije tega spletišča še ni. Varnostne kopije ustvarja tvoj ponudnik gostovanja po urniku."
+
+#. translators: %s: date and time of a backup
+#: includes/Admin/PointsTable.php
+#, php-format
+msgid "Restore the backup of %s"
+msgstr "Obnovi varnostno kopijo: %s"
+
+#: includes/Admin/PointsTable.php
+msgid "Restore…"
+msgstr "Obnovi …"
+
+#. translators: %s: date and time of a backup
+#: includes/Admin/PointsTable.php
+#, php-format
+msgid "Choose files and folders in the backup of %s"
+msgstr "Izberi datoteke in mape v varnostni kopiji: %s"
+
+#: includes/Admin/PointsTable.php
+msgid "Files and folders…"
+msgstr "Datoteke in mape …"
+
+#. translators: %s: date and time
+#: includes/Admin/PointsTable.php
+#, php-format
+msgid "Files from %s"
+msgstr "Datoteke: %s"
+
+#: includes/Admin/RestorePage.php
+msgid "See what is missing"
+msgstr "Poglej, kaj manjka"
+
+#: includes/Admin/RestorePage.php
+msgid "WordPress does not allow plugins to change files here, so nothing can be restored from this screen."
+msgstr "WordPress tukaj vtičnikom ne dovoli spreminjanja datotek, zato s te strani ni mogoče ničesar obnoviti."
+
+#: includes/Admin/RestorePage.php
+msgid "The choice of files could not be read, so nothing was started. Choose again."
+msgstr "Izbire datotek ni bilo mogoče prebrati, zato se ni nič začelo. Izberi znova."
+
+#: includes/Admin/RestorePage.php
+msgid "Nothing was started: confirm first that the present content will be overwritten."
+msgstr "Nič se ni začelo: najprej potrdi, da se bo trenutna vsebina prepisala."
+
+#. translators: %s: WordPress version
+#: includes/Admin/RestorePage.php
+#, php-format
+msgid "Nothing was started: this backup has another WordPress. Confirm that WordPress %s is to be put back."
+msgstr "Nič se ni začelo: v tej varnostni kopiji je drug WordPress. Potrdi, da se vrne WordPress %s."
+
+#: includes/Admin/RestorePage.php
+msgid "This backup does not hold that."
+msgstr "Tega v tej varnostni kopiji ni."
+
+#: includes/Admin/RestorePage.php
+msgid "These are the backups that your hosting provider made of this site. Choose one to see what can be restored from it; nothing changes before you confirm it."
+msgstr "To so varnostne kopije tega spletišča, ki jih je ustvaril tvoj ponudnik gostovanja. Izberi eno in poglej, kaj je iz nje mogoče obnoviti; dokler ne potrdiš, se nič ne spremeni."
+
+#: includes/Admin/RestoreText.php
+msgid "Files only"
+msgstr "Samo datoteke"
+
+#: includes/Admin/RestoreText.php
+msgid "Database only"
+msgstr "Samo baza podatkov"
+
+#: includes/Admin/RestoreText.php
+msgid "Files and database"
+msgstr "Datoteke in baza podatkov"
+
+#. translators: %s: size, e.g. "50 MB"
+#: includes/Admin/RestoreText.php
+#, php-format
+msgid "Database: %s"
+msgstr "Baza podatkov: %s"
+
+#. translators: %s: size, e.g. "2 GB"
+#: includes/Admin/RestoreText.php
+#, php-format
+msgid "Whole hosting account: %s"
+msgstr "Celoten račun gostovanja: %s"
+
+#: includes/Admin/RestoreText.php
+msgid "Before an update"
+msgstr "Pred posodobitvijo"
+
+#: includes/Admin/RestoreText.php
+msgid "During an update: its files can be partly old and partly new"
+msgstr "Med posodobitvijo: datoteke so lahko deloma stare in deloma nove"
+
+#: includes/Admin/RestoreText.php
+msgid "It was canceled. Nothing was changed."
+msgstr "Preklicano. Nič se ni spremenilo."
+
+#: includes/Admin/RestoreText.php
+msgid "The backup is running."
+msgstr "Varnostno kopiranje poteka."
+
+#: includes/Admin/RestoreText.php
+msgid "The file is being made from the backup."
+msgstr "Datoteka se pripravlja iz varnostne kopije."
+
+#: includes/Admin/RestoreText.php
+msgid "The restore is running and is changing the site now."
+msgstr "Obnovitev poteka in zdaj spreminja spletišče."
+
+#: includes/Admin/RestoreText.php
+msgid "The restore is running. It is reading the backup."
+msgstr "Obnovitev poteka. Zdaj bere varnostno kopijo."
+
+#: includes/Admin/RestoreText.php
+msgid "The backup has finished."
+msgstr "Varnostno kopiranje je končano."
+
+#: includes/Admin/RestoreText.php
+msgid "The file is ready."
+msgstr "Datoteka je pripravljena."
+
+#: includes/Admin/RestoreText.php
+msgid "The restore has finished."
+msgstr "Obnovitev je končana."
+
+#: includes/Admin/RestoreText.php
+msgid "The restore has finished, but something needs your attention."
+msgstr "Obnovitev je končana, vendar je nekaj treba preveriti."
+
+#: includes/Admin/RestoreText.php
+msgid "The backup failed."
+msgstr "Varnostno kopiranje ni uspelo."
+
+#: includes/Admin/RestoreText.php
+msgid "The file could not be made."
+msgstr "Datoteke ni bilo mogoče pripraviti."
+
+#: includes/Admin/RestoreText.php
+msgid "The restore failed."
+msgstr "Obnovitev ni uspela."
+
+#: includes/Admin/RestoreText.php
+msgid "Queued. It starts as soon as the server gets to it."
+msgstr "V čakalni vrsti. Začne se, ko pride na vrsto."
+
+#: includes/Admin/RestoreText.php
+msgid "Queued. It waits for the end of a maintenance of the backups."
+msgstr "V čakalni vrsti. Čaka na konec vzdrževanja varnostnih kopij."
+
+#: includes/Admin/RestoreText.php
+msgid "Queued. It waits for the end of a backup of this account."
+msgstr "V čakalni vrsti. Čaka na konec varnostnega kopiranja tega računa."
+
+#: includes/Admin/RestoreText.php
+msgid "Queued. It waits for the end of a WordPress restore of this account."
+msgstr "V čakalni vrsti. Čaka na konec obnovitve WordPressa v tem računu."
+
+#: includes/Admin/RestoreText.php
+msgid "Queued. It waits for other work on the server."
+msgstr "V čakalni vrsti. Čaka na druga opravila na strežniku."
+
+#: includes/Admin/RestoreText.php
+msgid "The site is in maintenance while it is being changed. This page goes on by itself."
+msgstr "Spletišče je med spreminjanjem v vzdrževanju. Ta stran se nadaljuje sama."
+
+#: includes/Admin/RestoreText.php
+msgid "Your login has ended. That is normal when the database is restored: the logins in it are those of the backup. Log in again to see the result, with the password you had at the time of the backup."
+msgstr "Tvoja prijava je končana. To je pri obnovitvi baze podatkov običajno: prijave v njej so tiste iz varnostne kopije. Za ogled rezultata se znova prijavi z geslom, ki je veljalo v času varnostne kopije."
+
+#: includes/Admin/RestoreText.php
+msgid "Log in and see the result"
+msgstr "Prijavi se in poglej rezultat"
+
+#: includes/Admin/RestoreText.php
+msgid "There is no answer from the site right now. Trying again."
+msgstr "Spletišče trenutno ne odgovarja. Poskušamo znova."
+
+#: includes/Admin/RestoreText.php
+msgid "The site has not answered for some minutes. This page goes on trying. The restore does not need this page, and the backup screen in cPanel shows it too."
+msgstr "Spletišče že nekaj minut ne odgovarja. Ta stran poskuša naprej. Obnovitev te strani ne potrebuje, pokaže pa jo tudi stran z varnostnimi kopijami v cPanelu."
+
+#: includes/Admin/SettingsPage.php
+msgid "Automatic updates"
+msgstr "Samodejne posodobitve"
+
+#: includes/Admin/SettingsPage.php
+msgid "Backup before updates"
+msgstr "Varnostna kopija pred posodobitvami"
+
+#: includes/Admin/SettingsPage.php
+msgid "Back up the account before WordPress updates itself, a plugin or a theme automatically"
+msgstr "Varnostno kopiraj račun, preden WordPress samodejno posodobi sebe, vtičnik ali temo"
+
+#: includes/Admin/SettingsPage.php
+msgid "Not available:"
+msgstr "Ni na voljo:"
+
+#: includes/Admin/SettingsPage.php
+msgid "The update waits for the backup, 2 minutes at most, and then goes ahead in any case: also when the backup fails, takes longer or cannot be started."
+msgstr "Posodobitev čaka na varnostno kopijo največ 2 minuti, nato se v vsakem primeru nadaljuje: tudi če varnostno kopiranje ne uspe, traja dlje ali ga ni mogoče zagnati."
+
+#: includes/Admin/SettingsPage.php
+msgid "Updates that you start yourself, with “Update now” for example, are not covered: press “Back up now” on the Status screen first."
+msgstr "Posodobitve, ki jih sprožiš ročno, na primer s »Posodobi zdaj«, niso vključene: pred njimi na strani »Stanje« klikni »Varnostno kopiraj zdaj«."
+
+#: includes/Admin/SettingsPage.php
+msgid "The last backup before an update cannot be read at the moment."
+msgstr "Zadnje varnostne kopije pred posodobitvijo trenutno ni mogoče prebrati."
+
+#. translators: %s: when, e.g. "5 hours ago (December 24, 2026 2:00 am)"
+#: includes/Admin/SettingsPage.php
+#, php-format
+msgid "Last backup before an update: %s."
+msgstr "Zadnja varnostna kopija pred posodobitvijo: %s."
+
+#. translators: %s: when, e.g. "5 hours ago (December 24, 2026 2:00 am)"
+#: includes/Admin/SettingsPage.php
+#, php-format
+msgid "Last backup before an update: %s. It ended after the update had gone ahead, so it may hold parts of both versions."
+msgstr "Zadnja varnostna kopija pred posodobitvijo: %s. Končala se je šele, ko se je posodobitev že nadaljevala, zato lahko vsebuje dele obeh različic."
+
+#: includes/Admin/SettingsPage.php
+msgid "There is no backup from before an update yet."
+msgstr "Varnostne kopije pred posodobitvijo še ni."
+
+#: includes/Admin/SiteHealth.php
+msgid "Only your hosting provider can change this."
+msgstr "To lahko spremeni samo tvoj ponudnik gostovanja."
+
+#. translators: %s: when, e.g. "5 hours ago (December 24, 2026 2:00 am)"
+#: includes/Admin/SiteHealth.php
+#, php-format
+msgid "Last backup of the account: %s."
+msgstr "Zadnja varnostna kopija računa: %s."
+
+#: includes/Admin/SiteHealth.php
+msgid "This account has no backup yet"
+msgstr "Ta račun še nima varnostne kopije"
+
+#: includes/Admin/SiteHealth.php
+msgid "The hosting provider makes the backups on a schedule; a new account gets its first one with the next run."
+msgstr "Varnostne kopije ustvarja ponudnik gostovanja po urniku; nov račun dobi prvo ob naslednjem zagonu."
+
+#: includes/Admin/SiteHealth.php
+msgid "Your hosting provider backs up this account with cpKamra"
+msgstr "Tvoj ponudnik gostovanja varnostno kopira ta račun s cpKamra"
+
+#: includes/Admin/SiteHealth.php
+msgid "The last backup of this account is old"
+msgstr "Zadnja varnostna kopija tega računa je stara"
+
+#: includes/Admin/SiteHealth.php
+msgid "Ask your hosting provider why there is no newer one."
+msgstr "Vprašaj svojega ponudnika gostovanja, zakaj ni novejše."
+
+#: includes/Admin/SiteHealth.php
+msgid "Backups"
+msgstr "Varnostne kopije"
+
+#. translators: %s: the message of cpKamra
+#: includes/Admin/StatusPage.php
+#, php-format
+msgid "cpKamra did not start a backup. It says: %s"
+msgstr "cpKamra ni začel varnostnega kopiranja. Sporočilo: %s"
+
+#: includes/Admin/StatusPage.php
+msgid "Start a backup"
+msgstr "Zaženi varnostno kopiranje"
+
+#: includes/Admin/StatusPage.php
+msgid "Next scheduled backup:"
+msgstr "Naslednje načrtovano varnostno kopiranje:"
+
+#: includes/Admin/StatusPage.php
+msgid "What to ask your hosting provider"
+msgstr "Kaj vprašati ponudnika gostovanja"
+
+#: includes/Admin/StatusPage.php
+msgid "Checks"
+msgstr "Preverjanja"
+
+#: includes/Admin/StatusPage.php
+msgid "Check"
+msgstr "Preverjanje"
+
+#: includes/Admin/StatusPage.php
+msgid "Result"
+msgstr "Rezultat"
+
+#: includes/Admin/StatusPage.php
+msgid "Details"
+msgstr "Podrobnosti"
+
+#: includes/Admin/StatusPage.php
+msgid "OK"
+msgstr "V redu"
+
+#: includes/Admin/StatusPage.php
+msgid "Problem"
+msgstr "Težava"
+
+#: includes/Admin/StatusPage.php
+msgid "Not checked"
+msgstr "Ni preverjeno"
+
+#: includes/Agent/Messages.php
+msgid "not a cPanel account"
+msgstr "to ni račun cPanel"
+
+#: includes/Agent/Messages.php
+msgid "backup restore is not enabled for this account"
+msgstr "obnovitev iz varnostnih kopij za ta račun ni vklopljena"
+
+#: includes/Agent/Messages.php
+msgid "restoring from WordPress is turned off on this server; the hosting provider can turn it on"
+msgstr "obnovitev iz WordPressa je na tem strežniku izklopljena; vklopi jo lahko ponudnik gostovanja"
+
+#: includes/Agent/Messages.php
+msgid "the cPanel features of this account cannot be checked right now; the server administrator can see why in the cpkamrad log"
+msgstr "funkcij cPanel tega računa trenutno ni mogoče preveriti; vzrok vidi skrbnik strežnika v dnevniku cpkamrad"
+
+#: includes/Agent/Messages.php
+msgid "your account is suspended: restores, downloads and exports are not available"
+msgstr "tvoj račun je začasno onemogočen: obnovitve, prenosi in izvozi niso na voljo"
+
+#: includes/Agent/Messages.php
+msgid "starting backups is not enabled for this account"
+msgstr "zaganjanje varnostnega kopiranja za ta račun ni vklopljeno"
+
+#: includes/Agent/Messages.php
+msgid "starting backups is turned off on this server"
+msgstr "zaganjanje varnostnega kopiranja je na tem strežniku izklopljeno"
+
+#: includes/Agent/Messages.php
+msgid "backups before WordPress updates are turned off on this server"
+msgstr "varnostno kopiranje pred posodobitvami WordPressa je na tem strežniku izklopljeno"
+
+#: includes/Agent/Messages.php
+msgid "the {n} backup(s) before WordPress updates that this account has in 24 hours are used"
+msgstr "varnostna kopiranja pred posodobitvami WordPressa, ki jih ima ta račun v 24 urah ({n}), so porabljena"
+
+#: includes/Agent/Messages.php
+msgid "a backup of your account is already queued or running"
+msgstr "varnostno kopiranje tvojega računa je že v čakalni vrsti ali poteka"
+
+#: includes/Agent/Messages.php
+msgid "you can start {n} backup(s) in 24 hours; try again later"
+msgstr "največje število varnostnih kopiranj, ki jih lahko zaženeš v 24 urah: {n}; poskusi znova pozneje"
+
+#: includes/Agent/Messages.php
+msgid "the backup service could not complete the request; the server administrator can see why in the cpkamrad log"
+msgstr "storitev varnostnega kopiranja zahteve ni mogla dokončati; vzrok vidi skrbnik strežnika v dnevniku cpkamrad"
+
+#: includes/Agent/Messages.php
+msgid "the request names no database"
+msgstr "zahteva ne navaja baze podatkov"
+
+#: includes/Agent/Messages.php
+msgid "the MySQL server of this site cannot be checked right now; the server administrator can see why in the cpkamrad log"
+msgstr "strežnika MySQL tega spletišča trenutno ni mogoče preveriti; vzrok vidi skrbnik strežnika v dnevniku cpkamrad"
+
+#: includes/Agent/Messages.php
+msgid "the database of this site is on another MySQL server ({host}), which these backups do not have; files can be restored"
+msgstr "baza podatkov tega spletišča je na drugem strežniku MySQL ({host}), ki ga v teh varnostnih kopijah ni; datoteke je mogoče obnoviti"
+
+#: includes/Agent/Messages.php
+msgid "MySQL databases are not enabled for this account (its cPanel feature list, an account override or the server's disabled list)"
+msgstr "baze podatkov MySQL za ta račun niso vklopljene (seznam funkcij cPanel za račun, preglasitev za račun ali seznam onemogočenih funkcij strežnika)"
+
+#: includes/Agent/Messages.php
+msgid "the databases of this account cannot be listed right now; the server administrator can see why in the cpkamrad log"
+msgstr "baz podatkov tega računa trenutno ni mogoče našteti; vzrok vidi skrbnik strežnika v dnevniku cpkamrad"
+
+#: includes/Agent/Messages.php
+msgid "the database {database} is not one of this account's databases"
+msgstr "baza podatkov {database} ne pripada temu računu"
+
+#: includes/Agent/Messages.php
+msgid "this is not a valid path"
+msgstr "to ni veljavna pot"
+
+#: includes/Agent/Messages.php
+msgid "the folder of the WordPress site is missing in the request"
+msgstr "v zahtevi manjka mapa spletišča WordPress"
+
+#: includes/Agent/Messages.php
+msgid "too many folders for one WordPress site"
+msgstr "preveč map za eno spletišče WordPress"
+
+#: includes/Agent/Messages.php
+msgid "the folder of the WordPress site must be below your home directory"
+msgstr "mapa spletišča WordPress mora biti pod tvojo domačo mapo"
+
+#: includes/Agent/Messages.php
+msgid "the content folder of the WordPress site must not hold the site itself"
+msgstr "mapa z vsebino spletišča WordPress ne sme vsebovati samega spletišča"
+
+#: includes/Agent/Messages.php
+msgid "this is not a valid table prefix"
+msgstr "to ni veljavna predpona tabel"
+
+#: includes/Agent/Messages.php
+msgid "this is not a valid database name"
+msgstr "to ni veljavno ime baze podatkov"
+
+#: includes/Agent/Messages.php
+msgid "there is no WordPress in {folder}"
+msgstr "v mapi {folder} ni WordPressa"
+
+#: includes/Agent/Messages.php
+msgid "{folder} is not a folder"
+msgstr "{folder} ni mapa"
+
+#: includes/Agent/Messages.php
+msgid "the site has too many files to look through all of them for other sites"
+msgstr "spletišče ima preveč datotek, da bi med vsemi iskali druga spletišča"
+
+#: includes/Agent/Messages.php
+msgid "looking for other sites took too long and was stopped"
+msgstr "iskanje drugih spletišč je trajalo predolgo in je bilo ustavljeno"
+
+#: includes/Agent/Messages.php
+msgid "some folders lie too deep to look into them for other sites"
+msgstr "nekatere mape so pregloboko, da bi v njih iskali druga spletišča"
+
+#: includes/Agent/Messages.php
+msgid "some folders could not be read to look for other sites in them"
+msgstr "nekaterih map ni bilo mogoče prebrati, zato v njih ni bilo mogoče iskati drugih spletišč"
+
+#: includes/Agent/Messages.php
+msgid "cPanel's list of the document roots could not be read, so only other WordPress sites are found"
+msgstr "cPanelovega seznama korenskih map dokumentov ni bilo mogoče prebrati, zato so najdena samo druga spletišča WordPress"
+
+#: includes/Agent/Messages.php
+msgid "the files are from {files}, the database is from {database}: they may not belong together"
+msgstr "datoteke so iz kopije {files}, baza podatkov pa iz kopije {database}: morda ne sodijo skupaj"
+
+#: includes/Agent/Messages.php
+msgid "this folder is not part of the WordPress site"
+msgstr "ta mapa ni del spletišča WordPress"
+
+#: includes/Agent/Messages.php
+msgid "wp-config.php cannot be downloaded from WordPress: it holds the password of the site's database"
+msgstr "datoteke wp-config.php ni mogoče prenesti iz WordPressa: vsebuje geslo baze podatkov spletišča"
+
+#: includes/Agent/Messages.php
+msgid "this file or folder belongs to another site of the account"
+msgstr "ta datoteka ali mapa pripada drugemu spletišču računa"
+
+#: includes/Agent/Messages.php
+msgid "this file or folder is not in this backup"
+msgstr "te datoteke ali mape ni v tej varnostni kopiji"
+
+#: includes/Agent/Messages.php
+msgid "download incomplete: {err}; the partial file ~/{file} could not be removed: its process was stopped by a signal"
+msgstr "prenos ni popoln: {err}; delne datoteke ~/{file} ni bilo mogoče odstraniti: proces odstranjevanja je ustavil signal"
+
+#: includes/Agent/Messages.php
+msgid "download incomplete: {err}; the partial file ~/{file} could not be removed: its process made no progress"
+msgstr "prenos ni popoln: {err}; delne datoteke ~/{file} ni bilo mogoče odstraniti: proces odstranjevanja ni napredoval"
+
+#: includes/Agent/Messages.php
+msgid "download incomplete: {err}; the partial file ~/{file} could not be removed"
+msgstr "prenos ni popoln: {err}; delne datoteke ~/{file} ni bilo mogoče odstraniti"
+
+#: includes/Agent/Messages.php
+msgid "download incomplete: {err}; the partial file ~/{file} could not be removed: {why}"
+msgstr "prenos ni popoln: {err}; delne datoteke ~/{file} ni bilo mogoče odstraniti: {why}"
+
+#: includes/Agent/Messages.php
+msgid "this file or folder is not part of the WordPress site"
+msgstr "ta datoteka ali mapa ni del spletišča WordPress"
+
+#: includes/Agent/Messages.php
+msgid "too many entries: this folder has more than {n} entries, too many to list; restore or download the whole folder instead"
+msgstr "preveč vnosov: ta mapa ima več kot {n} vnosov, preveč za seznam; namesto tega obnovi ali prenesi celotno mapo"
+
+#: includes/Agent/Messages.php
+msgid "{path} is not in this backup"
+msgstr "{path} ni v tej varnostni kopiji"
+
+#: includes/Agent/Messages.php
+msgid "{path} is a {type}; restore the folder that contains it"
+msgstr "{path} je vrste {type}; obnovi mapo, ki jo vsebuje"
+
+#: includes/Agent/Messages.php
+msgid "a folder in this path has a control character in its name: restore or download {folder} instead"
+msgstr "ime ene od map v tej poti vsebuje kontrolni znak: namesto tega obnovi ali prenesi mapo {folder}"
+
+#: includes/Agent/Messages.php
+msgid "this path has a control character in its name: restore or download its folder instead"
+msgstr "ime te poti vsebuje kontrolni znak: namesto tega obnovi ali prenesi njeno mapo"
+
+#: includes/Agent/Messages.php
+msgid "{n} backup listings are already running for the account {account}; wait until they finish and try again"
+msgstr "za račun {account} že poteka branje seznamov varnostnih kopij (hkrati: {n}); počakaj, da se konča, in poskusi znova"
+
+#: includes/Agent/Messages.php
+msgid "the server is busy reading backups ({n} at a time); try again in a moment"
+msgstr "strežnik je zaseden z branjem varnostnih kopij (hkrati: {n}); poskusi znova čez trenutek"
+
+#: includes/Agent/Messages.php
+msgid "snapshot not found in this account's backups"
+msgstr "varnostne kopije med kopijami tega računa ni mogoče najti"
+
+#: includes/Agent/Messages.php
+msgid "bad snapshot id"
+msgstr "napačen ID varnostne kopije"
+
+#: includes/Agent/Messages.php
+msgid "choose a snapshot"
+msgstr "izberi varnostno kopijo"
+
+#: includes/Agent/Messages.php
+msgid "snapshot {snapshot} is not a backup of database {db}"
+msgstr "varnostna kopija {snapshot} ni kopija baze podatkov {db}"
+
+#: includes/Agent/Messages.php
+msgid "the backup storage could not be read; the server administrator can see the details in WHM"
+msgstr "shrambe varnostnih kopij ni bilo mogoče prebrati; podrobnosti vidi skrbnik strežnika v WHM"
+
+#: includes/Agent/Messages.php
+msgid "no such job"
+msgstr "tega opravila ni"
+
+#: includes/Agent/Messages.php
+msgid "job {id} is not queued any more"
+msgstr "opravilo {id} ni več v čakalni vrsti"
+
+#: includes/Agent/Messages.php
+msgid "this job was queued in WHM; it can be canceled there"
+msgstr "to opravilo je bilo dodano v WHM; preklicati ga je mogoče tam"
+
+#: includes/Agent/Messages.php
+msgid "the scheduled backup took this backup over; it can no longer be canceled"
+msgstr "to varnostno kopijo je prevzelo načrtovano varnostno kopiranje; ni je več mogoče preklicati"
+
+#: includes/Agent/Messages.php
+msgid "you already have {n} restores or downloads waiting; wait until one finishes"
+msgstr "število tvojih obnovitev ali prenosov, ki že čakajo: {n}; počakaj, da se eno od teh opravil konča"
+
+#: includes/Agent/Messages.php
+msgid "the backup service restarts once the work in progress is done: start the download again after the restart"
+msgstr "storitev varnostnega kopiranja se znova zažene, ko se konča delo v teku: prenos znova zaženi po ponovnem zagonu"
+
+#: includes/Agent/Messages.php
+msgid "stopped after {limit}: the time limit of restores and downloads on this server"
+msgstr "ustavljeno po {limit}: to je časovna omejitev obnovitev in prenosov na tem strežniku"
+
+#: includes/Agent/Messages.php
+msgid "database {db} restored from {time} into {target}"
+msgstr "baza podatkov {db} obnovljena iz varnostne kopije z dne {time} v {target}"
+
+#: includes/Agent/Messages.php
+msgid "database {db} does not exist any more; restore it into a new database"
+msgstr "baza podatkov {db} ne obstaja več; obnovi jo v novo bazo podatkov"
+
+#: includes/Agent/Messages.php
+msgid "not enough free space in {dir} for a safety copy of {db} (database data {size}; about {need} needed, {free} free)"
+msgstr "v {dir} ni dovolj prostora za zaščitno kopijo baze podatkov {db} (podatki baze: {size}; potrebno približno {need}, prosto {free})"
+
+#: includes/Agent/Messages.php
+msgid "the restore was ended: its process was stopped by a signal"
+msgstr "obnovitev je bila prekinjena: njen proces je ustavil signal"
+
+#: includes/Agent/Messages.php
+msgid "the restore was ended: its process made no progress"
+msgstr "obnovitev je bila prekinjena: njen proces ni napredoval"
+
+#: includes/Agent/Messages.php
+msgid "the restore was ended: its process was killed"
+msgstr "obnovitev je bila prekinjena: njen proces je bil ubit"
+
+#: includes/Agent/Messages.php
+msgid "the restore was ended: its process ended unexpectedly"
+msgstr "obnovitev je bila prekinjena: njen proces se je nepričakovano končal"
+
+#: includes/Agent/Messages.php
+msgid "not enough free space in your account (disk quota): free some space and try again"
+msgstr "v tvojem računu ni dovolj prostora (diskovna kvota): sprosti nekaj prostora in poskusi znova"
+
+#: includes/Agent/Messages.php
+msgid "not enough free space on the server's disk: your hosting provider can fix it"
+msgstr "na disku strežnika ni dovolj prostora: tvoj ponudnik gostovanja lahko to popravi"
+
+#: includes/Agent/Messages.php
+msgid "entries that could not be restored: {n}"
+msgstr "vnosi, ki jih ni bilo mogoče obnoviti: {n}"
+
+#: includes/Agent/Messages.php
+msgid "restored files and folders that did not get back their group from the backup: {n} (the web or mail server may not be able to read them; your hosting provider can fix it)"
+msgstr "obnovljene datoteke in mape, ki niso dobile nazaj svoje skupine iz varnostne kopije: {n} (spletni ali poštni strežnik jih morda ne more brati; tvoj ponudnik gostovanja lahko to popravi)"
+
+#: includes/Agent/Messages.php
+msgid "download ready: {file}"
+msgstr "prenos je pripravljen: {file}"
+
+#: includes/Agent/Messages.php
+msgid "wp-config.php is not in the download: it holds the password of the site's database"
+msgstr "datoteke wp-config.php ni v prenosu: vsebuje geslo baze podatkov spletišča"
+
+#: includes/Agent/Messages.php
+msgid "other sites of the account are not in the download: {folders} and {n} more"
+msgstr "druga spletišča računa niso v prenosu: {folders} in še {n}"
+
+#: includes/Agent/Messages.php
+msgid "other tables of the database are not in the download: they do not belong to this site (its prefix is {prefix})"
+msgstr "druge tabele baze podatkov niso v prenosu: ne pripadajo temu spletišču (njegova predpona je {prefix})"
+
+#: includes/Agent/Messages.php
+msgid "stored procedures, functions and events of the database are not in the download: they belong to no single site"
+msgstr "shranjene procedure, funkcije in dogodki baze podatkov niso v prenosu: ne pripadajo nobenemu posameznemu spletišču"
+
+#: includes/Agent/Messages.php
+msgid "the tables of this site cannot be told apart safely in this backup of the database; the owner of the hosting account can download the whole database in cPanel"
+msgstr "v tej varnostni kopiji baze podatkov tabel tega spletišča ni mogoče varno ločiti od drugih; lastnik računa gostovanja lahko celotno bazo podatkov prenese v cPanelu"
+
+#: includes/Agent/Messages.php
+msgid "other sites of the account are not in the download: {folders}"
+msgstr "druga spletišča računa niso v prenosu: {folders}"
+
+#: includes/Agent/Messages.php
+msgid "download incomplete, nothing saved: {err}"
+msgstr "prenos ni popoln, nič ni shranjeno: {err}"
+
+#: includes/Agent/Messages.php
+msgid "the download was ended: its process was stopped by a signal"
+msgstr "prenos je bil prekinjen: njegov proces je ustavil signal"
+
+#: includes/Agent/Messages.php
+msgid "the download was ended: its process made no progress"
+msgstr "prenos je bil prekinjen: njegov proces ni napredoval"
+
+#: includes/Agent/Messages.php
+msgid "the download was ended: its process was killed"
+msgstr "prenos je bil prekinjen: njegov proces je bil ubit"
+
+#: includes/Agent/Messages.php
+msgid "the download was ended: its process ended unexpectedly"
+msgstr "prenos je bil prekinjen: njegov proces se je nepričakovano končal"
+
+#: includes/Agent/Messages.php
+msgid "the download could not be saved: {err}"
+msgstr "prenosa ni bilo mogoče shraniti: {err}"
+
+#: includes/Agent/Messages.php
+msgid "there is not enough free space on the server to prepare this download; contact your provider"
+msgstr "na strežniku ni dovolj prostora za pripravo tega prenosa; obrni se na svojega ponudnika"
+
+#: includes/Agent/Messages.php
+msgid "the server could not prepare this download; contact your provider, who can see the details in WHM"
+msgstr "strežnik tega prenosa ni mogel pripraviti; obrni se na svojega ponudnika, ki podrobnosti vidi v WHM"
+
+#: includes/Agent/Messages.php
+msgid "the site is being restored now: this can no longer be canceled"
+msgstr "spletišče se že obnavlja: tega ni več mogoče preklicati"
+
+#: includes/Agent/Messages.php
+msgid "a restore of this site is already waiting or running"
+msgstr "obnovitev tega spletišča že čaka ali poteka"
+
+#: includes/Agent/Messages.php
+msgid "the backup has no WordPress in {folder}"
+msgstr "varnostna kopija v mapi {folder} nima WordPressa"
+
+#: includes/Agent/Messages.php
+msgid "nothing was changed: {path} is not in this backup"
+msgstr "nič ni bilo spremenjeno: {path} ni v tej varnostni kopiji"
+
+#: includes/Agent/Messages.php
+msgid "nothing was changed: the backup has nothing in {folder}, so restoring all files would delete what is there"
+msgstr "nič ni bilo spremenjeno: varnostna kopija v mapi {folder} nima ničesar, zato bi obnovitev vseh datotek izbrisala, kar je tam zdaj"
+
+#: includes/Agent/Messages.php
+msgid "nothing was changed: the backup has no WordPress in {folder}"
+msgstr "nič ni bilo spremenjeno: varnostna kopija v mapi {folder} nima WordPressa"
+
+#: includes/Agent/Messages.php
+msgid "nothing was changed: the prepared files in ~/{dir} were changed or deleted meanwhile"
+msgstr "nič ni bilo spremenjeno: pripravljene datoteke v ~/{dir} so bile medtem spremenjene ali izbrisane"
+
+#: includes/Agent/Messages.php
+msgid "nothing was changed: the files cannot be put in place: {why}"
+msgstr "nič ni bilo spremenjeno: datotek ni mogoče postaviti na njihova mesta: {why}"
+
+#: includes/Agent/Messages.php
+msgid "nothing was changed: {n} of WordPress's own files could not be written: {why}"
+msgstr "nič ni bilo spremenjeno: število WordPressovih lastnih datotek, ki jih ni mogoče zapisati: {n} ({why})"
+
+#: includes/Agent/Messages.php
+msgid "{n} of WordPress's own files could not be restored, so the site may not work: restore it again, or ask your hosting provider"
+msgstr "število WordPressovih lastnih datotek, ki jih ni bilo mogoče obnoviti: {n}; spletišče morda ne deluje: obnovi ga znova ali se obrni na ponudnika gostovanja"
+
+#: includes/Agent/Messages.php
+msgid "nothing was changed: not enough free space on the server's disk to prepare the files (about {need} needed, {free} free)"
+msgstr "nič ni bilo spremenjeno: na disku strežnika ni dovolj prostora za pripravo datotek (potrebno približno {need}, prosto {free})"
+
+#: includes/Agent/Messages.php
+msgid "nothing was changed: not enough free space in your account (disk quota) to prepare the files: about {need} needed, {free} free"
+msgstr "nič ni bilo spremenjeno: v tvojem računu ni dovolj prostora (diskovna kvota) za pripravo datotek: potrebno približno {need}, prosto {free}"
+
+#: includes/Agent/Messages.php
+msgid "nothing was changed: your account may not have as many files as the preparation needs ({need} needed, {free} left)"
+msgstr "nič ni bilo spremenjeno: tvoj račun ne sme imeti toliko datotek, kot jih potrebuje priprava (potrebno {need}, na voljo še {free})"
+
+#: includes/Agent/Messages.php
+msgid "the files of the WordPress site were not all restored from {time}: {created} created, {replaced} replaced, {deleted} deleted"
+msgstr "vseh datotek spletišča WordPress ni bilo mogoče obnoviti iz kopije {time}: ustvarjenih {created}, zamenjanih {replaced}, izbrisanih {deleted}"
+
+#: includes/Agent/Messages.php
+msgid "the files of the WordPress site were restored from {time}: {created} created, {replaced} replaced, {deleted} deleted"
+msgstr "datoteke spletišča WordPress so obnovljene iz kopije {time}: ustvarjenih {created}, zamenjanih {replaced}, izbrisanih {deleted}"
+
+#: includes/Agent/Messages.php
+msgid "the chosen files were restored from {time}: {created} created, {replaced} replaced, {deleted} deleted"
+msgstr "izbrane datoteke so obnovljene iz kopije {time}: ustvarjenih {created}, zamenjanih {replaced}, izbrisanih {deleted}"
+
+#: includes/Agent/Messages.php
+msgid "other sites in the folders of this one, left as they are: {n}"
+msgstr "druga spletišča v mapah tega spletišča, ki so ostala nespremenjena: {n}"
+
+#: includes/Agent/Messages.php
+msgid "the backup has another WordPress in {folder} that is not there now; it was not restored"
+msgstr "varnostna kopija ima v mapi {folder} še en WordPress, ki ga zdaj tam ni; ni bil obnovljen"
+
+#: includes/Agent/Messages.php
+msgid "wp-config.php files in other folders are never written or deleted; these are not as in the backup: {files}"
+msgstr "datoteke wp-config.php v drugih mapah se nikoli ne zapišejo ali izbrišejo; te se razlikujejo od varnostne kopije: {files}"
+
+#: includes/Agent/Messages.php
+msgid "wp-config.php files in other folders are never written or deleted; these are not as in the backup: {files} and {n} more"
+msgstr "datoteke wp-config.php v drugih mapah se nikoli ne zapišejo ali izbrišejo; te se razlikujejo od varnostne kopije: {files} in še {n}"
+
+#: includes/Agent/Messages.php
+msgid "nothing was changed: another site in the folders of this one could have been overwritten, as {err}"
+msgstr "nič ni bilo spremenjeno: lahko bi bilo prepisano drugo spletišče v mapah tega spletišča, ker: {err}"
+
+#: includes/Agent/Messages.php
+msgid "cPanel's list of the account's domains cannot be read: {err}"
+msgstr "cPanelovega seznama domen računa ni mogoče prebrati: {err}"
+
+#: includes/Agent/Messages.php
+msgid "cPanel names no main domain of the account"
+msgstr "cPanel ne navaja glavne domene računa"
+
+#: includes/Agent/Messages.php
+msgid "cPanel names no folder for these domains of the account: {domains}"
+msgstr "cPanel ne navaja mape za te domene računa: {domains}"
+
+#: includes/Agent/Messages.php
+msgid "nothing was changed: the folder ~/{dir} for the preparation of the files cannot be used: {err}"
+msgstr "nič ni bilo spremenjeno: mape ~/{dir} za pripravo datotek ni mogoče uporabiti: {err}"
+
+#: includes/Agent/Messages.php
+msgid "nothing was changed: the files of the backup could not be prepared: {err}"
+msgstr "nič ni bilo spremenjeno: datotek varnostne kopije ni bilo mogoče pripraviti: {err}"
+
+#: includes/Agent/Messages.php
+msgid "nothing was changed: {err}"
+msgstr "nič ni bilo spremenjeno: {err}"
+
+#: includes/Agent/Messages.php
+msgid "the files of the site could not all be put in place, so it may be half restored: {err}; restore it again"
+msgstr "vseh datotek spletišča ni bilo mogoče postaviti na njihova mesta, zato je morda le napol obnovljeno: {err}; obnovi ga znova"
+
+#: includes/Agent/Messages.php
+msgid "a chosen file or folder belongs to another site, which is not part of this one"
+msgstr "izbrana datoteka ali mapa pripada drugemu spletišču, ki ni del tega"
+
+#: includes/Agent/Messages.php
+msgid "WordPress's own files cannot be restored one by one from a backup with another WordPress version: restore all files"
+msgstr "WordPressovih lastnih datotek ni mogoče obnoviti posamično iz varnostne kopije z drugo različico WordPressa: obnovi vse datoteke"
+
+#: includes/Agent/Messages.php
+msgid "the site is in the folder in which cpKamra prepares restores: move it out of ~/{dir}"
+msgstr "spletišče je v mapi, v kateri cpKamra pripravlja obnovitve: premakni ga iz ~/{dir}"
+
+#: includes/Agent/Messages.php
+msgid "scope must be everything, files, database or paths"
+msgstr "scope mora biti everything, files, database ali paths"
+
+#: includes/Agent/Messages.php
+msgid "the request names a backup that its scope does not restore"
+msgstr "zahteva navaja varnostno kopijo, ki je njen scope ne obnavlja"
+
+#: includes/Agent/Messages.php
+msgid "the request must name the site's database and its table prefix"
+msgstr "zahteva mora navesti bazo podatkov spletišča in predpono njenih tabel"
+
+#: includes/Agent/Messages.php
+msgid "the request names files that its scope does not restore"
+msgstr "zahteva navaja datoteke, ki jih njen scope ne obnavlja"
+
+#: includes/Agent/Messages.php
+msgid "choose the files and folders to restore"
+msgstr "izberi datoteke in mape za obnovitev"
+
+#: includes/Agent/Messages.php
+msgid "choose at most {n} files and folders; for more, choose the folder they are in"
+msgstr "izberi največ toliko datotek in map: {n}; za več izberi mapo, v kateri so"
+
+#: includes/Agent/Messages.php
+msgid "this is not a valid site number"
+msgstr "to ni veljavna številka spletišča"
+
+#: includes/Agent/Messages.php
+msgid "this is not a valid opcache setting"
+msgstr "to ni veljavna nastavitev opcache"
+
+#: includes/Agent/Messages.php
+msgid "choose files and folders below the folders of the WordPress site"
+msgstr "izberi datoteke in mape pod mapami spletišča WordPress"
+
+#: includes/Agent/Messages.php
+msgid "wp-config.php is never restored: it holds the site's settings for this server"
+msgstr "datoteka wp-config.php se nikoli ne obnovi: vsebuje nastavitve spletišča za ta strežnik"
+
+#: includes/Agent/Messages.php
+msgid "the plugin that runs this restore cannot be restored with it"
+msgstr "vtičnika, ki izvaja to obnovitev, z njo ni mogoče obnoviti"
+
+#: includes/Agent/Messages.php
+msgid "the backup has WordPress {backup}, the site has {live}: confirm the other version to restore it"
+msgstr "varnostna kopija ima WordPress {backup}, spletišče pa {live}: za obnovitev potrdi drugo različico"
+
+#: includes/Agent/Messages.php
+msgid "nothing was changed: WordPress is being updated right now (its .maintenance file is new); try again when the update has ended"
+msgstr "nič ni bilo spremenjeno: WordPress se pravkar posodablja (njegova datoteka .maintenance je nova); poskusi znova, ko se posodobitev konča"
+
+#: includes/Agent/Messages.php
+msgid "the database {db} of the WordPress site was restored from {time}"
+msgstr "baza podatkov {db} spletišča WordPress je obnovljena iz kopije {time}"
+
+#: includes/Agent/Messages.php
+msgid "the database as it was at {time}, before the restore, is in {path} (gzip-compressed SQL)"
+msgstr "baza podatkov, kakršna je bila {time}, pred obnovitvijo, je v {path} (SQL, stisnjen z gzip)"
+
+#: includes/Agent/Messages.php
+msgid "the WordPress plugin could not be told that the site was restored ({err}): clear the site's caches yourself"
+msgstr "vtičnika WordPress ni bilo mogoče obvestiti, da je spletišče obnovljeno ({err}): predpomnilnike spletišča počisti ročno"
+
+#: includes/Agent/Messages.php
+msgid "the site is still in maintenance ({err}): it opens by itself within ten minutes"
+msgstr "spletišče je še v vzdrževanju ({err}): samo se odpre v desetih minutah"
+
+#: includes/Agent/Messages.php
+msgid "the restore was interrupted and could not go on, so the site's files were not changed, but its database may already be the backup's: {err}; restore the site again"
+msgstr "obnovitev je bila prekinjena in se ni mogla nadaljevati, zato datoteke spletišča niso bile spremenjene, vendar je njegova baza podatkov morda že iz varnostne kopije: {err}; znova obnovi spletišče"
+
+#: includes/Agent/Messages.php
+msgid "this is not a valid plugin name"
+msgstr "to ni veljavno ime vtičnika"
+
+#: includes/Agent/Messages.php
+msgid "the plugin's folder must be below the folders of the WordPress site and hold the plugin"
+msgstr "mapa vtičnika mora biti pod mapami spletišča WordPress in vsebovati vtičnik"
+
+#: includes/Agent/Messages.php
+msgid "the tables of the site in database {db} were restored, but the old ones, named {old}…, could not be removed yet: {err}. The agent tries again; the database as it was at {time}, before the restore, is in {path} (gzip-compressed SQL)"
+msgstr "tabele spletišča v bazi podatkov {db} so obnovljene, starih z imeni {old}… pa še ni bilo mogoče odstraniti: {err}. Storitev varnostnega kopiranja bo poskusila znova; baza podatkov, kakršna je bila {time}, pred obnovitvijo, je v {path} (SQL, stisnjen z gzip)"
+
+#: includes/Agent/Messages.php
+msgid "the tables of the site in database {db} were restored, but not yet all of their foreign keys and CHECK constraints: {err}. The agent tries again; the database as it was at {time}, before the restore, is in {path} (gzip-compressed SQL)"
+msgstr "tabele spletišča v bazi podatkov {db} so obnovljene, njihovi tuji ključi in omejitve CHECK pa še ne vsi: {err}. Storitev varnostnega kopiranja bo poskusila znova; baza podatkov, kakršna je bila {time}, pred obnovitvijo, je v {path} (SQL, stisnjen z gzip)"
+
+#: includes/Agent/Messages.php
+msgid "the tables of the site in database {db} were restored, but not yet all of its views and triggers: {err}. The agent tries again; the database as it was at {time}, before the restore, is in {path} (gzip-compressed SQL)"
+msgstr "tabele spletišča v bazi podatkov {db} so obnovljene, njegovi pogledi in sprožilci pa še ne vsi: {err}. Storitev varnostnega kopiranja bo poskusila znova; baza podatkov, kakršna je bila {time}, pred obnovitvijo, je v {path} (SQL, stisnjen z gzip)"
+
+#: includes/Agent/Messages.php
+msgid "the tables of the site in database {db} were restored, but perhaps not yet all of their foreign keys, views and triggers: {err}"
+msgstr "tabele spletišča v bazi podatkov {db} so obnovljene, njihovi tuji ključi, pogledi in sprožilci pa morda še ne vsi: {err}"
+
+#: includes/Agent/Messages.php
+msgid "the foreign key {key} of table {table}, which does not belong to the site, was removed, as the restored table {ref} cannot take it"
+msgstr "tuji ključ {key} tabele {table}, ki ne pripada spletišču, je odstranjen, ker se ne more sklicevati na obnovljeno tabelo {ref}"
+
+#: includes/Agent/Messages.php
+msgid "the constraint {name} of table {table} could not be restored; the backup has it as {definition}"
+msgstr "omejitve {name} tabele {table} ni bilo mogoče obnoviti; v varnostni kopiji je zapisana kot {definition}"
+
+#: includes/Agent/Messages.php
+msgid "the trigger {name} of table {table} could not be restored: {err}"
+msgstr "sprožilca {name} tabele {table} ni bilo mogoče obnoviti: {err}"
+
+#: includes/Agent/Messages.php
+msgid "the view {name} could not be restored: {err}"
+msgstr "pogleda {name} ni bilo mogoče obnoviti: {err}"
+
+#: includes/Agent/Messages.php
+msgid "the list of active plugins of the backup was left as it is, as it does not have the form WordPress gives it; if the plugin {plugin} is not active now, activate it in WordPress"
+msgstr "seznam aktivnih vtičnikov iz varnostne kopije je ostal nespremenjen, ker nima oblike, kakršno zapiše WordPress; če vtičnik {plugin} zdaj ni aktiven, ga vklopi v WordPressu"
+
+#: includes/Agent/Messages.php
+msgid "the backup has no table {table}, so the plugin that restored this site is not active in it; activate it in WordPress"
+msgstr "varnostna kopija nima tabele {table}, zato vtičnik, ki je obnovil to spletišče, v njem ni aktiven; vklopi ga v WordPressu"
+
+#: includes/Agent/Messages.php
+msgid "the restore's journal could not be written: {err}"
+msgstr "dnevnika obnovitve ni bilo mogoče zapisati: {err}"
+
+#: includes/Agent/Messages.php
+msgid "table {table}, which does not belong to the site, has a foreign key to {ref}, and the backup has no such table; remove the foreign key {key}, or restore the whole database"
+msgstr "tabela {table}, ki ne pripada spletišču, ima tuji ključ na {ref}, varnostna kopija pa te tabele nima; odstrani tuji ključ {key} ali obnovi celotno bazo podatkov"
+
+#: includes/Agent/Messages.php
+msgid "table {table}, which does not belong to the site, has a foreign key to {ref} that the backup's table cannot take ({err}); remove the foreign key {key}, or restore the whole database"
+msgstr "tabela {table}, ki ne pripada spletišču, ima na {ref} tuji ključ, ki se ne more sklicevati na tabelo iz varnostne kopije ({err}); odstrani tuji ključ {key} ali obnovi celotno bazo podatkov"
+
+#: includes/Agent/Messages.php
+msgid "the view {view}, which does not belong to the site, uses a table or column that the restored tables do not have; backups of database {db} fail until you change or remove it"
+msgstr "pogled {view}, ki ne pripada spletišču, uporablja tabelo ali stolpec, ki ga obnovljene tabele nimajo; dokler ga ne spremeniš ali odstraniš, varnostne kopije baze podatkov {db} ne bodo uspele"
+
+#: includes/Agent/Messages.php
+msgid "table {table}, which does not belong to the site, has rows that refer to rows the restored table {ref} does not have (foreign key {key}, number of rows: {n}). They were left as they are"
+msgstr "tabela {table}, ki ne pripada spletišču, ima vrstice, ki se sklicujejo na vrstice, ki jih obnovljena tabela {ref} nima (tuji ključ {key}, število vrstic: {n}). Te vrstice so ostale nespremenjene"
+
+#: includes/Agent/Messages.php
+msgid "it could not be checked whether table {table}, which does not belong to the site, has rows that refer to rows the restored table {ref} does not have (foreign key {key}): {err}"
+msgstr "ni bilo mogoče preveriti, ali ima tabela {table}, ki ne pripada spletišču, vrstice, ki se sklicujejo na vrstice, ki jih obnovljena tabela {ref} nima (tuji ključ {key}): {err}"
+
+#: includes/Agent/Messages.php
+msgid "the restored table {table} has rows that refer to rows table {ref}, which does not belong to the site, does not have (foreign key {key}, number of rows: {n}). They are as in the backup"
+msgstr "obnovljena tabela {table} ima vrstice, ki se sklicujejo na vrstice, ki jih tabela {ref}, ki ne pripada spletišču, nima (tuji ključ {key}, število vrstic: {n}). Te vrstice so takšne kot v varnostni kopiji"
+
+#: includes/Agent/Messages.php
+msgid "it could not be checked whether the restored table {table} has rows that refer to rows which a table outside the site does not have (foreign key {key}): {err}"
+msgstr "ni bilo mogoče preveriti, ali ima obnovljena tabela {table} vrstice, ki se sklicujejo na vrstice, ki jih tabela zunaj spletišča nima (tuji ključ {key}): {err}"
+
+#: includes/Agent/Messages.php
+msgid "the foreign key {key} of the restored table {table} refers to table {ref}, which does not exist: no row with a value in this key can be written. Remove the key, or restore that table too"
+msgstr "tuji ključ {key} obnovljene tabele {table} se sklicuje na tabelo {ref}, ki ne obstaja: vrstice z vrednostjo v tem ključu ni mogoče zapisati. Odstrani ključ ali obnovi tudi to tabelo"
+
+#: includes/Agent/Messages.php
+msgid "the time for this check, {seconds} seconds, was not enough"
+msgstr "čas za to preverjanje ({seconds} s) ni zadoščal"
+
+#: includes/Agent/Messages.php
+msgid "the backup service was stopped"
+msgstr "storitev varnostnega kopiranja se je ustavila"
+
+#: includes/Agent/Messages.php
+msgid "another WordPress site with the prefix of table {table} was installed in the database while the restore ran"
+msgstr "med obnovitvijo je bilo v bazo podatkov nameščeno drugo spletišče WordPress, s katerega predpono se začne ime tabele {table}"
+
+#: includes/Agent/Messages.php
+msgid "the tables of the site in database {db} were being replaced when the restore was stopped: {err}. The agent tries again to finish it; the database as it was at {time}, before the restore, is in {path} (gzip-compressed SQL)"
+msgstr "obnovitev se je ustavila med zamenjavo tabel spletišča v bazi podatkov {db}: {err}. Storitev varnostnega kopiranja jo bo poskusila dokončati; baza podatkov, kakršna je bila {time}, pred obnovitvijo, je v {path} (SQL, stisnjen z gzip)"
+
+#: includes/Agent/Messages.php
+msgid "database {db} was not changed, as an earlier restore of a WordPress site in it has not ended yet: {err}"
+msgstr "baza podatkov {db} ni spremenjena, ker se prejšnja obnovitev spletišča WordPress v njej še ni končala: {err}"
+
+#: includes/Agent/Messages.php
+msgid "the views and triggers of the backup are longer than {size}"
+msgstr "pogledi in sprožilci varnostne kopije so daljši od {size}"
+
+#: includes/Agent/Messages.php
+msgid "the backup has the tables {table} and {other}, which are one name on this server"
+msgstr "varnostna kopija ima tabeli {table} in {other}, ki sta na tem strežniku isto ime"
+
+#: includes/Agent/Messages.php
+msgid "this backup of database {db} has no WordPress tables with the prefix {prefix}"
+msgstr "ta varnostna kopija baze podatkov {db} nima tabel WordPress s predpono {prefix}"
+
+#: includes/Agent/Messages.php
+msgid "the backup of database {db} also has stored procedures, functions or events; they belong to no single site and were not restored"
+msgstr "varnostna kopija baze podatkov {db} vsebuje tudi shranjene procedure, funkcije ali dogodke; ti ne pripadajo posameznemu spletišču in niso bili obnovljeni"
+
+#: includes/Agent/Messages.php
+msgid "not enough free space in {dir} for the temporary tables of the restore (about {need} needed, {free} free)"
+msgstr "v {dir} ni dovolj prostora za začasne tabele obnovitve (potrebno približno {need}, prosto {free})"
+
+#: includes/Agent/Messages.php
+msgid "the import was stopped as the free space in {dir} ran out ({free} left)"
+msgstr "uvoz je bil ustavljen, ker je v {dir} zmanjkalo prostora (ostalo je {free})"
+
+#: includes/Agent/Messages.php
+msgid "something else changed the temporary tables of the restore while it ran"
+msgstr "med obnovitvijo je nekaj drugega spremenilo njene začasne tabele"
+
+#: includes/Agent/Messages.php
+msgid "the server does not let the agent create the views and triggers of the backup: {err}"
+msgstr "strežnik storitvi varnostnega kopiranja ne dovoli ustvariti pogledov in sprožilcev iz varnostne kopije: {err}"
+
+#: includes/Agent/Messages.php
+msgid "no safety copy of it could be made: {err}"
+msgstr "njene zaščitne kopije ni bilo mogoče narediti: {err}"
+
+#: includes/Agent/Messages.php
+msgid "a step of the restore's earlier run still runs on the MySQL server"
+msgstr "korak prejšnjega zagona obnovitve še teče na strežniku MySQL"
+
+#: includes/Agent/Messages.php
+msgid "canceled"
+msgstr "preklicano"
+
+#: includes/Agent/Messages.php
+msgid "database {db} was not changed: {err}"
+msgstr "baza podatkov {db} ni spremenjena: {err}"
+
+#: includes/Agent/Messages.php
+msgid "the restore could not write the files: {err}"
+msgstr "obnovitev ni mogla zapisati datotek: {err}"
+
+#: includes/Agent/Messages.php
+msgid "import into {db}: {err}"
+msgstr "uvoz v bazo podatkov {db}: {err}"
+
+#: includes/Agent/Messages.php
+msgid "nothing was changed: what this backup left out on purpose could not be read, so an overwrite could delete those files; try again, or restore without overwrite: {err}"
+msgstr "nič ni bilo spremenjeno: ni bilo mogoče prebrati, kaj je ta varnostna kopija namenoma izpustila, zato bi prepisovanje lahko izbrisalo te datoteke; poskusi znova ali obnovi brez prepisovanja: {err}"
+
+#: includes/Agent/Messages.php
+msgid "nothing was changed: this backup's record of what it left out on purpose (account.json) is damaged or too large, so an overwrite from this backup could delete those files; overwrite from another backup, or restore with merge or into a new folder: {err}"
+msgstr "nič ni bilo spremenjeno: zapis te varnostne kopije o tem, kaj je namenoma izpustila (account.json), je poškodovan ali prevelik, zato bi prepisovanje iz te varnostne kopije lahko izbrisalo te datoteke; prepiši iz druge varnostne kopije ali obnovi z združevanjem ali v novo mapo: {err}"
+
+#: includes/Agent/Messages.php
+msgid "a safety copy of {db} from an earlier attempt of this restore is still at {path}; the database may not be as it was: check it (the file is gzip-compressed SQL), then remove the file and try again"
+msgstr "zaščitna kopija baze podatkov {db} iz prejšnjega poskusa te obnovitve je še vedno v {path}; baza podatkov morda ni več takšna, kot je bila: preveri jo (datoteka je SQL, stisnjen z gzip), nato odstrani datoteko in poskusi znova"
+
+#: includes/Agent/Messages.php
+msgid "the SQL dump contains a statement that a database restore does not run: {statement}"
+msgstr "izpis SQL vsebuje stavek, ki ga obnovitev baze podatkov ne izvede: {statement}"
+
+#: includes/Agent/Messages.php
+msgid "the SQL dump contains a statement longer than {size}, the longest a database restore checks (a very large row); download the dump and import it by hand with the mysql client and its option --max-allowed-packet=1G (the server's max_allowed_packet must be at least as large as the statement)"
+msgstr "izpis SQL vsebuje stavek, daljši od {size}, kar je najdaljši stavek, ki ga obnovitev baze podatkov preveri (zelo velika vrstica); prenesi izpis in ga uvozi ročno z odjemalcem mysql in njegovo možnostjo --max-allowed-packet=1G (strežnikov max_allowed_packet mora biti vsaj tolikšen kot stavek)"
+
+#: includes/Agent/Messages.php
+msgid "the SQL dump has version comments, and the database server's version could not be read: {err}"
+msgstr "izpis SQL ima komentarje, odvisne od različice, različice strežnika baz podatkov pa ni bilo mogoče prebrati: {err}"
+
+#: includes/Agent/Messages.php
+msgid "the MySQL server ended the import ({line}): a statement in the dump is probably longer than the server's max_allowed_packet ({size}); raise it (at most 1G: SET GLOBAL max_allowed_packet, and in the [mysqld] section of /etc/my.cnf so that it stays), then restore again"
+msgstr "strežnik MySQL je prekinil uvoz ({line}): izpis verjetno vsebuje stavek, daljši od strežnikovega max_allowed_packet ({size}); povečaj ga (največ 1G: SET GLOBAL max_allowed_packet, in da ostane, tudi v razdelku [mysqld] datoteke /etc/my.cnf), nato obnovitev zaženi znova"
+
+#: includes/Agent/Messages.php
+msgid "the MySQL server ended the import ({line}): a statement in the dump is probably longer than the server's max_allowed_packet; raise it (at most 1G: SET GLOBAL max_allowed_packet, and in the [mysqld] section of /etc/my.cnf so that it stays), then restore again"
+msgstr "strežnik MySQL je prekinil uvoz ({line}): izpis verjetno vsebuje stavek, daljši od strežnikovega max_allowed_packet; povečaj ga (največ 1G: SET GLOBAL max_allowed_packet, in da ostane, tudi v razdelku [mysqld] datoteke /etc/my.cnf), nato obnovitev zaženi znova"
+
+#: includes/Agent/Messages.php
+msgid "the SQL dump has a view, trigger, routine or event made in phpMyAdmin: its DEFINER {user} is a temporary cPanel session user, and a restore creates objects only for the account's own MySQL users. Download the dump, replace that DEFINER with the account's MySQL user and import it by hand; objects created again with the account's user restore from later backups"
+msgstr "izpis SQL vsebuje pogled, sprožilec, rutino ali dogodek, ustvarjen v phpMyAdminu: njegov DEFINER {user} je začasni uporabnik seje cPanel, obnovitev pa ustvari objekte le za lastne uporabnike MySQL računa. Prenesi izpis, zamenjaj ta DEFINER z uporabnikom MySQL računa in ga uvozi ročno; objekti, ki jih znova ustvariš z uporabnikom računa, se obnovijo iz poznejših varnostnih kopij"
+
+#: includes/Agent/Messages.php
+msgid "the view {view} uses a table, a column or a function that does not exist, or one that is not in the account's own databases; correct the view or delete it ({err})"
+msgstr "pogled {view} uporablja tabelo, stolpec ali funkcijo, ki ne obstaja ali ni v lastnih bazah podatkov računa; popravi ali izbriši pogled ({err})"
+
+#: includes/Agent/Messages.php
+msgid "MySQL runs with super_read_only, which does not let cpKamra make the temporary user it reads databases with; switch super_read_only off on this server"
+msgstr "MySQL teče s super_read_only, zato cpKamra ne more ustvariti začasnega uporabnika, s katerim bere baze podatkov; izklopi super_read_only na tem strežniku"
+
+#: includes/Agent/Messages.php
+msgid "MySQL {version} cannot let a temporary user read the stored routines that {db} has; update MySQL to 8.0.20 or later"
+msgstr "MySQL {version} začasnemu uporabniku ne more dovoliti branja shranjenih rutin baze {db}; posodobi MySQL na 8.0.20 ali novejšo različico"
+
+#: includes/Agent/Messages.php
+msgid "the temporary MySQL user it is read with could not be made: {err}"
+msgstr "začasnega uporabnika MySQL, s katerim se bere, ni bilo mogoče ustvariti: {err}"
+
+#: includes/Agent/Messages.php
+msgid "the temporary MySQL user it is read with cannot log in: {err}"
+msgstr "začasni uporabnik MySQL, s katerim se bere, se ne more prijaviti: {err}"
+
+#: includes/Agent/Messages.php
+msgid "the MySQL server gives its users sessions with {variable} = {value}, in which a dump would not hold all of {db}; remove that from init_connect and from the [mysqld] section of /etc/my.cnf (the value it needs is {want})"
+msgstr "strežnik MySQL svojim uporabnikom daje seje z nastavitvijo {variable} = {value}, v katerih izpis ne bi vseboval vse vsebine {db}; odstrani to iz init_connect in iz razdelka [mysqld] v /etc/my.cnf (potrebna vrednost je {want})"
+
+#: includes/Agent/Messages.php
+msgid "the MySQL administrator that cpKamra uses cannot let a temporary user read the stored routines that {db} has: {err}"
+msgstr "skrbnik MySQL, ki ga uporablja cpKamra, začasnemu uporabniku ne more dovoliti branja shranjenih rutin baze {db}: {err}"
+
+#: includes/Agent/Messages.php
+msgid "MySQL runs with {variable} on, so the temporary user of a restore cannot write into the database; switch it off on this server, then restore again"
+msgstr "MySQL teče z vklopljeno nastavitvijo {variable}, zato začasni uporabnik obnovitve ne more pisati v bazo podatkov; izklopi jo na tem strežniku, nato obnovitev zaženi znova"
+
+#: includes/Agent/Messages.php
+msgid "MySQL {version} cannot let a temporary user create the views that {db} has; update to MySQL 8.0 or MariaDB 10.6, or later"
+msgstr "MySQL {version} začasnemu uporabniku ne more dovoliti ustvarjanja pogledov baze {db}; posodobi na MySQL 8.0 ali MariaDB 10.6 ali novejšo različico"
+
+#: includes/Agent/Messages.php
+msgid "the view {view} uses the database {other}, which is not one of this account's, and a restore can use only the account's own databases; if the view is in the database now and no longer needed, delete it and restore again, otherwise the server's administrator can import the dump by hand"
+msgstr "pogled {view} uporablja bazo podatkov {other}, ki ne pripada temu računu, obnovitev pa lahko uporablja samo lastne baze podatkov računa; če je pogled zdaj v bazi podatkov in ga ne potrebuješ več, ga izbriši in znova zaženi obnovitev, sicer lahko skrbnik strežnika izpis uvozi ročno"
+
+#: includes/Agent/Messages.php
+msgid "the view {view} uses the database {other}, whose name is too long for a MySQL grant of its own, and a grant for it would also reach a database that is not this account's; rename that database, or let the server's administrator import the dump by hand"
+msgstr "pogled {view} uporablja bazo podatkov {other}, katere ime je predolgo za lastno dovoljenje MySQL, dovoljenje zanjo pa bi zajelo tudi bazo podatkov, ki ne pripada temu računu; preimenuj to bazo podatkov ali prosi skrbnika strežnika, naj izpis uvozi ročno"
+
+#: includes/Agent/Messages.php
+msgid "the name {db} is too long for a MySQL grant of its own, and a grant for it would also reach a database that is not this account's; rename the database"
+msgstr "ime {db} je predolgo za lastno dovoljenje MySQL, dovoljenje zanj pa bi zajelo tudi bazo podatkov, ki ne pripada temu računu; preimenuj bazo podatkov"
+
+#: includes/Agent/Messages.php
+msgid "the table {table} has no primary key, and the MySQL server accepts no such table as long as {variable} is on; switch it off on this server for the restore, then restore again"
+msgstr "tabela {table} nima primarnega ključa, strežnik MySQL pa take tabele ne sprejme, dokler je vklopljena spremenljivka {variable}; za čas obnovitve jo na tem strežniku izklopi, nato znova zaženi obnovitev"
+
+#: includes/Agent/Messages.php
+msgid "the temporary MySQL user it is restored with could not be made: {err}"
+msgstr "začasnega uporabnika MySQL, s katerim se obnavlja, ni bilo mogoče ustvariti: {err}"
+
+#: includes/Agent/Messages.php
+msgid "the temporary MySQL user it is restored with cannot log in: {err}"
+msgstr "začasni uporabnik MySQL, s katerim se obnavlja, se ne more prijaviti: {err}"
+
+#: includes/Agent/Messages.php
+msgid "the MySQL administrator that cpKamra uses cannot let a temporary user create the views, routines, triggers and events that {db} has for the account's MySQL users: {err}"
+msgstr "skrbnik MySQL, ki ga uporablja cpKamra, začasnemu uporabniku ne more dovoliti, da poglede, rutine, sprožilce in dogodke baze {db} ustvari za uporabnike MySQL tega računa: {err}"
+
+#: includes/Agent/Messages.php
+msgid "the MySQL administrator that cpKamra uses cannot let a temporary user create the functions and triggers that {db} has, as the server writes a binary log; switch log_bin_trust_function_creators on (SET GLOBAL log_bin_trust_function_creators = 1, and in the [mysqld] section of /etc/my.cnf so that it stays), then restore again: {err}"
+msgstr "skrbnik MySQL, ki ga uporablja cpKamra, začasnemu uporabniku ne more dovoliti ustvarjanja funkcij in sprožilcev baze {db}, ker strežnik piše binarni dnevnik; vklopi log_bin_trust_function_creators (SET GLOBAL log_bin_trust_function_creators = 1, in da ostane, tudi v razdelku [mysqld] datoteke /etc/my.cnf), nato obnovitev zaženi znova: {err}"
+
+#: includes/Agent/Messages.php
+msgid "the SQL dump has something that a restore cannot check: a package, or a routine, trigger or event created with the sql_mode ANSI_QUOTES, ORACLE or NO_BACKSLASH_ESCAPES. The server's administrator can import the dump by hand. It was found at: {statement}"
+msgstr "izpis SQL vsebuje nekaj, česar obnovitev ne more preveriti: paket (PACKAGE) ali rutino, sprožilec ali dogodek, ustvarjen z načinom sql_mode ANSI_QUOTES, ORACLE ali NO_BACKSLASH_ESCAPES. Skrbnik strežnika lahko izpis uvozi ročno. Mesto v izpisu: {statement}"
+
+#. translators: 1: WordPress version, 2: PHP version, 3: PHP version
+#: includes/Restore/Compat.php
+#, php-format
+msgid "WordPress %1$s needs PHP %2$s or newer, and this site uses PHP %3$s."
+msgstr "WordPress %1$s potrebuje PHP %2$s ali novejši, to spletišče pa uporablja PHP %3$s."
+
+#. translators: 1: PHP version, 2: WordPress version, 3: WordPress version
+#: includes/Restore/Compat.php
+#, php-format
+msgid "WordPress supports PHP %1$s only from version %2$s on, and this site uses it. If the site did not run like this at the time of the backup, WordPress %3$s may show errors or not start at all."
+msgstr "WordPress podpira PHP %1$s, ki ga uporablja to spletišče, šele od različice %2$s. Če spletišče ob času varnostne kopije ni delovalo tako, lahko WordPress %3$s prikaže napake ali se sploh ne zažene."
+
+#: includes/Restore/Order.php
+msgid "Choose what to restore."
+msgstr "Izberi, kaj želiš obnoviti."
+
+#: includes/Restore/Order.php
+msgid "This backup does not hold the database of this site."
+msgstr "V tej varnostni kopiji ni baze podatkov tega spletišča."
+
+#: includes/Restore/Order.php
+msgid "This backup does not hold the files of this site."
+msgstr "V tej varnostni kopiji ni datotek tega spletišča."
+
+#: includes/Restore/Order.php
+msgid "The files of this backup have no WordPress in the folder of this site, so only single files and folders can be restored from them."
+msgstr "Med datotekami te varnostne kopije v mapi tega spletišča ni WordPressa, zato je iz nje mogoče obnoviti samo posamezne datoteke in mape."
+
+#: includes/Restore/Order.php
+msgid "Tick at least one file or folder."
+msgstr "Označi vsaj eno datoteko ali mapo."
+
+#. translators: %s: number of files and folders
+#: includes/Restore/Order.php
+#, php-format
+msgid "These are too many: choose at most %s files and folders at once, or a folder that holds them."
+msgstr "To je preveč: največje število datotek in map, ki jih lahko izbereš naenkrat, je %s. Lahko pa izbereš mapo, ki jih vsebuje."
+
+#: includes/Restore/Order.php
+msgid "This is not a part of this site."
+msgstr "To ni del tega spletišča."
+
+#: includes/Restore/Order.php
+msgid "Stays as it is: it holds the present access to the database."
+msgstr "Ostane, kot je: vsebuje trenutne podatke za dostop do baze podatkov."
+
+#: includes/Restore/Order.php
+msgid "Stays as it is: this plugin runs the restore."
+msgstr "Ostane, kot je: ta vtičnik izvaja obnovitev."
+
+#: includes/Restore/Order.php
+msgid "Stays as it is: this is another site."
+msgstr "Ostane, kot je: to je drugo spletišče."
+
+#: includes/Restore/Order.php
+msgid "Part of WordPress, which this backup does not have in the folder of this site."
+msgstr "Del WordPressa, ki ga v tej varnostni kopiji ni v mapi tega spletišča."
+
+#. translators: %s: WordPress version
+#: includes/Restore/Order.php
+#, php-format
+msgid "Part of WordPress %s, another version than the one of the site: it can only come back with all files."
+msgstr "Del WordPressa %s, ki ni različica tega spletišča: vrne se lahko samo z vsemi datotekami."

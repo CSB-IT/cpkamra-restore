@@ -1,0 +1,1822 @@
+# This file is distributed under the GPL-2.0-or-later license.
+msgid ""
+msgstr ""
+"Project-Id-Version: cpKamra Restore\n"
+"Language: de_DE_formal\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: cpkamra-restore\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. Plugin Name of the plugin
+#: cpkamra-restore.php
+msgid "cpKamra Restore"
+msgstr "cpKamra Wiederherstellung"
+
+#. Description of the plugin
+#: cpkamra-restore.php
+msgid "Restores this site from the backups that your hosting provider makes with cpKamra on its cPanel server."
+msgstr "Stellt diese Website aus den Backups wieder her, die Ihr Hosting-Anbieter mit cpKamra auf seinem cPanel-Server erstellt."
+
+#: includes/Admin/Admin.php includes/Admin/DashboardWidget.php
+#: includes/Admin/SiteHealth.php includes/Admin/StatusPage.php
+msgid "cpKamra status"
+msgstr "cpKamra-Status"
+
+#: includes/Admin/Admin.php
+msgid "Status"
+msgstr "Status"
+
+#: includes/Admin/Admin.php
+msgid "Restore from a backup"
+msgstr "Aus einem Backup wiederherstellen"
+
+#: includes/Admin/Admin.php includes/Admin/ChooserView.php
+#: includes/Admin/RestorePage.php includes/Admin/RestoreText.php
+msgid "Restore"
+msgstr "Wiederherstellung"
+
+#: includes/Admin/Admin.php includes/Admin/SettingsPage.php
+msgid "cpKamra settings"
+msgstr "cpKamra-Einstellungen"
+
+#: includes/Admin/Admin.php
+msgid "Settings"
+msgstr "Einstellungen"
+
+#: includes/Admin/BackupBox.php
+msgid "Your hosting provider has not turned on starting backups for this account."
+msgstr "Ihr Hosting-Anbieter hat das Starten von Backups für dieses Konto nicht eingeschaltet."
+
+#: includes/Admin/BackupBox.php
+msgid "A backup of this account is running."
+msgstr "Ein Backup dieses Kontos läuft gerade."
+
+#: includes/Admin/BackupBox.php
+msgid "A backup of this account waits for its turn."
+msgstr "Ein Backup dieses Kontos ist in der Warteschlange."
+
+#: includes/Admin/BackupBox.php includes/Admin/JobView.php
+msgid "Refresh"
+msgstr "Seite neu laden"
+
+#: includes/Admin/BackupBox.php
+msgid "Back up now"
+msgstr "Jetzt sichern"
+
+#. translators: 1: number of backups left, 2: number of backups a day
+#: includes/Admin/BackupBox.php
+#, php-format
+msgid "Saves the whole account, not only this site. Left in 24 hours: %1$d of %2$d."
+msgstr "Sichert das ganze Konto, nicht nur diese Website. In 24 Stunden noch möglich: %1$d von %2$d."
+
+#: includes/Admin/BackupBox.php
+msgid "No backup can be started now."
+msgstr "Im Moment kann kein Backup gestartet werden."
+
+#. translators: %s: date and time
+#: includes/Admin/BackupBox.php
+#, php-format
+msgid "The next backup can be started from %s."
+msgstr "Das nächste Backup kann frühestens zu diesem Zeitpunkt gestartet werden: %s."
+
+#: includes/Admin/Checks.php
+msgid "Changes to files"
+msgstr "Änderungen an Dateien"
+
+#: includes/Admin/Checks.php
+msgid "WordPress allows plugins to change files."
+msgstr "WordPress erlaubt Plugins, Dateien zu ändern."
+
+#: includes/Admin/Checks.php
+msgid "WordPress does not allow plugins to change files here (DISALLOW_FILE_MODS in wp-config.php, or another plugin). A restore writes files, so it is not offered."
+msgstr "WordPress erlaubt Plugins hier nicht, Dateien zu ändern (DISALLOW_FILE_MODS in wp-config.php oder ein anderes Plugin). Eine Wiederherstellung schreibt Dateien und wird deshalb nicht angeboten."
+
+#: includes/Admin/Checks.php
+msgid "cpKamra on this server"
+msgstr "cpKamra auf diesem Server"
+
+#: includes/Admin/Checks.php
+msgid "Checked once PHP can ask it."
+msgstr "Wird geprüft, sobald PHP anfragen kann."
+
+#: includes/Admin/Checks.php
+msgid "Found."
+msgstr "Gefunden."
+
+#: includes/Admin/Checks.php
+msgid "PHP functions"
+msgstr "PHP-Funktionen"
+
+#: includes/Admin/Checks.php
+msgid "PHP can open the connection."
+msgstr "PHP kann die Verbindung öffnen."
+
+#: includes/Admin/Checks.php
+msgid "User of PHP"
+msgstr "Benutzer von PHP"
+
+#: includes/Admin/Checks.php
+msgid "PHP runs as the owner of the files of this site."
+msgstr "PHP läuft als Eigentümer der Dateien dieser Website."
+
+#: includes/Admin/Checks.php
+msgid "Answer of cpKamra"
+msgstr "Antwort von cpKamra"
+
+#: includes/Admin/Checks.php
+msgid "Turned on for this account"
+msgstr "Für dieses Konto eingeschaltet"
+
+#: includes/Admin/Checks.php
+msgid "Checked once the connection is possible."
+msgstr "Wird geprüft, sobald die Verbindung möglich ist."
+
+#: includes/Admin/Checks.php
+msgid "Checked once cpKamra answers."
+msgstr "Wird geprüft, sobald cpKamra antwortet."
+
+#. translators: 1: what is wrong, 2: the message of cpKamra
+#: includes/Admin/Checks.php
+#, php-format
+msgid "%1$s It says: %2$s"
+msgstr "%1$s Meldung von cpKamra: %2$s"
+
+#: includes/Admin/Checks.php
+msgid "cpKamra answers."
+msgstr "cpKamra antwortet."
+
+#: includes/Admin/Checks.php
+msgid "Restoring from WordPress is turned on."
+msgstr "Die Wiederherstellung aus WordPress ist eingeschaltet."
+
+#: includes/Admin/Checks.php
+msgid "Restoring from WordPress is not turned on."
+msgstr "Die Wiederherstellung aus WordPress ist nicht eingeschaltet."
+
+#: includes/Admin/Checks.php includes/Admin/ChooserView.php
+msgid "Folders of the site"
+msgstr "Ordner der Website"
+
+#. translators: 1: comma-separated folders, 2: the home directory of the account
+#: includes/Admin/Checks.php
+#, php-format
+msgid "Not below the home directory of the account (%2$s), so cpKamra cannot restore them: %1$s"
+msgstr "Nicht unterhalb des Home-Verzeichnisses des Kontos (%2$s), daher kann cpKamra sie nicht wiederherstellen: %1$s"
+
+#. translators: 1: comma-separated folders of the site, 2: comma-separated folders elsewhere
+#: includes/Admin/Checks.php
+#, php-format
+msgid "%1$s. WordPress also uses folders elsewhere, which a restore leaves as they are: %2$s"
+msgstr "%1$s. WordPress verwendet auch Ordner an anderen Orten; eine Wiederherstellung lässt sie, wie sie sind: %2$s"
+
+#: includes/Admin/ChooserView.php
+msgid "← Restore the whole site from this backup instead"
+msgstr "← Stattdessen die ganze Website aus diesem Backup wiederherstellen"
+
+#: includes/Admin/ChooserView.php
+msgid "Choose what to restore"
+msgstr "Auswählen, was wiederhergestellt wird"
+
+#: includes/Admin/ChooserView.php
+msgid "Folder:"
+msgstr "Ordner:"
+
+#: includes/Admin/ChooserView.php
+msgid "There is nothing to show in this folder."
+msgstr "In diesem Ordner gibt es nichts anzuzeigen."
+
+#: includes/Admin/ChooserView.php
+msgid "Name"
+msgstr "Name"
+
+#: includes/Admin/ChooserView.php includes/Admin/PointView.php
+#: includes/Admin/PointsTable.php
+msgid "Size"
+msgstr "Größe"
+
+#: includes/Admin/ChooserView.php
+msgid "Last changed"
+msgstr "Zuletzt geändert"
+
+#: includes/Admin/ChooserView.php includes/Admin/RestoreText.php
+msgid "Download"
+msgstr "Download"
+
+#. translators: %s: name of a file or folder
+#: includes/Admin/ChooserView.php
+#, php-format
+msgid "Restore %s"
+msgstr "%s wiederherstellen"
+
+#. translators: %s: name of a folder
+#: includes/Admin/ChooserView.php
+#, php-format
+msgid "Open the folder %s"
+msgstr "Ordner %s öffnen"
+
+#: includes/Admin/ChooserView.php
+msgid "(a link)"
+msgstr "(ein Link)"
+
+#. translators: %s: name of a file or folder
+#: includes/Admin/ChooserView.php
+msgctxt "verb"
+msgid "Download"
+msgstr "Herunterladen"
+
+#: includes/Admin/ChooserView.php
+#, php-format
+msgid "Download %s"
+msgstr "%s herunterladen"
+
+#: includes/Admin/ChooserView.php
+msgid "← Previous page"
+msgstr "← Vorherige Seite"
+
+#. translators: 1: number of this page, 2: number of pages, 3: number of files and folders
+#: includes/Admin/ChooserView.php
+#, php-format
+msgid "Page %1$s of %2$s (%3$s files and folders)"
+msgstr "Seite %1$s von %2$s (Dateien und Ordner: %3$s)"
+
+#: includes/Admin/ChooserView.php
+msgid "Next page →"
+msgstr "Nächste Seite →"
+
+#: includes/Admin/ChooserView.php
+msgid "Restore the chosen files and folders"
+msgstr "Ausgewählte Dateien und Ordner wiederherstellen"
+
+#: includes/Admin/ChooserView.php
+msgid "Tick files and folders above. The choice stays while you open other folders."
+msgstr "Markieren Sie oben Dateien und Ordner. Die Auswahl bleibt erhalten, während Sie andere Ordner öffnen."
+
+#: includes/Admin/ChooserView.php
+msgid "Chosen so far:"
+msgstr "Bisher ausgewählt:"
+
+#. translators: %s: path of a file or folder
+#: includes/Admin/ChooserView.php
+msgid "Remove"
+msgstr "Entfernen"
+
+#: includes/Admin/ChooserView.php
+#, php-format
+msgid "Remove %s from the choice"
+msgstr "%s aus der Auswahl entfernen"
+
+#. translators: %s: date and time
+#: includes/Admin/ChooserView.php
+#, php-format
+msgid "The chosen files are overwritten. A chosen folder becomes what it was on %s: what was changed or added in it since then is lost. The database stays as it is."
+msgstr "Die ausgewählten Dateien werden überschrieben. Ein ausgewählter Ordner erhält wieder den Stand vom %s: Was seitdem darin geändert oder hinzugefügt wurde, geht verloren. Die Datenbank bleibt, wie sie ist."
+
+#: includes/Admin/ChooserView.php
+msgid "I understand that the present content of these files and folders will be overwritten."
+msgstr "Mir ist klar, dass der aktuelle Inhalt dieser Dateien und Ordner überschrieben wird."
+
+#: includes/Admin/DashboardWidget.php includes/Admin/SiteHealth.php
+msgid "cpKamra backups"
+msgstr "cpKamra-Backups"
+
+#: includes/Admin/DashboardWidget.php includes/Admin/StatusPage.php
+msgid "Last backup of the account:"
+msgstr "Letztes Backup des Kontos:"
+
+#: includes/Admin/DownloadAction.php
+msgid "Download the file"
+msgstr "Datei herunterladen"
+
+#: includes/Admin/DownloadAction.php
+msgid "You are not allowed to do this."
+msgstr "Sie sind dazu nicht berechtigt."
+
+#: includes/Admin/DownloadAction.php
+msgid "The file cannot be sent: another plugin has already sent something to the browser."
+msgstr "Die Datei kann nicht gesendet werden: Ein anderes Plugin hat bereits etwas an den Browser gesendet."
+
+#: includes/Admin/JobView.php includes/Admin/Labels.php
+msgid "cpKamra does not answer at the moment"
+msgstr "cpKamra antwortet im Moment nicht"
+
+#: includes/Admin/JobView.php
+msgid "It may be restarting. A restore goes on without this page."
+msgstr "Möglicherweise startet es gerade neu. Eine Wiederherstellung läuft auch ohne diese Seite weiter."
+
+#: includes/Admin/JobView.php includes/Admin/PointView.php
+#: includes/Admin/RestorePage.php
+msgid "← All backups"
+msgstr "← Alle Backups"
+
+#: includes/Admin/JobView.php
+msgid "You can leave this page: the server does the restore. Visitors see a maintenance page while the site is being changed. If your login ends, log in again and this page shows the result. The backup screen in cPanel shows it too."
+msgstr "Sie können diese Seite verlassen: Der Server führt die Wiederherstellung durch. Besucher sehen eine Wartungsseite, während die Website geändert wird. Wenn Ihre Anmeldung endet, melden Sie sich erneut an; diese Seite zeigt dann das Ergebnis. Auch die Backup-Seite in cPanel zeigt es."
+
+#: includes/Admin/JobView.php
+msgid "Cancel"
+msgstr "Abbrechen"
+
+#: includes/Admin/JobView.php
+msgid "What it did before that:"
+msgstr "Was davor erledigt wurde:"
+
+#: includes/Admin/JobView.php
+msgid "PHP does not let this plugin clear its cache of compiled files here. If the site goes on with old code, ask your hosting provider to reload PHP."
+msgstr "PHP erlaubt diesem Plugin hier nicht, seinen Cache kompilierter Dateien zu leeren. Wenn die Website mit altem Code weiterläuft, bitten Sie Ihren Hosting-Anbieter, PHP neu zu laden."
+
+#: includes/Admin/JobView.php
+msgid "Look at the site now. A page cache (a caching plugin, the web server or a CDN) may still show old pages: clear it if you use one."
+msgstr "Sehen Sie sich die Website jetzt an. Ein Seiten-Cache (ein Caching-Plugin, der Webserver oder ein CDN) zeigt möglicherweise noch alte Seiten: Leeren Sie ihn, falls Sie einen verwenden."
+
+#: includes/Admin/JobView.php
+msgid "Open the site"
+msgstr "Website öffnen"
+
+#: includes/Admin/JobView.php
+msgid "You can start the restore again, or ask your hosting provider for help. The backup screen in cPanel shows this restore too."
+msgstr "Sie können die Wiederherstellung erneut starten oder Ihren Hosting-Anbieter um Hilfe bitten. Auch die Backup-Seite in cPanel zeigt diese Wiederherstellung."
+
+#: includes/Admin/JobView.php
+msgid "The file stays on the server for some days and counts against your disk quota until it is deleted."
+msgstr "Die Datei bleibt einige Tage auf dem Server und zählt bis zur Löschung zu Ihrem Speicherplatz-Kontingent."
+
+#: includes/Admin/Labels.php
+msgid "There is no cpKamra on this server"
+msgstr "Auf diesem Server gibt es kein cpKamra"
+
+#: includes/Admin/Labels.php
+msgid "PHP cannot ask cpKamra on this server"
+msgstr "PHP kann cpKamra auf diesem Server nicht anfragen"
+
+#: includes/Admin/Labels.php includes/Admin/SettingsPage.php
+msgid "Your hosting provider has not turned this on for this account"
+msgstr "Ihr Hosting-Anbieter hat dies für dieses Konto nicht eingeschaltet"
+
+#: includes/Admin/Labels.php
+msgid "cpKamra is ready on this account"
+msgstr "cpKamra ist für dieses Konto bereit"
+
+#: includes/Admin/Labels.php
+msgid "This plugin works on cPanel servers where the hosting provider runs cpKamra. Nothing is wrong with your site; without cpKamra the plugin has nothing to do and can be removed."
+msgstr "Dieses Plugin funktioniert auf cPanel-Servern, auf denen der Hosting-Anbieter cpKamra betreibt. Mit Ihrer Website ist alles in Ordnung; ohne cpKamra hat das Plugin nichts zu tun und kann entfernt werden."
+
+#: includes/Admin/Labels.php
+msgid "It may be restarting. Your site is not affected; look again in a few minutes."
+msgstr "Möglicherweise startet es gerade neu. Ihre Website ist nicht betroffen; sehen Sie in ein paar Minuten noch einmal nach."
+
+#: includes/Admin/Labels.php
+msgid "cpKamra runs on this server, but restoring from WordPress is not turned on for this account. Your site is not affected."
+msgstr "cpKamra läuft auf diesem Server, aber die Wiederherstellung aus WordPress ist für dieses Konto nicht eingeschaltet. Ihre Website ist nicht betroffen."
+
+#: includes/Admin/Labels.php
+msgid "The backups of this account are made by your hosting provider with cpKamra."
+msgstr "Die Backups dieses Kontos erstellt Ihr Hosting-Anbieter mit cpKamra."
+
+#: includes/Admin/Labels.php
+msgid "Does this server run cpKamra 1.3 or later? If it does, please make its socket available to the PHP of this account."
+msgstr "Läuft auf diesem Server cpKamra 1.3 oder neuer? Falls ja, machen Sie bitte seinen Socket für das PHP dieses Kontos verfügbar."
+
+#: includes/Admin/Labels.php
+msgid "Please allow the PHP functions stream_socket_client and stream_select for this site (disable_functions in the PHP settings)."
+msgstr "Bitte erlauben Sie die PHP-Funktionen stream_socket_client und stream_select für diese Website (disable_functions in den PHP-Einstellungen)."
+
+#: includes/Admin/Labels.php
+msgid "Please let the PHP of this site run as the user of the cPanel account, for example with PHP-FPM, LSAPI or suPHP."
+msgstr "Bitte lassen Sie das PHP dieser Website als Benutzer des cPanel-Kontos laufen, zum Beispiel mit PHP-FPM, LSAPI oder suPHP."
+
+#: includes/Admin/Labels.php
+msgid "If this does not change: please check whether the cpKamra service (cpkamrad) runs on this server, and its log."
+msgstr "Falls sich das nicht ändert: Bitte prüfen Sie, ob der Dienst von cpKamra (cpkamrad) auf diesem Server läuft, und sein Protokoll."
+
+#. translators: 1: name of a setting, 2: name of a cPanel feature
+#: includes/Admin/Labels.php
+#, php-format
+msgid "Please turn on restoring from WordPress in cpKamra (the setting %1$s of the server), and check that this account may use cpKamra (the feature %2$s in the Feature Manager of WHM). It needs cpKamra 1.3 or later."
+msgstr "Bitte schalten Sie die Wiederherstellung aus WordPress in cpKamra ein (die Einstellung %1$s des Servers) und prüfen Sie, ob dieses Konto cpKamra verwenden darf (die Funktion %2$s im Feature Manager von WHM). Dafür ist cpKamra 1.3 oder neuer nötig."
+
+#: includes/Admin/Labels.php
+msgid "The socket of cpKamra is not on this server, or PHP cannot see it."
+msgstr "Der Socket von cpKamra ist nicht auf diesem Server, oder PHP kann ihn nicht sehen."
+
+#: includes/Admin/Labels.php
+msgid "The PHP function stream_socket_client or stream_select is disabled."
+msgstr "Die PHP-Funktion stream_socket_client oder stream_select ist deaktiviert."
+
+#: includes/Admin/Labels.php
+msgid "PHP runs as another user than the owner of the files of this site. cpKamra recognizes the account by that user, so the plugin does not ask it."
+msgstr "PHP läuft als ein anderer Benutzer als der Eigentümer der Dateien dieser Website. cpKamra erkennt das Konto an diesem Benutzer, daher fragt das Plugin nicht an."
+
+#: includes/Admin/Labels.php
+msgid "PHP runs as root here. The plugin does not ask cpKamra then: it must act as the account only."
+msgstr "PHP läuft hier als root. Dann fragt das Plugin bei cpKamra nicht an: Es darf nur als das Konto handeln."
+
+#: includes/Admin/Labels.php
+msgid "PHP cannot tell which user it runs as, so the plugin does not ask cpKamra."
+msgstr "PHP kann nicht feststellen, als welcher Benutzer es läuft, daher fragt das Plugin bei cpKamra nicht an."
+
+#: includes/Admin/Labels.php
+msgid "cpKamra does not accept connections."
+msgstr "cpKamra nimmt keine Verbindungen an."
+
+#: includes/Admin/Labels.php
+msgid "cpKamra did not answer in time."
+msgstr "cpKamra hat nicht rechtzeitig geantwortet."
+
+#: includes/Admin/Labels.php
+msgid "cpKamra answered with an error."
+msgstr "cpKamra hat mit einem Fehler geantwortet."
+
+#: includes/Admin/Labels.php
+msgid "The file is no longer there: a download is deleted after some days."
+msgstr "Die Datei ist nicht mehr da: Ein Download wird nach einigen Tagen gelöscht."
+
+#: includes/Admin/Labels.php
+msgid "cpKamra gave an answer that this plugin does not understand."
+msgstr "cpKamra hat eine Antwort gegeben, die dieses Plugin nicht versteht."
+
+#. translators: %s: a message of cpKamra
+#: includes/Admin/Labels.php
+#, php-format
+msgid "cpKamra says: %s"
+msgstr "Meldung von cpKamra: %s"
+
+#: includes/Admin/Labels.php
+msgid "None yet"
+msgstr "Noch keines"
+
+#. translators: %s: when, e.g. "5 hours ago (December 24, 2026 2:00 am)"
+#: includes/Admin/Labels.php
+#, php-format
+msgid "%s: it failed"
+msgstr "%s: fehlgeschlagen"
+
+#. translators: 1, 2: when, e.g. "5 hours ago (December 24, 2026 2:00 am)"
+#: includes/Admin/Labels.php
+#, php-format
+msgid "%1$s: it failed. The one before: %2$s"
+msgstr "%1$s: fehlgeschlagen. Das vorherige: %2$s"
+
+#. translators: %s: when, e.g. "5 hours ago (December 24, 2026 2:00 am)"
+#: includes/Admin/Labels.php
+#, php-format
+msgid "%s: some parts of the account could not be saved"
+msgstr "%s: Einige Teile des Kontos konnten nicht gesichert werden"
+
+#. translators: %s: time span, e.g. "5 hours"
+#: includes/Admin/Labels.php
+#, php-format
+msgid "%s ago"
+msgstr "vor %s"
+
+#. translators: 1: time span, e.g. "5 hours", 2: date and time
+#: includes/Admin/Labels.php
+#, php-format
+msgid "%1$s ago (%2$s)"
+msgstr "vor %1$s (%2$s)"
+
+#: includes/Admin/PointView.php
+msgid "WordPress does not allow plugins to change files here (DISALLOW_FILE_MODS in wp-config.php, or another plugin). A restore writes files, so it is not offered. You can look into the backups and download from them."
+msgstr "WordPress erlaubt Plugins hier nicht, Dateien zu ändern (DISALLOW_FILE_MODS in wp-config.php oder ein anderes Plugin). Eine Wiederherstellung schreibt Dateien und wird deshalb nicht angeboten. Sie können die Backups ansehen und daraus herunterladen."
+
+#: includes/Admin/PointView.php includes/Restore/Order.php
+msgid "cpKamra does not offer this for this site."
+msgstr "cpKamra bietet dies für diese Website nicht an."
+
+#. translators: %s: date and time of a backup
+#: includes/Admin/PointView.php
+#, php-format
+msgid "Backup of %s"
+msgstr "Backup vom %s"
+
+#: includes/Admin/PointView.php
+msgid "Restore the site"
+msgstr "Website wiederherstellen"
+
+#: includes/Admin/PointView.php
+msgid "Or only a part of it"
+msgstr "Oder nur einen Teil davon"
+
+#: includes/Admin/PointView.php
+msgid "Look into the backup"
+msgstr "Backup ansehen"
+
+#: includes/Admin/PointView.php includes/Admin/PointsTable.php
+msgid "What it holds"
+msgstr "Inhalt"
+
+#. translators: %s: date and time
+#: includes/Admin/PointView.php
+msgid "Files"
+msgstr "Dateien"
+
+#: includes/Admin/PointView.php
+#, php-format
+msgid "Saved on %s: the backups after it found no change in them, or no longer have them."
+msgstr "Gesichert am %s: Die Backups danach fanden keine Änderung darin oder enthalten sie nicht mehr."
+
+#. translators: 1: WordPress version of the backup, 2: WordPress version of the site
+#: includes/Admin/PointView.php
+#, php-format
+msgid "%1$s (the site has %2$s now)"
+msgstr "%1$s (die Website hat jetzt %2$s)"
+
+#. translators: %s: WordPress version
+#: includes/Admin/PointView.php
+#, php-format
+msgid "%s, as the site has now"
+msgstr "%s, wie die Website jetzt"
+
+#: includes/Admin/PointView.php includes/Admin/PointsTable.php
+#: includes/Admin/StatusPage.php
+msgid "Note"
+msgstr "Hinweis"
+
+#: includes/Admin/PointView.php
+msgid "Everything"
+msgstr "Alles"
+
+#: includes/Admin/PointView.php
+msgid "The files and the database: the site as it was."
+msgstr "Die Dateien und die Datenbank: die Website, wie sie war."
+
+#: includes/Admin/PointView.php
+msgid "Only the database"
+msgstr "Nur die Datenbank"
+
+#: includes/Admin/PointView.php
+msgid "Posts, pages, comments, orders, users and settings. The files stay."
+msgstr "Beiträge, Seiten, Kommentare, Bestellungen, Benutzer und Einstellungen. Die Dateien bleiben."
+
+#: includes/Admin/PointView.php
+msgid "Only the files"
+msgstr "Nur die Dateien"
+
+#: includes/Admin/PointView.php
+msgid "WordPress, plugins, themes and uploads. The database stays."
+msgstr "WordPress, Plugins, Themes und Uploads. Die Datenbank bleibt."
+
+#: includes/Admin/PointView.php
+msgid "What to restore"
+msgstr "Was wiederhergestellt wird"
+
+#. translators: %s: date and time of a backup
+#: includes/Admin/PointView.php
+#, php-format
+msgid "This overwrites the site. What was changed or added after %s is lost: posts, comments, orders, users, uploads, updates."
+msgstr "Damit wird die Website überschrieben. Was nach dem Backup (%s) geändert oder hinzugefügt wurde, geht verloren: Beiträge, Kommentare, Bestellungen, Benutzer, Uploads, Updates."
+
+#: includes/Admin/PointView.php
+msgid "Visitors see a maintenance page while the site is being changed."
+msgstr "Besucher sehen eine Wartungsseite, während die Website geändert wird."
+
+#: includes/Admin/PointView.php
+msgid "Restoring the database ends your login. Log in again with the password you had at the time of the backup."
+msgstr "Die Wiederherstellung der Datenbank beendet Ihre Anmeldung. Melden Sie sich mit dem Passwort wieder an, das Sie zum Zeitpunkt des Backups hatten."
+
+#: includes/Admin/PointView.php
+msgid "These stay as they are: wp-config.php, this plugin, and what your hosting provider leaves out of the backups."
+msgstr "Unverändert bleiben: wp-config.php, dieses Plugin und was Ihr Hosting-Anbieter in den Backups auslässt."
+
+#: includes/Admin/PointView.php
+msgid "PHP is set here not to look for changes of files (opcache.validate_timestamps is off). Some visitors may get the old site, or a mix of both, until the restore has ended."
+msgstr "PHP ist hier so eingestellt, dass es nicht auf Änderungen an Dateien achtet (opcache.validate_timestamps ist aus). Bis die Wiederherstellung beendet ist, sehen manche Besucher möglicherweise die alte Website oder eine Mischung aus beiden."
+
+#: includes/Admin/PointView.php
+msgid "I understand that the present content of the site will be overwritten."
+msgstr "Mir ist klar, dass der aktuelle Inhalt der Website überschrieben wird."
+
+#: includes/Admin/PointView.php
+msgid "Restore this backup"
+msgstr "Dieses Backup wiederherstellen"
+
+#. translators: %s: comma-separated folders, some with their domains
+#: includes/Admin/PointView.php
+#, php-format
+msgid "Other sites below the folder of this site are not part of it and stay as they are: %s"
+msgstr "Andere Websites unterhalb des Ordners dieser Website gehören nicht dazu und bleiben, wie sie sind: %s"
+
+#. translators: 1: WordPress version of the backup, 2: WordPress version of the site
+#: includes/Admin/PointView.php
+#, php-format
+msgid "The backup has WordPress %1$s, the site has %2$s."
+msgstr "Das Backup enthält WordPress %1$s, die Website hat %2$s."
+
+#: includes/Admin/PointView.php
+msgid "Only the database: WordPress asks for an update of the database at the next login."
+msgstr "Nur die Datenbank: WordPress verlangt bei der nächsten Anmeldung ein Update der Datenbank."
+
+#: includes/Admin/PointView.php
+msgid "Only the files: the older WordPress then runs with the database of the newer one, which may not work. Restore everything instead."
+msgstr "Nur die Dateien: Das ältere WordPress läuft dann mit der Datenbank des neueren, was möglicherweise nicht funktioniert. Stellen Sie stattdessen alles wieder her."
+
+#: includes/Admin/PointView.php
+msgid "Only the database: the older WordPress then runs with the database of a newer one, which may not work. Restore everything instead."
+msgstr "Nur die Datenbank: Das ältere WordPress läuft dann mit der Datenbank eines neueren, was möglicherweise nicht funktioniert. Stellen Sie stattdessen alles wieder her."
+
+#. translators: %s: WordPress version
+#: includes/Admin/PointView.php
+#, php-format
+msgid "With the files, put back WordPress %s too."
+msgstr "Mit den Dateien auch WordPress %s zurückspielen."
+
+#: includes/Admin/PointView.php
+msgid "Single files and folders, for example one plugin or the uploads of a month: restore them, or download them as they were."
+msgstr "Einzelne Dateien und Ordner, zum Beispiel ein Plugin oder die Uploads eines Monats: Stellen Sie sie wieder her, oder laden Sie sie herunter, wie sie waren."
+
+#: includes/Admin/PointView.php
+msgid "Choose files and folders…"
+msgstr "Dateien und Ordner auswählen …"
+
+#: includes/Admin/PointView.php
+msgid "The database as a file (.sql.gz), for a look at it elsewhere. It holds all data of the site, the users too: keep it safe."
+msgstr "Die Datenbank als Datei (.sql.gz), um sie anderswo anzusehen. Sie enthält alle Daten der Website, auch die der Benutzer: Bewahren Sie sie sicher auf."
+
+#: includes/Admin/PointView.php
+msgid "Download the database"
+msgstr "Datenbank herunterladen"
+
+#: includes/Admin/PointsTable.php includes/Admin/RestoreText.php
+msgid "Backup"
+msgstr "Backup"
+
+#: includes/Admin/PointsTable.php
+msgid "There is no backup of this site yet. Your hosting provider makes the backups on a schedule."
+msgstr "Es gibt noch kein Backup dieser Website. Ihr Hosting-Anbieter erstellt die Backups nach einem Zeitplan."
+
+#. translators: %s: date and time of a backup
+#: includes/Admin/PointsTable.php
+#, php-format
+msgid "Restore the backup of %s"
+msgstr "Backup vom %s wiederherstellen"
+
+#: includes/Admin/PointsTable.php
+msgid "Restore…"
+msgstr "Wiederherstellen …"
+
+#. translators: %s: date and time of a backup
+#: includes/Admin/PointsTable.php
+#, php-format
+msgid "Choose files and folders in the backup of %s"
+msgstr "Dateien und Ordner im Backup vom %s auswählen"
+
+#: includes/Admin/PointsTable.php
+msgid "Files and folders…"
+msgstr "Dateien und Ordner …"
+
+#. translators: %s: date and time
+#: includes/Admin/PointsTable.php
+#, php-format
+msgid "Files from %s"
+msgstr "Dateien vom %s"
+
+#: includes/Admin/RestorePage.php
+msgid "See what is missing"
+msgstr "Ansehen, was fehlt"
+
+#: includes/Admin/RestorePage.php
+msgid "WordPress does not allow plugins to change files here, so nothing can be restored from this screen."
+msgstr "WordPress erlaubt Plugins hier nicht, Dateien zu ändern, daher kann von dieser Seite aus nichts wiederhergestellt werden."
+
+#: includes/Admin/RestorePage.php
+msgid "The choice of files could not be read, so nothing was started. Choose again."
+msgstr "Die Auswahl der Dateien konnte nicht gelesen werden, daher wurde nichts gestartet. Wählen Sie erneut aus."
+
+#: includes/Admin/RestorePage.php
+msgid "Nothing was started: confirm first that the present content will be overwritten."
+msgstr "Es wurde nichts gestartet: Bestätigen Sie zuerst, dass der aktuelle Inhalt überschrieben wird."
+
+#. translators: %s: WordPress version
+#: includes/Admin/RestorePage.php
+#, php-format
+msgid "Nothing was started: this backup has another WordPress. Confirm that WordPress %s is to be put back."
+msgstr "Es wurde nichts gestartet: Dieses Backup enthält ein anderes WordPress. Bestätigen Sie, dass WordPress %s zurückgespielt werden soll."
+
+#: includes/Admin/RestorePage.php
+msgid "This backup does not hold that."
+msgstr "Das ist in diesem Backup nicht enthalten."
+
+#: includes/Admin/RestorePage.php
+msgid "These are the backups that your hosting provider made of this site. Choose one to see what can be restored from it; nothing changes before you confirm it."
+msgstr "Das sind die Backups, die Ihr Hosting-Anbieter von dieser Website erstellt hat. Wählen Sie eines aus, um zu sehen, was daraus wiederhergestellt werden kann; bevor Sie es bestätigen, ändert sich nichts."
+
+#: includes/Admin/RestoreText.php
+msgid "Files only"
+msgstr "Nur Dateien"
+
+#: includes/Admin/RestoreText.php
+msgid "Database only"
+msgstr "Nur Datenbank"
+
+#: includes/Admin/RestoreText.php
+msgid "Files and database"
+msgstr "Dateien und Datenbank"
+
+#. translators: %s: size, e.g. "50 MB"
+#: includes/Admin/RestoreText.php
+#, php-format
+msgid "Database: %s"
+msgstr "Datenbank: %s"
+
+#. translators: %s: size, e.g. "2 GB"
+#: includes/Admin/RestoreText.php
+#, php-format
+msgid "Whole hosting account: %s"
+msgstr "Ganzes Hosting-Konto: %s"
+
+#: includes/Admin/RestoreText.php
+msgid "Before an update"
+msgstr "Vor einem Update"
+
+#: includes/Admin/RestoreText.php
+msgid "During an update: its files can be partly old and partly new"
+msgstr "Während eines Updates: Die Dateien können teils alt und teils neu sein"
+
+#: includes/Admin/RestoreText.php
+msgid "It was canceled. Nothing was changed."
+msgstr "Abgebrochen. Es wurde nichts geändert."
+
+#: includes/Admin/RestoreText.php
+msgid "The backup is running."
+msgstr "Das Backup läuft."
+
+#: includes/Admin/RestoreText.php
+msgid "The file is being made from the backup."
+msgstr "Die Datei wird aus dem Backup erstellt."
+
+#: includes/Admin/RestoreText.php
+msgid "The restore is running and is changing the site now."
+msgstr "Die Wiederherstellung läuft und ändert jetzt die Website."
+
+#: includes/Admin/RestoreText.php
+msgid "The restore is running. It is reading the backup."
+msgstr "Die Wiederherstellung läuft. Das Backup wird gerade gelesen."
+
+#: includes/Admin/RestoreText.php
+msgid "The backup has finished."
+msgstr "Das Backup ist fertig."
+
+#: includes/Admin/RestoreText.php
+msgid "The file is ready."
+msgstr "Die Datei ist fertig."
+
+#: includes/Admin/RestoreText.php
+msgid "The restore has finished."
+msgstr "Die Wiederherstellung ist abgeschlossen."
+
+#: includes/Admin/RestoreText.php
+msgid "The restore has finished, but something needs your attention."
+msgstr "Die Wiederherstellung ist abgeschlossen, aber etwas erfordert Ihre Aufmerksamkeit."
+
+#: includes/Admin/RestoreText.php
+msgid "The backup failed."
+msgstr "Das Backup ist fehlgeschlagen."
+
+#: includes/Admin/RestoreText.php
+msgid "The file could not be made."
+msgstr "Die Datei konnte nicht erstellt werden."
+
+#: includes/Admin/RestoreText.php
+msgid "The restore failed."
+msgstr "Die Wiederherstellung ist fehlgeschlagen."
+
+#: includes/Admin/RestoreText.php
+msgid "Queued. It starts as soon as the server gets to it."
+msgstr "In der Warteschlange. Der Auftrag startet, sobald der Server dazu kommt."
+
+#: includes/Admin/RestoreText.php
+msgid "Queued. It waits for the end of a maintenance of the backups."
+msgstr "In der Warteschlange. Der Auftrag wartet auf das Ende einer Wartung der Backups."
+
+#: includes/Admin/RestoreText.php
+msgid "Queued. It waits for the end of a backup of this account."
+msgstr "In der Warteschlange. Der Auftrag wartet auf das Ende eines Backups dieses Kontos."
+
+#: includes/Admin/RestoreText.php
+msgid "Queued. It waits for the end of a WordPress restore of this account."
+msgstr "In der Warteschlange. Der Auftrag wartet auf das Ende einer WordPress-Wiederherstellung dieses Kontos."
+
+#: includes/Admin/RestoreText.php
+msgid "Queued. It waits for other work on the server."
+msgstr "In der Warteschlange. Der Auftrag wartet auf andere Arbeiten des Servers."
+
+#: includes/Admin/RestoreText.php
+msgid "The site is in maintenance while it is being changed. This page goes on by itself."
+msgstr "Die Website ist im Wartungsmodus, während sie geändert wird. Diese Seite macht von selbst weiter."
+
+#: includes/Admin/RestoreText.php
+msgid "Your login has ended. That is normal when the database is restored: the logins in it are those of the backup. Log in again to see the result, with the password you had at the time of the backup."
+msgstr "Ihre Anmeldung ist beendet. Das ist normal, wenn die Datenbank wiederhergestellt wird: Die Anmeldungen darin sind die des Backups. Melden Sie sich mit dem Passwort wieder an, das Sie zum Zeitpunkt des Backups hatten, um das Ergebnis zu sehen."
+
+#: includes/Admin/RestoreText.php
+msgid "Log in and see the result"
+msgstr "Anmelden und Ergebnis ansehen"
+
+#: includes/Admin/RestoreText.php
+msgid "There is no answer from the site right now. Trying again."
+msgstr "Die Website antwortet gerade nicht. Es wird erneut versucht."
+
+#: includes/Admin/RestoreText.php
+msgid "The site has not answered for some minutes. This page goes on trying. The restore does not need this page, and the backup screen in cPanel shows it too."
+msgstr "Die Website antwortet seit einigen Minuten nicht. Diese Seite versucht es weiter. Die Wiederherstellung braucht diese Seite nicht, und auch die Backup-Seite in cPanel zeigt sie."
+
+#: includes/Admin/SettingsPage.php
+msgid "Automatic updates"
+msgstr "Automatische Updates"
+
+#: includes/Admin/SettingsPage.php
+msgid "Backup before updates"
+msgstr "Backup vor Updates"
+
+#: includes/Admin/SettingsPage.php
+msgid "Back up the account before WordPress updates itself, a plugin or a theme automatically"
+msgstr "Das Konto sichern, bevor WordPress sich selbst, ein Plugin oder ein Theme automatisch aktualisiert"
+
+#: includes/Admin/SettingsPage.php
+msgid "Not available:"
+msgstr "Nicht verfügbar:"
+
+#: includes/Admin/SettingsPage.php
+msgid "The update waits for the backup, 2 minutes at most, and then goes ahead in any case: also when the backup fails, takes longer or cannot be started."
+msgstr "Das Update wartet höchstens 2 Minuten auf das Backup und läuft dann in jedem Fall weiter: auch wenn das Backup fehlschlägt, länger dauert oder nicht gestartet werden kann."
+
+#: includes/Admin/SettingsPage.php
+msgid "Updates that you start yourself, with “Update now” for example, are not covered: press “Back up now” on the Status screen first."
+msgstr "Updates, die Sie selbst starten, zum Beispiel mit „Jetzt aktualisieren“, sind nicht abgedeckt: Klicken Sie vorher auf der Seite „Status“ auf „Jetzt sichern“."
+
+#: includes/Admin/SettingsPage.php
+msgid "The last backup before an update cannot be read at the moment."
+msgstr "Das letzte Backup vor einem Update kann im Moment nicht gelesen werden."
+
+#. translators: %s: when, e.g. "5 hours ago (December 24, 2026 2:00 am)"
+#: includes/Admin/SettingsPage.php
+#, php-format
+msgid "Last backup before an update: %s."
+msgstr "Letztes Backup vor einem Update: %s."
+
+#. translators: %s: when, e.g. "5 hours ago (December 24, 2026 2:00 am)"
+#: includes/Admin/SettingsPage.php
+#, php-format
+msgid "Last backup before an update: %s. It ended after the update had gone ahead, so it may hold parts of both versions."
+msgstr "Letztes Backup vor einem Update: %s. Es endete erst, nachdem das Update weitergelaufen war, und kann daher Teile beider Versionen enthalten."
+
+#: includes/Admin/SettingsPage.php
+msgid "There is no backup from before an update yet."
+msgstr "Es gibt noch kein Backup von vor einem Update."
+
+#: includes/Admin/SiteHealth.php
+msgid "Only your hosting provider can change this."
+msgstr "Nur Ihr Hosting-Anbieter kann das ändern."
+
+#. translators: %s: when, e.g. "5 hours ago (December 24, 2026 2:00 am)"
+#: includes/Admin/SiteHealth.php
+#, php-format
+msgid "Last backup of the account: %s."
+msgstr "Letztes Backup des Kontos: %s."
+
+#: includes/Admin/SiteHealth.php
+msgid "This account has no backup yet"
+msgstr "Dieses Konto hat noch kein Backup"
+
+#: includes/Admin/SiteHealth.php
+msgid "The hosting provider makes the backups on a schedule; a new account gets its first one with the next run."
+msgstr "Der Hosting-Anbieter erstellt die Backups nach einem Zeitplan; ein neues Konto erhält sein erstes beim nächsten Durchlauf."
+
+#: includes/Admin/SiteHealth.php
+msgid "Your hosting provider backs up this account with cpKamra"
+msgstr "Ihr Hosting-Anbieter sichert dieses Konto mit cpKamra"
+
+#: includes/Admin/SiteHealth.php
+msgid "The last backup of this account is old"
+msgstr "Das letzte Backup dieses Kontos ist alt"
+
+#: includes/Admin/SiteHealth.php
+msgid "Ask your hosting provider why there is no newer one."
+msgstr "Fragen Sie Ihren Hosting-Anbieter, warum es kein neueres gibt."
+
+#: includes/Admin/SiteHealth.php
+msgid "Backups"
+msgstr "Backups"
+
+#. translators: %s: the message of cpKamra
+#: includes/Admin/StatusPage.php
+#, php-format
+msgid "cpKamra did not start a backup. It says: %s"
+msgstr "cpKamra hat kein Backup gestartet. Meldung: %s"
+
+#: includes/Admin/StatusPage.php
+msgid "Start a backup"
+msgstr "Backup starten"
+
+#: includes/Admin/StatusPage.php
+msgid "Next scheduled backup:"
+msgstr "Nächstes geplantes Backup:"
+
+#: includes/Admin/StatusPage.php
+msgid "What to ask your hosting provider"
+msgstr "Was Sie Ihren Hosting-Anbieter fragen können"
+
+#: includes/Admin/StatusPage.php
+msgid "Checks"
+msgstr "Prüfungen"
+
+#: includes/Admin/StatusPage.php
+msgid "Check"
+msgstr "Prüfung"
+
+#: includes/Admin/StatusPage.php
+msgid "Result"
+msgstr "Ergebnis"
+
+#: includes/Admin/StatusPage.php
+msgid "Details"
+msgstr "Details"
+
+#: includes/Admin/StatusPage.php
+msgid "OK"
+msgstr "OK"
+
+#: includes/Admin/StatusPage.php
+msgid "Problem"
+msgstr "Problem"
+
+#: includes/Admin/StatusPage.php
+msgid "Not checked"
+msgstr "Nicht geprüft"
+
+#: includes/Agent/Messages.php
+msgid "not a cPanel account"
+msgstr "kein cPanel-Konto"
+
+#: includes/Agent/Messages.php
+msgid "backup restore is not enabled for this account"
+msgstr "die Wiederherstellung aus Backups ist für dieses Konto nicht aktiviert"
+
+#: includes/Agent/Messages.php
+msgid "restoring from WordPress is turned off on this server; the hosting provider can turn it on"
+msgstr "die Wiederherstellung aus WordPress ist auf diesem Server ausgeschaltet; der Hosting-Anbieter kann sie einschalten"
+
+#: includes/Agent/Messages.php
+msgid "the cPanel features of this account cannot be checked right now; the server administrator can see why in the cpkamrad log"
+msgstr "die cPanel-Funktionen dieses Kontos können gerade nicht geprüft werden; den Grund sieht der Serveradministrator im Protokoll von cpkamrad"
+
+#: includes/Agent/Messages.php
+msgid "your account is suspended: restores, downloads and exports are not available"
+msgstr "Ihr Konto ist gesperrt: Wiederherstellungen, Downloads und Exporte sind nicht verfügbar"
+
+#: includes/Agent/Messages.php
+msgid "starting backups is not enabled for this account"
+msgstr "das Starten von Backups ist für dieses Konto nicht aktiviert"
+
+#: includes/Agent/Messages.php
+msgid "starting backups is turned off on this server"
+msgstr "das Starten von Backups ist auf diesem Server ausgeschaltet"
+
+#: includes/Agent/Messages.php
+msgid "backups before WordPress updates are turned off on this server"
+msgstr "Backups vor WordPress-Updates sind auf diesem Server ausgeschaltet"
+
+#: includes/Agent/Messages.php
+msgid "the {n} backup(s) before WordPress updates that this account has in 24 hours are used"
+msgstr "die Backups vor WordPress-Updates, die dieses Konto in 24 Stunden hat ({n}), sind verbraucht"
+
+#: includes/Agent/Messages.php
+msgid "a backup of your account is already queued or running"
+msgstr "ein Backup Ihres Kontos ist bereits in der Warteschlange oder läuft"
+
+#: includes/Agent/Messages.php
+msgid "you can start {n} backup(s) in 24 hours; try again later"
+msgstr "Backups, die Sie in 24 Stunden starten können: {n}; versuchen Sie es später erneut"
+
+#: includes/Agent/Messages.php
+msgid "the backup service could not complete the request; the server administrator can see why in the cpkamrad log"
+msgstr "der Backup-Dienst konnte die Anfrage nicht abschließen; den Grund sieht der Serveradministrator im Protokoll von cpkamrad"
+
+#: includes/Agent/Messages.php
+msgid "the request names no database"
+msgstr "in der Anfrage ist keine Datenbank angegeben"
+
+#: includes/Agent/Messages.php
+msgid "the MySQL server of this site cannot be checked right now; the server administrator can see why in the cpkamrad log"
+msgstr "der MySQL-Server dieser Website kann gerade nicht geprüft werden; den Grund sieht der Serveradministrator im Protokoll von cpkamrad"
+
+#: includes/Agent/Messages.php
+msgid "the database of this site is on another MySQL server ({host}), which these backups do not have; files can be restored"
+msgstr "die Datenbank dieser Website liegt auf einem anderen MySQL-Server ({host}), der in diesen Backups nicht enthalten ist; Dateien können wiederhergestellt werden"
+
+#: includes/Agent/Messages.php
+msgid "MySQL databases are not enabled for this account (its cPanel feature list, an account override or the server's disabled list)"
+msgstr "MySQL-Datenbanken sind für dieses Konto nicht aktiviert (seine cPanel-Funktionsliste, eine kontospezifische Ausnahme oder die Liste der deaktivierten Funktionen des Servers)"
+
+#: includes/Agent/Messages.php
+msgid "the databases of this account cannot be listed right now; the server administrator can see why in the cpkamrad log"
+msgstr "die Datenbanken dieses Kontos können gerade nicht aufgelistet werden; den Grund sieht der Serveradministrator im Protokoll von cpkamrad"
+
+#: includes/Agent/Messages.php
+msgid "the database {database} is not one of this account's databases"
+msgstr "die Datenbank {database} gehört nicht zu diesem Konto"
+
+#: includes/Agent/Messages.php
+msgid "this is not a valid path"
+msgstr "das ist kein gültiger Pfad"
+
+#: includes/Agent/Messages.php
+msgid "the folder of the WordPress site is missing in the request"
+msgstr "in der Anfrage fehlt der Ordner der WordPress-Website"
+
+#: includes/Agent/Messages.php
+msgid "too many folders for one WordPress site"
+msgstr "zu viele Ordner für eine WordPress-Website"
+
+#: includes/Agent/Messages.php
+msgid "the folder of the WordPress site must be below your home directory"
+msgstr "der Ordner der WordPress-Website muss unterhalb Ihres Home-Verzeichnisses liegen"
+
+#: includes/Agent/Messages.php
+msgid "the content folder of the WordPress site must not hold the site itself"
+msgstr "der Inhaltsordner der WordPress-Website darf nicht die Website selbst enthalten"
+
+#: includes/Agent/Messages.php
+msgid "this is not a valid table prefix"
+msgstr "das ist kein gültiges Tabellenpräfix"
+
+#: includes/Agent/Messages.php
+msgid "this is not a valid database name"
+msgstr "das ist kein gültiger Datenbankname"
+
+#: includes/Agent/Messages.php
+msgid "there is no WordPress in {folder}"
+msgstr "in {folder} gibt es kein WordPress"
+
+#: includes/Agent/Messages.php
+msgid "{folder} is not a folder"
+msgstr "{folder} ist kein Ordner"
+
+#: includes/Agent/Messages.php
+msgid "the site has too many files to look through all of them for other sites"
+msgstr "die Website hat zu viele Dateien, um sie alle nach anderen Websites zu durchsuchen"
+
+#: includes/Agent/Messages.php
+msgid "looking for other sites took too long and was stopped"
+msgstr "die Suche nach anderen Websites dauerte zu lange und wurde abgebrochen"
+
+#: includes/Agent/Messages.php
+msgid "some folders lie too deep to look into them for other sites"
+msgstr "einige Ordner liegen zu tief, um in ihnen nach anderen Websites zu suchen"
+
+#: includes/Agent/Messages.php
+msgid "some folders could not be read to look for other sites in them"
+msgstr "einige Ordner konnten nicht gelesen werden, um in ihnen nach anderen Websites zu suchen"
+
+#: includes/Agent/Messages.php
+msgid "cPanel's list of the document roots could not be read, so only other WordPress sites are found"
+msgstr "cPanels Liste der Document-Roots konnte nicht gelesen werden, daher werden nur andere WordPress-Websites gefunden"
+
+#: includes/Agent/Messages.php
+msgid "the files are from {files}, the database is from {database}: they may not belong together"
+msgstr "die Dateien sind vom {files}, die Datenbank ist vom {database}: Möglicherweise gehören sie nicht zusammen"
+
+#: includes/Agent/Messages.php
+msgid "this folder is not part of the WordPress site"
+msgstr "dieser Ordner gehört nicht zur WordPress-Website"
+
+#: includes/Agent/Messages.php
+msgid "wp-config.php cannot be downloaded from WordPress: it holds the password of the site's database"
+msgstr "wp-config.php kann nicht aus WordPress heruntergeladen werden: Die Datei enthält das Passwort der Datenbank der Website"
+
+#: includes/Agent/Messages.php
+msgid "this file or folder belongs to another site of the account"
+msgstr "diese Datei oder dieser Ordner gehört zu einer anderen Website des Kontos"
+
+#: includes/Agent/Messages.php
+msgid "this file or folder is not in this backup"
+msgstr "diese Datei oder dieser Ordner ist nicht in diesem Backup"
+
+#: includes/Agent/Messages.php
+msgid "download incomplete: {err}; the partial file ~/{file} could not be removed: its process was stopped by a signal"
+msgstr "Download unvollständig: {err}; die unvollständige Datei ~/{file} konnte nicht entfernt werden: Der Prozess wurde durch ein Signal gestoppt"
+
+#: includes/Agent/Messages.php
+msgid "download incomplete: {err}; the partial file ~/{file} could not be removed: its process made no progress"
+msgstr "Download unvollständig: {err}; die unvollständige Datei ~/{file} konnte nicht entfernt werden: Der Prozess kam nicht voran"
+
+#: includes/Agent/Messages.php
+msgid "download incomplete: {err}; the partial file ~/{file} could not be removed"
+msgstr "Download unvollständig: {err}; die unvollständige Datei ~/{file} konnte nicht entfernt werden"
+
+#: includes/Agent/Messages.php
+msgid "download incomplete: {err}; the partial file ~/{file} could not be removed: {why}"
+msgstr "Download unvollständig: {err}; die unvollständige Datei ~/{file} konnte nicht entfernt werden: {why}"
+
+#: includes/Agent/Messages.php
+msgid "this file or folder is not part of the WordPress site"
+msgstr "diese Datei oder dieser Ordner gehört nicht zur WordPress-Website"
+
+#: includes/Agent/Messages.php
+msgid "too many entries: this folder has more than {n} entries, too many to list; restore or download the whole folder instead"
+msgstr "zu viele Einträge: Dieser Ordner hat mehr als {n} Einträge, zu viele für eine Auflistung; stellen Sie stattdessen den ganzen Ordner wieder her oder laden Sie ihn herunter"
+
+#: includes/Agent/Messages.php
+msgid "{path} is not in this backup"
+msgstr "{path} ist nicht in diesem Backup"
+
+#: includes/Agent/Messages.php
+msgid "{path} is a {type}; restore the folder that contains it"
+msgstr "{path} ist vom Typ {type}; stellen Sie den Ordner wieder her, in dem es liegt"
+
+#: includes/Agent/Messages.php
+msgid "a folder in this path has a control character in its name: restore or download {folder} instead"
+msgstr "ein Ordner in diesem Pfad hat ein Steuerzeichen im Namen: Stellen Sie stattdessen {folder} wieder her oder laden Sie ihn herunter"
+
+#: includes/Agent/Messages.php
+msgid "this path has a control character in its name: restore or download its folder instead"
+msgstr "dieser Pfad hat ein Steuerzeichen im Namen: Stellen Sie stattdessen seinen Ordner wieder her oder laden Sie ihn herunter"
+
+#: includes/Agent/Messages.php
+msgid "{n} backup listings are already running for the account {account}; wait until they finish and try again"
+msgstr "für das Konto {account} laufen bereits Backup-Auflistungen ({n}); warten Sie, bis sie fertig sind, und versuchen Sie es erneut"
+
+#: includes/Agent/Messages.php
+msgid "the server is busy reading backups ({n} at a time); try again in a moment"
+msgstr "der Server ist mit dem Lesen von Backups ausgelastet ({n} gleichzeitig); versuchen Sie es gleich noch einmal"
+
+#: includes/Agent/Messages.php
+msgid "snapshot not found in this account's backups"
+msgstr "Snapshot nicht in den Backups dieses Kontos gefunden"
+
+#: includes/Agent/Messages.php
+msgid "bad snapshot id"
+msgstr "ungültige Snapshot-ID"
+
+#: includes/Agent/Messages.php
+msgid "choose a snapshot"
+msgstr "wählen Sie einen Snapshot"
+
+#: includes/Agent/Messages.php
+msgid "snapshot {snapshot} is not a backup of database {db}"
+msgstr "der Snapshot {snapshot} ist kein Backup der Datenbank {db}"
+
+#: includes/Agent/Messages.php
+msgid "the backup storage could not be read; the server administrator can see the details in WHM"
+msgstr "der Backup-Speicher konnte nicht gelesen werden; die Details sieht der Serveradministrator in WHM"
+
+#: includes/Agent/Messages.php
+msgid "no such job"
+msgstr "Auftrag nicht gefunden"
+
+#: includes/Agent/Messages.php
+msgid "job {id} is not queued any more"
+msgstr "Auftrag {id} ist nicht mehr in der Warteschlange"
+
+#: includes/Agent/Messages.php
+msgid "this job was queued in WHM; it can be canceled there"
+msgstr "dieser Auftrag wurde in WHM in die Warteschlange gestellt; dort kann er abgebrochen werden"
+
+#: includes/Agent/Messages.php
+msgid "the scheduled backup took this backup over; it can no longer be canceled"
+msgstr "dieses Backup wurde vom geplanten Backup übernommen; es kann nicht mehr abgebrochen werden"
+
+#: includes/Agent/Messages.php
+msgid "you already have {n} restores or downloads waiting; wait until one finishes"
+msgstr "Sie haben bereits wartende Wiederherstellungen oder Downloads ({n}); warten Sie, bis einer dieser Aufträge fertig ist"
+
+#: includes/Agent/Messages.php
+msgid "the backup service restarts once the work in progress is done: start the download again after the restart"
+msgstr "der Backup-Dienst startet neu, sobald die laufenden Arbeiten erledigt sind: Starten Sie den Download nach dem Neustart erneut"
+
+#: includes/Agent/Messages.php
+msgid "stopped after {limit}: the time limit of restores and downloads on this server"
+msgstr "nach {limit} gestoppt: das Zeitlimit für Wiederherstellungen und Downloads auf diesem Server"
+
+#: includes/Agent/Messages.php
+msgid "database {db} restored from {time} into {target}"
+msgstr "Datenbank {db} aus dem Backup vom {time} in {target} wiederhergestellt"
+
+#: includes/Agent/Messages.php
+msgid "database {db} does not exist any more; restore it into a new database"
+msgstr "die Datenbank {db} existiert nicht mehr; stellen Sie sie in eine neue Datenbank wieder her"
+
+#: includes/Agent/Messages.php
+msgid "not enough free space in {dir} for a safety copy of {db} (database data {size}; about {need} needed, {free} free)"
+msgstr "nicht genug freier Speicherplatz in {dir} für eine Sicherheitskopie von {db} (Datenbankdaten {size}; etwa {need} nötig, {free} frei)"
+
+#: includes/Agent/Messages.php
+msgid "the restore was ended: its process was stopped by a signal"
+msgstr "die Wiederherstellung wurde beendet: Ihr Prozess wurde durch ein Signal gestoppt"
+
+#: includes/Agent/Messages.php
+msgid "the restore was ended: its process made no progress"
+msgstr "die Wiederherstellung wurde beendet: Ihr Prozess kam nicht voran"
+
+#: includes/Agent/Messages.php
+msgid "the restore was ended: its process was killed"
+msgstr "die Wiederherstellung wurde beendet: Ihr Prozess wurde zwangsweise beendet"
+
+#: includes/Agent/Messages.php
+msgid "the restore was ended: its process ended unexpectedly"
+msgstr "die Wiederherstellung wurde beendet: Ihr Prozess endete unerwartet"
+
+#: includes/Agent/Messages.php
+msgid "not enough free space in your account (disk quota): free some space and try again"
+msgstr "nicht genug freier Speicherplatz in Ihrem Konto (Festplattenkontingent): Geben Sie Speicherplatz frei und versuchen Sie es erneut"
+
+#: includes/Agent/Messages.php
+msgid "not enough free space on the server's disk: your hosting provider can fix it"
+msgstr "nicht genug freier Speicherplatz auf der Festplatte des Servers: Ihr Hosting-Anbieter kann das beheben"
+
+#: includes/Agent/Messages.php
+msgid "entries that could not be restored: {n}"
+msgstr "Einträge, die nicht wiederhergestellt werden konnten: {n}"
+
+#: includes/Agent/Messages.php
+msgid "restored files and folders that did not get back their group from the backup: {n} (the web or mail server may not be able to read them; your hosting provider can fix it)"
+msgstr "wiederhergestellte Dateien und Ordner, die ihre Gruppe aus dem Backup nicht zurückerhalten haben: {n} (der Web- oder Mailserver kann sie möglicherweise nicht lesen; Ihr Hosting-Anbieter kann das beheben)"
+
+#: includes/Agent/Messages.php
+msgid "download ready: {file}"
+msgstr "Download bereit: {file}"
+
+#: includes/Agent/Messages.php
+msgid "wp-config.php is not in the download: it holds the password of the site's database"
+msgstr "wp-config.php ist nicht im Download: Die Datei enthält das Passwort der Datenbank der Website"
+
+#: includes/Agent/Messages.php
+msgid "other sites of the account are not in the download: {folders} and {n} more"
+msgstr "andere Websites des Kontos sind nicht im Download: {folders} und {n} weitere"
+
+#: includes/Agent/Messages.php
+msgid "other tables of the database are not in the download: they do not belong to this site (its prefix is {prefix})"
+msgstr "andere Tabellen der Datenbank sind nicht im Download: Sie gehören nicht zu dieser Website (deren Präfix ist {prefix})"
+
+#: includes/Agent/Messages.php
+msgid "stored procedures, functions and events of the database are not in the download: they belong to no single site"
+msgstr "gespeicherte Prozeduren, Funktionen und Events der Datenbank sind nicht im Download: Sie gehören zu keiner einzelnen Website"
+
+#: includes/Agent/Messages.php
+msgid "the tables of this site cannot be told apart safely in this backup of the database; the owner of the hosting account can download the whole database in cPanel"
+msgstr "in diesem Backup der Datenbank lassen sich die Tabellen dieser Website nicht sicher von den anderen trennen; der Inhaber des Hosting-Kontos kann die ganze Datenbank in cPanel herunterladen"
+
+#: includes/Agent/Messages.php
+msgid "other sites of the account are not in the download: {folders}"
+msgstr "andere Websites des Kontos sind nicht im Download: {folders}"
+
+#: includes/Agent/Messages.php
+msgid "download incomplete, nothing saved: {err}"
+msgstr "Download unvollständig, nichts gespeichert: {err}"
+
+#: includes/Agent/Messages.php
+msgid "the download was ended: its process was stopped by a signal"
+msgstr "der Download wurde beendet: Sein Prozess wurde durch ein Signal gestoppt"
+
+#: includes/Agent/Messages.php
+msgid "the download was ended: its process made no progress"
+msgstr "der Download wurde beendet: Sein Prozess kam nicht voran"
+
+#: includes/Agent/Messages.php
+msgid "the download was ended: its process was killed"
+msgstr "der Download wurde beendet: Sein Prozess wurde zwangsweise beendet"
+
+#: includes/Agent/Messages.php
+msgid "the download was ended: its process ended unexpectedly"
+msgstr "der Download wurde beendet: Sein Prozess endete unerwartet"
+
+#: includes/Agent/Messages.php
+msgid "the download could not be saved: {err}"
+msgstr "der Download konnte nicht gespeichert werden: {err}"
+
+#: includes/Agent/Messages.php
+msgid "there is not enough free space on the server to prepare this download; contact your provider"
+msgstr "auf dem Server ist nicht genug freier Speicherplatz, um diesen Download zu erstellen; wenden Sie sich an Ihren Anbieter"
+
+#: includes/Agent/Messages.php
+msgid "the server could not prepare this download; contact your provider, who can see the details in WHM"
+msgstr "der Server konnte diesen Download nicht erstellen; wenden Sie sich an Ihren Anbieter, der die Details in WHM sieht"
+
+#: includes/Agent/Messages.php
+msgid "the site is being restored now: this can no longer be canceled"
+msgstr "die Website wird bereits wiederhergestellt: Das lässt sich nicht mehr abbrechen"
+
+#: includes/Agent/Messages.php
+msgid "a restore of this site is already waiting or running"
+msgstr "eine Wiederherstellung dieser Website wartet oder läuft bereits"
+
+#: includes/Agent/Messages.php
+msgid "the backup has no WordPress in {folder}"
+msgstr "das Backup hat in {folder} kein WordPress"
+
+#: includes/Agent/Messages.php
+msgid "nothing was changed: {path} is not in this backup"
+msgstr "nichts wurde geändert: {path} ist nicht in diesem Backup"
+
+#: includes/Agent/Messages.php
+msgid "nothing was changed: the backup has nothing in {folder}, so restoring all files would delete what is there"
+msgstr "nichts wurde geändert: Das Backup hat in {folder} nichts, die Wiederherstellung aller Dateien würde also löschen, was jetzt dort ist"
+
+#: includes/Agent/Messages.php
+msgid "nothing was changed: the backup has no WordPress in {folder}"
+msgstr "nichts wurde geändert: Das Backup hat in {folder} kein WordPress"
+
+#: includes/Agent/Messages.php
+msgid "nothing was changed: the prepared files in ~/{dir} were changed or deleted meanwhile"
+msgstr "nichts wurde geändert: Die vorbereiteten Dateien in ~/{dir} wurden inzwischen geändert oder gelöscht"
+
+#: includes/Agent/Messages.php
+msgid "nothing was changed: the files cannot be put in place: {why}"
+msgstr "nichts wurde geändert: Die Dateien lassen sich nicht an ihren Platz bringen: {why}"
+
+#: includes/Agent/Messages.php
+msgid "nothing was changed: {n} of WordPress's own files could not be written: {why}"
+msgstr "nichts wurde geändert: Zahl der eigenen Dateien von WordPress, die sich nicht schreiben lassen: {n} ({why})"
+
+#: includes/Agent/Messages.php
+msgid "{n} of WordPress's own files could not be restored, so the site may not work: restore it again, or ask your hosting provider"
+msgstr "Zahl der eigenen Dateien von WordPress, die nicht wiederhergestellt werden konnten: {n}; die Website funktioniert möglicherweise nicht: Stellen Sie sie erneut wieder her oder wenden Sie sich an Ihren Hosting-Anbieter"
+
+#: includes/Agent/Messages.php
+msgid "nothing was changed: not enough free space on the server's disk to prepare the files (about {need} needed, {free} free)"
+msgstr "nichts wurde geändert: Auf der Festplatte des Servers ist nicht genug Platz, um die Dateien vorzubereiten (etwa {need} nötig, {free} frei)"
+
+#: includes/Agent/Messages.php
+msgid "nothing was changed: not enough free space in your account (disk quota) to prepare the files: about {need} needed, {free} free"
+msgstr "nichts wurde geändert: In Ihrem Konto ist nicht genug Platz (Speicherplatz-Kontingent), um die Dateien vorzubereiten: etwa {need} nötig, {free} frei"
+
+#: includes/Agent/Messages.php
+msgid "nothing was changed: your account may not have as many files as the preparation needs ({need} needed, {free} left)"
+msgstr "nichts wurde geändert: Ihr Konto darf nicht so viele Dateien haben, wie die Vorbereitung braucht ({need} nötig, {free} übrig)"
+
+#: includes/Agent/Messages.php
+msgid "the files of the WordPress site were not all restored from {time}: {created} created, {replaced} replaced, {deleted} deleted"
+msgstr "die Dateien der WordPress-Website wurden nicht alle vom {time} wiederhergestellt: {created} angelegt, {replaced} ersetzt, {deleted} gelöscht"
+
+#: includes/Agent/Messages.php
+msgid "the files of the WordPress site were restored from {time}: {created} created, {replaced} replaced, {deleted} deleted"
+msgstr "die Dateien der WordPress-Website wurden vom {time} wiederhergestellt: {created} angelegt, {replaced} ersetzt, {deleted} gelöscht"
+
+#: includes/Agent/Messages.php
+msgid "the chosen files were restored from {time}: {created} created, {replaced} replaced, {deleted} deleted"
+msgstr "die ausgewählten Dateien wurden vom {time} wiederhergestellt: {created} angelegt, {replaced} ersetzt, {deleted} gelöscht"
+
+#: includes/Agent/Messages.php
+msgid "other sites in the folders of this one, left as they are: {n}"
+msgstr "andere Websites in den Ordnern dieser Website, die unverändert blieben: {n}"
+
+#: includes/Agent/Messages.php
+msgid "the backup has another WordPress in {folder} that is not there now; it was not restored"
+msgstr "das Backup hat in {folder} ein weiteres WordPress, das jetzt nicht dort ist; es wurde nicht wiederhergestellt"
+
+#: includes/Agent/Messages.php
+msgid "wp-config.php files in other folders are never written or deleted; these are not as in the backup: {files}"
+msgstr "wp-config.php-Dateien in anderen Ordnern werden nie geschrieben oder gelöscht; diese stimmen nicht mit dem Backup überein: {files}"
+
+#: includes/Agent/Messages.php
+msgid "wp-config.php files in other folders are never written or deleted; these are not as in the backup: {files} and {n} more"
+msgstr "wp-config.php-Dateien in anderen Ordnern werden nie geschrieben oder gelöscht; diese stimmen nicht mit dem Backup überein: {files} und {n} weitere"
+
+#: includes/Agent/Messages.php
+msgid "nothing was changed: another site in the folders of this one could have been overwritten, as {err}"
+msgstr "nichts wurde geändert: Eine andere Website in den Ordnern dieser Website hätte überschrieben werden können, denn: {err}"
+
+#: includes/Agent/Messages.php
+msgid "cPanel's list of the account's domains cannot be read: {err}"
+msgstr "cPanels Liste der Domains des Kontos kann nicht gelesen werden: {err}"
+
+#: includes/Agent/Messages.php
+msgid "cPanel names no main domain of the account"
+msgstr "cPanel nennt keine Hauptdomain des Kontos"
+
+#: includes/Agent/Messages.php
+msgid "cPanel names no folder for these domains of the account: {domains}"
+msgstr "cPanel nennt für diese Domains des Kontos keinen Ordner: {domains}"
+
+#: includes/Agent/Messages.php
+msgid "nothing was changed: the folder ~/{dir} for the preparation of the files cannot be used: {err}"
+msgstr "nichts wurde geändert: Der Ordner ~/{dir} für die Vorbereitung der Dateien lässt sich nicht verwenden: {err}"
+
+#: includes/Agent/Messages.php
+msgid "nothing was changed: the files of the backup could not be prepared: {err}"
+msgstr "nichts wurde geändert: Die Dateien des Backups konnten nicht vorbereitet werden: {err}"
+
+#: includes/Agent/Messages.php
+msgid "nothing was changed: {err}"
+msgstr "nichts wurde geändert: {err}"
+
+#: includes/Agent/Messages.php
+msgid "the files of the site could not all be put in place, so it may be half restored: {err}; restore it again"
+msgstr "die Dateien der Website konnten nicht alle an ihren Platz gebracht werden, sie ist also möglicherweise nur halb wiederhergestellt: {err}; stellen Sie sie erneut wieder her"
+
+#: includes/Agent/Messages.php
+msgid "a chosen file or folder belongs to another site, which is not part of this one"
+msgstr "eine ausgewählte Datei oder ein ausgewählter Ordner gehört zu einer anderen Website, die kein Teil von dieser ist"
+
+#: includes/Agent/Messages.php
+msgid "WordPress's own files cannot be restored one by one from a backup with another WordPress version: restore all files"
+msgstr "die eigenen Dateien von WordPress lassen sich nicht einzeln aus einem Backup mit einer anderen WordPress-Version wiederherstellen: Stellen Sie alle Dateien wieder her"
+
+#: includes/Agent/Messages.php
+msgid "the site is in the folder in which cpKamra prepares restores: move it out of ~/{dir}"
+msgstr "die Website liegt in dem Ordner, in dem cpKamra Wiederherstellungen vorbereitet: Verschieben Sie sie aus ~/{dir}"
+
+#: includes/Agent/Messages.php
+msgid "scope must be everything, files, database or paths"
+msgstr "scope muss everything, files, database oder paths sein"
+
+#: includes/Agent/Messages.php
+msgid "the request names a backup that its scope does not restore"
+msgstr "die Anfrage nennt ein Backup, das ihr scope nicht wiederherstellt"
+
+#: includes/Agent/Messages.php
+msgid "the request must name the site's database and its table prefix"
+msgstr "die Anfrage muss die Datenbank der Website und ihr Tabellenpräfix nennen"
+
+#: includes/Agent/Messages.php
+msgid "the request names files that its scope does not restore"
+msgstr "die Anfrage nennt Dateien, die ihr scope nicht wiederherstellt"
+
+#: includes/Agent/Messages.php
+msgid "choose the files and folders to restore"
+msgstr "wählen Sie die Dateien und Ordner für die Wiederherstellung aus"
+
+#: includes/Agent/Messages.php
+msgid "choose at most {n} files and folders; for more, choose the folder they are in"
+msgstr "zu viele Dateien und Ordner ausgewählt (höchstens {n}); für mehr wählen Sie den Ordner aus, in dem sie liegen"
+
+#: includes/Agent/Messages.php
+msgid "this is not a valid site number"
+msgstr "das ist keine gültige Website-Nummer"
+
+#: includes/Agent/Messages.php
+msgid "this is not a valid opcache setting"
+msgstr "das ist keine gültige OPcache-Einstellung"
+
+#: includes/Agent/Messages.php
+msgid "choose files and folders below the folders of the WordPress site"
+msgstr "wählen Sie Dateien und Ordner unterhalb der Ordner der WordPress-Website aus"
+
+#: includes/Agent/Messages.php
+msgid "wp-config.php is never restored: it holds the site's settings for this server"
+msgstr "wp-config.php wird nie wiederhergestellt: Die Datei enthält die Einstellungen der Website für diesen Server"
+
+#: includes/Agent/Messages.php
+msgid "the plugin that runs this restore cannot be restored with it"
+msgstr "das Plugin, das diese Wiederherstellung ausführt, kann nicht mit ihr wiederhergestellt werden"
+
+#: includes/Agent/Messages.php
+msgid "the backup has WordPress {backup}, the site has {live}: confirm the other version to restore it"
+msgstr "das Backup hat WordPress {backup}, die Website hat {live}: Bestätigen Sie die andere Version, um sie wiederherzustellen"
+
+#: includes/Agent/Messages.php
+msgid "nothing was changed: WordPress is being updated right now (its .maintenance file is new); try again when the update has ended"
+msgstr "nichts wurde geändert: WordPress wird gerade aktualisiert (seine Datei .maintenance ist neu); versuchen Sie es erneut, wenn das Update beendet ist"
+
+#: includes/Agent/Messages.php
+msgid "the database {db} of the WordPress site was restored from {time}"
+msgstr "die Datenbank {db} der WordPress-Website wurde vom {time} wiederhergestellt"
+
+#: includes/Agent/Messages.php
+msgid "the database as it was at {time}, before the restore, is in {path} (gzip-compressed SQL)"
+msgstr "die Datenbank im Stand von {time}, vor der Wiederherstellung, liegt in {path} (gzip-komprimiertes SQL)"
+
+#: includes/Agent/Messages.php
+msgid "the WordPress plugin could not be told that the site was restored ({err}): clear the site's caches yourself"
+msgstr "dem WordPress-Plugin konnte nicht mitgeteilt werden, dass die Website wiederhergestellt wurde ({err}): Leeren Sie die Caches der Website selbst"
+
+#: includes/Agent/Messages.php
+msgid "the site is still in maintenance ({err}): it opens by itself within ten minutes"
+msgstr "die Website ist noch im Wartungsmodus ({err}): Sie öffnet sich innerhalb von zehn Minuten von selbst"
+
+#: includes/Agent/Messages.php
+msgid "the restore was interrupted and could not go on, so the site's files were not changed, but its database may already be the backup's: {err}; restore the site again"
+msgstr "die Wiederherstellung wurde unterbrochen und konnte nicht fortgesetzt werden, daher wurden die Dateien der Website nicht geändert, aber ihre Datenbank kann bereits die des Backups sein: {err}; stellen Sie die Website erneut wieder her"
+
+#: includes/Agent/Messages.php
+msgid "this is not a valid plugin name"
+msgstr "das ist kein gültiger Plugin-Name"
+
+#: includes/Agent/Messages.php
+msgid "the plugin's folder must be below the folders of the WordPress site and hold the plugin"
+msgstr "der Ordner des Plugins muss unterhalb der Ordner der WordPress-Website liegen und das Plugin enthalten"
+
+#: includes/Agent/Messages.php
+msgid "the tables of the site in database {db} were restored, but the old ones, named {old}…, could not be removed yet: {err}. The agent tries again; the database as it was at {time}, before the restore, is in {path} (gzip-compressed SQL)"
+msgstr "die Tabellen der Website in der Datenbank {db} wurden wiederhergestellt, aber die alten mit den Namen {old}… konnten noch nicht entfernt werden: {err}. Der Agent versucht es erneut; die Datenbank im Stand von {time}, vor der Wiederherstellung, liegt unter {path} (gzip-komprimiertes SQL)"
+
+#: includes/Agent/Messages.php
+msgid "the tables of the site in database {db} were restored, but not yet all of their foreign keys and CHECK constraints: {err}. The agent tries again; the database as it was at {time}, before the restore, is in {path} (gzip-compressed SQL)"
+msgstr "die Tabellen der Website in der Datenbank {db} wurden wiederhergestellt, aber noch nicht alle ihre Fremdschlüssel und CHECK-Bedingungen: {err}. Der Agent versucht es erneut; die Datenbank im Stand von {time}, vor der Wiederherstellung, liegt unter {path} (gzip-komprimiertes SQL)"
+
+#: includes/Agent/Messages.php
+msgid "the tables of the site in database {db} were restored, but not yet all of its views and triggers: {err}. The agent tries again; the database as it was at {time}, before the restore, is in {path} (gzip-compressed SQL)"
+msgstr "die Tabellen der Website in der Datenbank {db} wurden wiederhergestellt, aber noch nicht alle ihre Views und Trigger: {err}. Der Agent versucht es erneut; die Datenbank im Stand von {time}, vor der Wiederherstellung, liegt unter {path} (gzip-komprimiertes SQL)"
+
+#: includes/Agent/Messages.php
+msgid "the tables of the site in database {db} were restored, but perhaps not yet all of their foreign keys, views and triggers: {err}"
+msgstr "die Tabellen der Website in der Datenbank {db} wurden wiederhergestellt, aber vielleicht noch nicht alle ihre Fremdschlüssel, Views und Trigger: {err}"
+
+#: includes/Agent/Messages.php
+msgid "the foreign key {key} of table {table}, which does not belong to the site, was removed, as the restored table {ref} cannot take it"
+msgstr "der Fremdschlüssel {key} der Tabelle {table}, die nicht zur Website gehört, wurde entfernt, da er nicht auf die wiederhergestellte Tabelle {ref} verweisen kann"
+
+#: includes/Agent/Messages.php
+msgid "the constraint {name} of table {table} could not be restored; the backup has it as {definition}"
+msgstr "die Bedingung {name} der Tabelle {table} konnte nicht wiederhergestellt werden; im Backup lautet sie {definition}"
+
+#: includes/Agent/Messages.php
+msgid "the trigger {name} of table {table} could not be restored: {err}"
+msgstr "der Trigger {name} der Tabelle {table} konnte nicht wiederhergestellt werden: {err}"
+
+#: includes/Agent/Messages.php
+msgid "the view {name} could not be restored: {err}"
+msgstr "die View {name} konnte nicht wiederhergestellt werden: {err}"
+
+#: includes/Agent/Messages.php
+msgid "the list of active plugins of the backup was left as it is, as it does not have the form WordPress gives it; if the plugin {plugin} is not active now, activate it in WordPress"
+msgstr "die Liste der aktiven Plugins aus dem Backup blieb unverändert, da sie nicht die Form hat, die WordPress ihr gibt; falls das Plugin {plugin} jetzt nicht aktiv ist, aktivieren Sie es in WordPress"
+
+#: includes/Agent/Messages.php
+msgid "the backup has no table {table}, so the plugin that restored this site is not active in it; activate it in WordPress"
+msgstr "das Backup hat keine Tabelle {table}, daher ist das Plugin, das diese Website wiederhergestellt hat, darin nicht aktiv; aktivieren Sie es in WordPress"
+
+#: includes/Agent/Messages.php
+msgid "the restore's journal could not be written: {err}"
+msgstr "das Journal der Wiederherstellung konnte nicht geschrieben werden: {err}"
+
+#: includes/Agent/Messages.php
+msgid "table {table}, which does not belong to the site, has a foreign key to {ref}, and the backup has no such table; remove the foreign key {key}, or restore the whole database"
+msgstr "die Tabelle {table}, die nicht zur Website gehört, hat einen Fremdschlüssel auf {ref}, und das Backup hat keine solche Tabelle; entfernen Sie den Fremdschlüssel {key} oder stellen Sie die ganze Datenbank wieder her"
+
+#: includes/Agent/Messages.php
+msgid "table {table}, which does not belong to the site, has a foreign key to {ref} that the backup's table cannot take ({err}); remove the foreign key {key}, or restore the whole database"
+msgstr "die Tabelle {table}, die nicht zur Website gehört, hat einen Fremdschlüssel auf {ref}, der nicht auf die Tabelle aus dem Backup verweisen kann ({err}); entfernen Sie den Fremdschlüssel {key} oder stellen Sie die ganze Datenbank wieder her"
+
+#: includes/Agent/Messages.php
+msgid "the view {view}, which does not belong to the site, uses a table or column that the restored tables do not have; backups of database {db} fail until you change or remove it"
+msgstr "die View {view}, die nicht zur Website gehört, verwendet eine Tabelle oder Spalte, die die wiederhergestellten Tabellen nicht haben; Backups der Datenbank {db} schlagen fehl, bis Sie sie ändern oder entfernen"
+
+#: includes/Agent/Messages.php
+msgid "table {table}, which does not belong to the site, has rows that refer to rows the restored table {ref} does not have (foreign key {key}, number of rows: {n}). They were left as they are"
+msgstr "die Tabelle {table}, die nicht zur Website gehört, hat Zeilen, die auf nicht vorhandene Zeilen der wiederhergestellten Tabelle {ref} verweisen (Fremdschlüssel {key}, Anzahl der Zeilen: {n}). Sie wurden nicht verändert"
+
+#: includes/Agent/Messages.php
+msgid "it could not be checked whether table {table}, which does not belong to the site, has rows that refer to rows the restored table {ref} does not have (foreign key {key}): {err}"
+msgstr "es konnte nicht geprüft werden, ob die Tabelle {table}, die nicht zur Website gehört, Zeilen hat, die auf nicht vorhandene Zeilen der wiederhergestellten Tabelle {ref} verweisen (Fremdschlüssel {key}): {err}"
+
+#: includes/Agent/Messages.php
+msgid "the restored table {table} has rows that refer to rows table {ref}, which does not belong to the site, does not have (foreign key {key}, number of rows: {n}). They are as in the backup"
+msgstr "die wiederhergestellte Tabelle {table} hat Zeilen, die auf nicht vorhandene Zeilen der Tabelle {ref} verweisen, die nicht zur Website gehört (Fremdschlüssel {key}, Anzahl der Zeilen: {n}). Sie sind so wie im Backup"
+
+#: includes/Agent/Messages.php
+msgid "it could not be checked whether the restored table {table} has rows that refer to rows which a table outside the site does not have (foreign key {key}): {err}"
+msgstr "es konnte nicht geprüft werden, ob die wiederhergestellte Tabelle {table} Zeilen hat, die auf nicht vorhandene Zeilen einer Tabelle verweisen, die nicht zur Website gehört (Fremdschlüssel {key}): {err}"
+
+#: includes/Agent/Messages.php
+msgid "the foreign key {key} of the restored table {table} refers to table {ref}, which does not exist: no row with a value in this key can be written. Remove the key, or restore that table too"
+msgstr "der Fremdschlüssel {key} der wiederhergestellten Tabelle {table} verweist auf die Tabelle {ref}, die es nicht gibt: Zeilen mit einem Wert in diesem Schlüssel können nicht geschrieben werden. Entfernen Sie den Schlüssel oder stellen Sie auch diese Tabelle wieder her"
+
+#: includes/Agent/Messages.php
+msgid "the time for this check, {seconds} seconds, was not enough"
+msgstr "die Zeit für diese Prüfung, {seconds} Sekunden, reichte nicht aus"
+
+#: includes/Agent/Messages.php
+msgid "the backup service was stopped"
+msgstr "der Backup-Dienst wurde gestoppt"
+
+#: includes/Agent/Messages.php
+msgid "another WordPress site with the prefix of table {table} was installed in the database while the restore ran"
+msgstr "während der Wiederherstellung wurde in der Datenbank eine weitere WordPress-Website installiert, mit deren Präfix der Name der Tabelle {table} beginnt"
+
+#: includes/Agent/Messages.php
+msgid "the tables of the site in database {db} were being replaced when the restore was stopped: {err}. The agent tries again to finish it; the database as it was at {time}, before the restore, is in {path} (gzip-compressed SQL)"
+msgstr "die Wiederherstellung wurde angehalten, während die Tabellen der Website in der Datenbank {db} ersetzt wurden: {err}. Der Agent versucht erneut, sie abzuschließen; die Datenbank im Stand von {time}, vor der Wiederherstellung, liegt unter {path} (gzip-komprimiertes SQL)"
+
+#: includes/Agent/Messages.php
+msgid "database {db} was not changed, as an earlier restore of a WordPress site in it has not ended yet: {err}"
+msgstr "die Datenbank {db} wurde nicht geändert, da eine frühere Wiederherstellung einer WordPress-Website darin noch nicht beendet ist: {err}"
+
+#: includes/Agent/Messages.php
+msgid "the views and triggers of the backup are longer than {size}"
+msgstr "die Views und Trigger des Backups sind länger als {size}"
+
+#: includes/Agent/Messages.php
+msgid "the backup has the tables {table} and {other}, which are one name on this server"
+msgstr "das Backup hat die Tabellen {table} und {other}, deren Namen auf diesem Server gleich sind"
+
+#: includes/Agent/Messages.php
+msgid "this backup of database {db} has no WordPress tables with the prefix {prefix}"
+msgstr "dieses Backup der Datenbank {db} hat keine WordPress-Tabellen mit dem Präfix {prefix}"
+
+#: includes/Agent/Messages.php
+msgid "the backup of database {db} also has stored procedures, functions or events; they belong to no single site and were not restored"
+msgstr "das Backup der Datenbank {db} enthält auch gespeicherte Prozeduren, Funktionen oder Events; sie gehören zu keiner einzelnen Website und wurden nicht wiederhergestellt"
+
+#: includes/Agent/Messages.php
+msgid "not enough free space in {dir} for the temporary tables of the restore (about {need} needed, {free} free)"
+msgstr "nicht genug freier Speicherplatz in {dir} für die temporären Tabellen der Wiederherstellung (etwa {need} nötig, {free} frei)"
+
+#: includes/Agent/Messages.php
+msgid "the import was stopped as the free space in {dir} ran out ({free} left)"
+msgstr "der Import wurde angehalten, da der freie Speicherplatz in {dir} zu Ende ging ({free} übrig)"
+
+#: includes/Agent/Messages.php
+msgid "something else changed the temporary tables of the restore while it ran"
+msgstr "etwas anderes hat die temporären Tabellen der Wiederherstellung geändert, während sie lief"
+
+#: includes/Agent/Messages.php
+msgid "the server does not let the agent create the views and triggers of the backup: {err}"
+msgstr "der Server lässt den Agenten die Views und Trigger des Backups nicht anlegen: {err}"
+
+#: includes/Agent/Messages.php
+msgid "no safety copy of it could be made: {err}"
+msgstr "es konnte keine Sicherheitskopie davon erstellt werden: {err}"
+
+#: includes/Agent/Messages.php
+msgid "a step of the restore's earlier run still runs on the MySQL server"
+msgstr "ein Schritt des früheren Laufs der Wiederherstellung läuft noch auf dem MySQL-Server"
+
+#: includes/Agent/Messages.php
+msgid "canceled"
+msgstr "abgebrochen"
+
+#: includes/Agent/Messages.php
+msgid "database {db} was not changed: {err}"
+msgstr "die Datenbank {db} wurde nicht geändert: {err}"
+
+#: includes/Agent/Messages.php
+msgid "the restore could not write the files: {err}"
+msgstr "die Wiederherstellung konnte die Dateien nicht schreiben: {err}"
+
+#: includes/Agent/Messages.php
+msgid "import into {db}: {err}"
+msgstr "Import in {db}: {err}"
+
+#: includes/Agent/Messages.php
+msgid "nothing was changed: what this backup left out on purpose could not be read, so an overwrite could delete those files; try again, or restore without overwrite: {err}"
+msgstr "es wurde nichts geändert: Was dieses Backup absichtlich ausgelassen hat, konnte nicht gelesen werden, daher könnte ein Überschreiben diese Dateien löschen; versuchen Sie es erneut, oder stellen Sie ohne Überschreiben wieder her: {err}"
+
+#: includes/Agent/Messages.php
+msgid "nothing was changed: this backup's record of what it left out on purpose (account.json) is damaged or too large, so an overwrite from this backup could delete those files; overwrite from another backup, or restore with merge or into a new folder: {err}"
+msgstr "es wurde nichts geändert: Die Aufzeichnung dieses Backups darüber, was es absichtlich ausgelassen hat (account.json), ist beschädigt oder zu groß, daher könnte ein Überschreiben aus diesem Backup diese Dateien löschen; überschreiben Sie aus einem anderen Backup, oder stellen Sie mit Zusammenführen oder in einen neuen Ordner wieder her: {err}"
+
+#: includes/Agent/Messages.php
+msgid "a safety copy of {db} from an earlier attempt of this restore is still at {path}; the database may not be as it was: check it (the file is gzip-compressed SQL), then remove the file and try again"
+msgstr "eine Sicherheitskopie von {db} aus einem früheren Versuch dieser Wiederherstellung liegt noch unter {path}; die Datenbank ist möglicherweise nicht mehr wie vorher: Prüfen Sie sie (die Datei ist gzip-komprimiertes SQL), entfernen Sie dann die Datei und versuchen Sie es erneut"
+
+#: includes/Agent/Messages.php
+msgid "the SQL dump contains a statement that a database restore does not run: {statement}"
+msgstr "der SQL-Dump enthält eine Anweisung, die eine Datenbankwiederherstellung nicht ausführt: {statement}"
+
+#: includes/Agent/Messages.php
+msgid "the SQL dump contains a statement longer than {size}, the longest a database restore checks (a very large row); download the dump and import it by hand with the mysql client and its option --max-allowed-packet=1G (the server's max_allowed_packet must be at least as large as the statement)"
+msgstr "der SQL-Dump enthält eine Anweisung, die länger ist als {size}, die größte Länge, die eine Datenbankwiederherstellung prüft (eine sehr große Zeile); laden Sie den Dump herunter und importieren Sie ihn von Hand mit dem mysql-Client und seiner Option --max-allowed-packet=1G (max_allowed_packet des Servers muss mindestens so groß sein wie die Anweisung)"
+
+#: includes/Agent/Messages.php
+msgid "the SQL dump has version comments, and the database server's version could not be read: {err}"
+msgstr "der SQL-Dump enthält Versionskommentare, und die Version des Datenbankservers konnte nicht gelesen werden: {err}"
+
+#: includes/Agent/Messages.php
+msgid "the MySQL server ended the import ({line}): a statement in the dump is probably longer than the server's max_allowed_packet ({size}); raise it (at most 1G: SET GLOBAL max_allowed_packet, and in the [mysqld] section of /etc/my.cnf so that it stays), then restore again"
+msgstr "der MySQL-Server hat den Import beendet ({line}): Eine Anweisung im Dump ist wahrscheinlich länger als max_allowed_packet des Servers ({size}); erhöhen Sie den Wert (höchstens 1G: SET GLOBAL max_allowed_packet, und im Abschnitt [mysqld] von /etc/my.cnf, damit er bleibt) und stellen Sie dann erneut wieder her"
+
+#: includes/Agent/Messages.php
+msgid "the MySQL server ended the import ({line}): a statement in the dump is probably longer than the server's max_allowed_packet; raise it (at most 1G: SET GLOBAL max_allowed_packet, and in the [mysqld] section of /etc/my.cnf so that it stays), then restore again"
+msgstr "der MySQL-Server hat den Import beendet ({line}): Eine Anweisung im Dump ist wahrscheinlich länger als max_allowed_packet des Servers; erhöhen Sie den Wert (höchstens 1G: SET GLOBAL max_allowed_packet, und im Abschnitt [mysqld] von /etc/my.cnf, damit er bleibt) und stellen Sie dann erneut wieder her"
+
+#: includes/Agent/Messages.php
+msgid "the SQL dump has a view, trigger, routine or event made in phpMyAdmin: its DEFINER {user} is a temporary cPanel session user, and a restore creates objects only for the account's own MySQL users. Download the dump, replace that DEFINER with the account's MySQL user and import it by hand; objects created again with the account's user restore from later backups"
+msgstr "der SQL-Dump enthält eine View, einen Trigger, eine Routine oder ein Event, die in phpMyAdmin angelegt wurden: Ihr DEFINER {user} ist ein temporärer cPanel-Sitzungsbenutzer, und eine Wiederherstellung legt Objekte nur für die eigenen MySQL-Benutzer des Kontos an. Laden Sie den Dump herunter, ersetzen Sie diesen DEFINER durch den MySQL-Benutzer des Kontos und importieren Sie ihn von Hand; Objekte, die mit dem Benutzer des Kontos neu angelegt werden, lassen sich aus späteren Backups wiederherstellen"
+
+#: includes/Agent/Messages.php
+msgid "the view {view} uses a table, a column or a function that does not exist, or one that is not in the account's own databases; correct the view or delete it ({err})"
+msgstr "die View {view} verwendet eine Tabelle, eine Spalte oder eine Funktion, die nicht existiert oder nicht in den eigenen Datenbanken des Kontos liegt; korrigieren oder löschen Sie die View ({err})"
+
+#: includes/Agent/Messages.php
+msgid "MySQL runs with super_read_only, which does not let cpKamra make the temporary user it reads databases with; switch super_read_only off on this server"
+msgstr "MySQL läuft mit super_read_only, daher kann cpKamra den temporären Benutzer, mit dem es Datenbanken liest, nicht anlegen; schalten Sie super_read_only auf diesem Server aus"
+
+#: includes/Agent/Messages.php
+msgid "MySQL {version} cannot let a temporary user read the stored routines that {db} has; update MySQL to 8.0.20 or later"
+msgstr "MySQL {version} kann einem temporären Benutzer nicht erlauben, die gespeicherten Routinen von {db} zu lesen; aktualisieren Sie MySQL auf 8.0.20 oder neuer"
+
+#: includes/Agent/Messages.php
+msgid "the temporary MySQL user it is read with could not be made: {err}"
+msgstr "der temporäre MySQL-Benutzer, mit dem sie gelesen wird, konnte nicht angelegt werden: {err}"
+
+#: includes/Agent/Messages.php
+msgid "the temporary MySQL user it is read with cannot log in: {err}"
+msgstr "der temporäre MySQL-Benutzer, mit dem sie gelesen wird, kann sich nicht anmelden: {err}"
+
+#: includes/Agent/Messages.php
+msgid "the MySQL server gives its users sessions with {variable} = {value}, in which a dump would not hold all of {db}; remove that from init_connect and from the [mysqld] section of /etc/my.cnf (the value it needs is {want})"
+msgstr "der MySQL-Server gibt seinen Benutzern Sitzungen mit {variable} = {value}, in denen ein Dump nicht alles von {db} enthielte; entfernen Sie das aus init_connect und aus dem Abschnitt [mysqld] der /etc/my.cnf (nötig ist der Wert {want})"
+
+#: includes/Agent/Messages.php
+msgid "the MySQL administrator that cpKamra uses cannot let a temporary user read the stored routines that {db} has: {err}"
+msgstr "der MySQL-Administrator, den cpKamra verwendet, kann einem temporären Benutzer nicht erlauben, die gespeicherten Routinen von {db} zu lesen: {err}"
+
+#: includes/Agent/Messages.php
+msgid "MySQL runs with {variable} on, so the temporary user of a restore cannot write into the database; switch it off on this server, then restore again"
+msgstr "MySQL läuft mit eingeschaltetem {variable}, daher kann der temporäre Benutzer einer Wiederherstellung nicht in die Datenbank schreiben; schalten Sie es auf diesem Server aus, und stellen Sie dann erneut wieder her"
+
+#: includes/Agent/Messages.php
+msgid "MySQL {version} cannot let a temporary user create the views that {db} has; update to MySQL 8.0 or MariaDB 10.6, or later"
+msgstr "MySQL {version} kann einem temporären Benutzer nicht erlauben, die Views von {db} anzulegen; aktualisieren Sie auf MySQL 8.0 oder MariaDB 10.6 oder neuer"
+
+#: includes/Agent/Messages.php
+msgid "the view {view} uses the database {other}, which is not one of this account's, and a restore can use only the account's own databases; if the view is in the database now and no longer needed, delete it and restore again, otherwise the server's administrator can import the dump by hand"
+msgstr "die View {view} verwendet die Datenbank {other}, die nicht zu diesem Konto gehört, und eine Wiederherstellung kann nur die eigenen Datenbanken des Kontos verwenden; wenn die View jetzt in der Datenbank ist und nicht mehr gebraucht wird, löschen Sie sie und stellen Sie erneut wieder her, andernfalls kann der Administrator des Servers den Dump von Hand importieren"
+
+#: includes/Agent/Messages.php
+msgid "the view {view} uses the database {other}, whose name is too long for a MySQL grant of its own, and a grant for it would also reach a database that is not this account's; rename that database, or let the server's administrator import the dump by hand"
+msgstr "die View {view} verwendet die Datenbank {other}, deren Name zu lang für eine eigene MySQL-Berechtigung ist, und eine Berechtigung dafür würde auch eine Datenbank erfassen, die nicht zu diesem Konto gehört; benennen Sie diese Datenbank um oder lassen Sie den Administrator des Servers den Dump von Hand importieren"
+
+#: includes/Agent/Messages.php
+msgid "the name {db} is too long for a MySQL grant of its own, and a grant for it would also reach a database that is not this account's; rename the database"
+msgstr "der Name {db} ist zu lang für eine eigene MySQL-Berechtigung, und eine Berechtigung dafür würde auch eine Datenbank erfassen, die nicht zu diesem Konto gehört; benennen Sie die Datenbank um"
+
+#: includes/Agent/Messages.php
+msgid "the table {table} has no primary key, and the MySQL server accepts no such table as long as {variable} is on; switch it off on this server for the restore, then restore again"
+msgstr "die Tabelle {table} hat keinen Primärschlüssel, und der MySQL-Server nimmt eine solche Tabelle nicht an, solange {variable} eingeschaltet ist; schalten Sie die Variable auf diesem Server für die Wiederherstellung aus und starten Sie die Wiederherstellung dann erneut"
+
+#: includes/Agent/Messages.php
+msgid "the temporary MySQL user it is restored with could not be made: {err}"
+msgstr "der temporäre MySQL-Benutzer, mit dem sie wiederhergestellt wird, konnte nicht angelegt werden: {err}"
+
+#: includes/Agent/Messages.php
+msgid "the temporary MySQL user it is restored with cannot log in: {err}"
+msgstr "der temporäre MySQL-Benutzer, mit dem sie wiederhergestellt wird, kann sich nicht anmelden: {err}"
+
+#: includes/Agent/Messages.php
+msgid "the MySQL administrator that cpKamra uses cannot let a temporary user create the views, routines, triggers and events that {db} has for the account's MySQL users: {err}"
+msgstr "der MySQL-Administrator, den cpKamra verwendet, kann einem temporären Benutzer nicht erlauben, die Views, Routinen, Trigger und Events von {db} für die MySQL-Benutzer des Kontos anzulegen: {err}"
+
+#: includes/Agent/Messages.php
+msgid "the MySQL administrator that cpKamra uses cannot let a temporary user create the functions and triggers that {db} has, as the server writes a binary log; switch log_bin_trust_function_creators on (SET GLOBAL log_bin_trust_function_creators = 1, and in the [mysqld] section of /etc/my.cnf so that it stays), then restore again: {err}"
+msgstr "der MySQL-Administrator, den cpKamra verwendet, kann einem temporären Benutzer nicht erlauben, die Funktionen und Trigger von {db} anzulegen, da der Server ein Binärlog schreibt; schalten Sie log_bin_trust_function_creators ein (SET GLOBAL log_bin_trust_function_creators = 1, und im Abschnitt [mysqld] von /etc/my.cnf, damit es so bleibt), und stellen Sie dann erneut wieder her: {err}"
+
+#: includes/Agent/Messages.php
+msgid "the SQL dump has something that a restore cannot check: a package, or a routine, trigger or event created with the sql_mode ANSI_QUOTES, ORACLE or NO_BACKSLASH_ESCAPES. The server's administrator can import the dump by hand. It was found at: {statement}"
+msgstr "der SQL-Dump enthält etwas, das eine Wiederherstellung nicht prüfen kann: ein Paket (PACKAGE) oder eine Routine, einen Trigger oder ein Event, angelegt mit dem sql_mode ANSI_QUOTES, ORACLE oder NO_BACKSLASH_ESCAPES. Der Administrator des Servers kann den Dump von Hand importieren. Die Stelle: {statement}"
+
+#. translators: 1: WordPress version, 2: PHP version, 3: PHP version
+#: includes/Restore/Compat.php
+#, php-format
+msgid "WordPress %1$s needs PHP %2$s or newer, and this site uses PHP %3$s."
+msgstr "WordPress %1$s benötigt PHP %2$s oder neuer, und diese Website verwendet PHP %3$s."
+
+#. translators: 1: PHP version, 2: WordPress version, 3: WordPress version
+#: includes/Restore/Compat.php
+#, php-format
+msgid "WordPress supports PHP %1$s only from version %2$s on, and this site uses it. If the site did not run like this at the time of the backup, WordPress %3$s may show errors or not start at all."
+msgstr "WordPress unterstützt PHP %1$s, das diese Website verwendet, erst ab Version %2$s. Falls die Website zum Zeitpunkt des Backups nicht so lief, zeigt WordPress %3$s eventuell Fehler oder startet gar nicht."
+
+#: includes/Restore/Order.php
+msgid "Choose what to restore."
+msgstr "Wählen Sie aus, was wiederhergestellt werden soll."
+
+#: includes/Restore/Order.php
+msgid "This backup does not hold the database of this site."
+msgstr "Dieses Backup enthält die Datenbank dieser Website nicht."
+
+#: includes/Restore/Order.php
+msgid "This backup does not hold the files of this site."
+msgstr "Dieses Backup enthält die Dateien dieser Website nicht."
+
+#: includes/Restore/Order.php
+msgid "The files of this backup have no WordPress in the folder of this site, so only single files and folders can be restored from them."
+msgstr "Die Dateien dieses Backups enthalten kein WordPress im Ordner dieser Website, daher können daraus nur einzelne Dateien und Ordner wiederhergestellt werden."
+
+#: includes/Restore/Order.php
+msgid "Tick at least one file or folder."
+msgstr "Markieren Sie mindestens eine Datei oder einen Ordner."
+
+#. translators: %s: number of files and folders
+#: includes/Restore/Order.php
+#, php-format
+msgid "These are too many: choose at most %s files and folders at once, or a folder that holds them."
+msgstr "Das sind zu viele: Wählen Sie höchstens %s Dateien und Ordner auf einmal aus oder einen Ordner, der sie enthält."
+
+#: includes/Restore/Order.php
+msgid "This is not a part of this site."
+msgstr "Das gehört nicht zu dieser Website."
+
+#: includes/Restore/Order.php
+msgid "Stays as it is: it holds the present access to the database."
+msgstr "Bleibt, wie es ist: Die Datei enthält die aktuellen Zugangsdaten der Datenbank."
+
+#: includes/Restore/Order.php
+msgid "Stays as it is: this plugin runs the restore."
+msgstr "Bleibt, wie es ist: Dieses Plugin führt die Wiederherstellung durch."
+
+#: includes/Restore/Order.php
+msgid "Stays as it is: this is another site."
+msgstr "Bleibt, wie es ist: Das ist eine andere Website."
+
+#: includes/Restore/Order.php
+msgid "Part of WordPress, which this backup does not have in the folder of this site."
+msgstr "Teil von WordPress, das dieses Backup im Ordner dieser Website nicht enthält."
+
+#. translators: %s: WordPress version
+#: includes/Restore/Order.php
+#, php-format
+msgid "Part of WordPress %s, another version than the one of the site: it can only come back with all files."
+msgstr "Teil von WordPress %s, einer anderen Version als der der Website: Er kann nur mit allen Dateien zurückkommen."

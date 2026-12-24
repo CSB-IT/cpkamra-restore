@@ -1,0 +1,1822 @@
+# This file is distributed under the GPL-2.0-or-later license.
+msgid ""
+msgstr ""
+"Project-Id-Version: cpKamra Restore\n"
+"Language: hu_HU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: cpkamra-restore\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. Plugin Name of the plugin
+#: cpkamra-restore.php
+msgid "cpKamra Restore"
+msgstr "cpKamra visszaállítás"
+
+#. Description of the plugin
+#: cpkamra-restore.php
+msgid "Restores this site from the backups that your hosting provider makes with cpKamra on its cPanel server."
+msgstr "Visszaállítja ezt a webhelyet azokból a mentésekből, amelyeket a tárhelyszolgáltatód a cpKamrával készít a cPanel-szerverén."
+
+#: includes/Admin/Admin.php includes/Admin/DashboardWidget.php
+#: includes/Admin/SiteHealth.php includes/Admin/StatusPage.php
+msgid "cpKamra status"
+msgstr "cpKamra állapota"
+
+#: includes/Admin/Admin.php
+msgid "Status"
+msgstr "Állapot"
+
+#: includes/Admin/Admin.php
+msgid "Restore from a backup"
+msgstr "Visszaállítás mentésből"
+
+#: includes/Admin/Admin.php includes/Admin/ChooserView.php
+#: includes/Admin/RestorePage.php includes/Admin/RestoreText.php
+msgid "Restore"
+msgstr "Visszaállítás"
+
+#: includes/Admin/Admin.php includes/Admin/SettingsPage.php
+msgid "cpKamra settings"
+msgstr "cpKamra beállításai"
+
+#: includes/Admin/Admin.php
+msgid "Settings"
+msgstr "Beállítások"
+
+#: includes/Admin/BackupBox.php
+msgid "Your hosting provider has not turned on starting backups for this account."
+msgstr "A tárhelyszolgáltatód ennél a fióknál nem kapcsolta be a mentések indítását."
+
+#: includes/Admin/BackupBox.php
+msgid "A backup of this account is running."
+msgstr "Ennek a fióknak a mentése éppen fut."
+
+#: includes/Admin/BackupBox.php
+msgid "A backup of this account waits for its turn."
+msgstr "Ennek a fióknak a mentése sorban áll."
+
+#: includes/Admin/BackupBox.php includes/Admin/JobView.php
+msgid "Refresh"
+msgstr "Oldal újratöltése"
+
+#: includes/Admin/BackupBox.php
+msgid "Back up now"
+msgstr "Mentés most"
+
+#. translators: 1: number of backups left, 2: number of backups a day
+#: includes/Admin/BackupBox.php
+#, php-format
+msgid "Saves the whole account, not only this site. Left in 24 hours: %1$d of %2$d."
+msgstr "A teljes fiókot menti, nem csak ezt a webhelyet. 24 órán belül még indítható: %1$d (összesen %2$d)."
+
+#: includes/Admin/BackupBox.php
+msgid "No backup can be started now."
+msgstr "Most nem indítható mentés."
+
+#. translators: %s: date and time
+#: includes/Admin/BackupBox.php
+#, php-format
+msgid "The next backup can be started from %s."
+msgstr "A következő mentés legkorábban ekkor indítható: %s."
+
+#: includes/Admin/Checks.php
+msgid "Changes to files"
+msgstr "Fájlok módosítása"
+
+#: includes/Admin/Checks.php
+msgid "WordPress allows plugins to change files."
+msgstr "A WordPress engedi, hogy a bővítmények fájlokat módosítsanak."
+
+#: includes/Admin/Checks.php
+msgid "WordPress does not allow plugins to change files here (DISALLOW_FILE_MODS in wp-config.php, or another plugin). A restore writes files, so it is not offered."
+msgstr "A WordPress itt nem engedi, hogy a bővítmények fájlokat módosítsanak (a wp-config.php DISALLOW_FILE_MODS beállítása vagy egy másik bővítmény miatt). A visszaállítás fájlokat ír, ezért itt nem érhető el."
+
+#: includes/Admin/Checks.php
+msgid "cpKamra on this server"
+msgstr "cpKamra ezen a szerveren"
+
+#: includes/Admin/Checks.php
+msgid "Checked once PHP can ask it."
+msgstr "Akkor ellenőrizhető, ha a PHP már meg tudja szólítani."
+
+#: includes/Admin/Checks.php
+msgid "Found."
+msgstr "Megtalálható."
+
+#: includes/Admin/Checks.php
+msgid "PHP functions"
+msgstr "PHP-függvények"
+
+#: includes/Admin/Checks.php
+msgid "PHP can open the connection."
+msgstr "A PHP meg tudja nyitni a kapcsolatot."
+
+#: includes/Admin/Checks.php
+msgid "User of PHP"
+msgstr "A PHP felhasználója"
+
+#: includes/Admin/Checks.php
+msgid "PHP runs as the owner of the files of this site."
+msgstr "A PHP a webhely fájljainak tulajdonosaként fut."
+
+#: includes/Admin/Checks.php
+msgid "Answer of cpKamra"
+msgstr "A cpKamra válasza"
+
+#: includes/Admin/Checks.php
+msgid "Turned on for this account"
+msgstr "Bekapcsolva ennél a fióknál"
+
+#: includes/Admin/Checks.php
+msgid "Checked once the connection is possible."
+msgstr "Akkor ellenőrizhető, ha a kapcsolat már lehetséges."
+
+#: includes/Admin/Checks.php
+msgid "Checked once cpKamra answers."
+msgstr "Akkor ellenőrizhető, ha a cpKamra már válaszol."
+
+#. translators: 1: what is wrong, 2: the message of cpKamra
+#: includes/Admin/Checks.php
+#, php-format
+msgid "%1$s It says: %2$s"
+msgstr "%1$s A cpKamra üzenete: %2$s"
+
+#: includes/Admin/Checks.php
+msgid "cpKamra answers."
+msgstr "A cpKamra válaszol."
+
+#: includes/Admin/Checks.php
+msgid "Restoring from WordPress is turned on."
+msgstr "A WordPressből való visszaállítás be van kapcsolva."
+
+#: includes/Admin/Checks.php
+msgid "Restoring from WordPress is not turned on."
+msgstr "A WordPressből való visszaállítás nincs bekapcsolva."
+
+#: includes/Admin/Checks.php includes/Admin/ChooserView.php
+msgid "Folders of the site"
+msgstr "A webhely mappái"
+
+#. translators: 1: comma-separated folders, 2: the home directory of the account
+#: includes/Admin/Checks.php
+#, php-format
+msgid "Not below the home directory of the account (%2$s), so cpKamra cannot restore them: %1$s"
+msgstr "Nem a fiók kezdőkönyvtára (%2$s) alatt vannak, ezért a cpKamra nem tudja visszaállítani őket: %1$s"
+
+#. translators: 1: comma-separated folders of the site, 2: comma-separated folders elsewhere
+#: includes/Admin/Checks.php
+#, php-format
+msgid "%1$s. WordPress also uses folders elsewhere, which a restore leaves as they are: %2$s"
+msgstr "%1$s. A WordPress máshol lévő mappákat is használ, ezekhez a visszaállítás nem nyúl: %2$s"
+
+#: includes/Admin/ChooserView.php
+msgid "← Restore the whole site from this backup instead"
+msgstr "← Inkább a teljes webhely visszaállítása ebből a mentésből"
+
+#: includes/Admin/ChooserView.php
+msgid "Choose what to restore"
+msgstr "Mit állítsunk vissza?"
+
+#: includes/Admin/ChooserView.php
+msgid "Folder:"
+msgstr "Mappa:"
+
+#: includes/Admin/ChooserView.php
+msgid "There is nothing to show in this folder."
+msgstr "Ebben a mappában nincs megjeleníthető elem."
+
+#: includes/Admin/ChooserView.php
+msgid "Name"
+msgstr "Név"
+
+#: includes/Admin/ChooserView.php includes/Admin/PointView.php
+#: includes/Admin/PointsTable.php
+msgid "Size"
+msgstr "Méret"
+
+#: includes/Admin/ChooserView.php
+msgid "Last changed"
+msgstr "Utolsó módosítás"
+
+#: includes/Admin/ChooserView.php includes/Admin/RestoreText.php
+msgid "Download"
+msgstr "Letöltés"
+
+#. translators: %s: name of a file or folder
+#: includes/Admin/ChooserView.php
+#, php-format
+msgid "Restore %s"
+msgstr "Visszaállítás: %s"
+
+#. translators: %s: name of a folder
+#: includes/Admin/ChooserView.php
+#, php-format
+msgid "Open the folder %s"
+msgstr "Mappa megnyitása: %s"
+
+#: includes/Admin/ChooserView.php
+msgid "(a link)"
+msgstr "(hivatkozás)"
+
+#. translators: %s: name of a file or folder
+#: includes/Admin/ChooserView.php
+msgctxt "verb"
+msgid "Download"
+msgstr "Letöltés"
+
+#: includes/Admin/ChooserView.php
+#, php-format
+msgid "Download %s"
+msgstr "Letöltés: %s"
+
+#: includes/Admin/ChooserView.php
+msgid "← Previous page"
+msgstr "← Előző oldal"
+
+#. translators: 1: number of this page, 2: number of pages, 3: number of files and folders
+#: includes/Admin/ChooserView.php
+#, php-format
+msgid "Page %1$s of %2$s (%3$s files and folders)"
+msgstr "%1$s. oldal, összesen %2$s (fájlok és mappák: %3$s)"
+
+#: includes/Admin/ChooserView.php
+msgid "Next page →"
+msgstr "Következő oldal →"
+
+#: includes/Admin/ChooserView.php
+msgid "Restore the chosen files and folders"
+msgstr "A kiválasztott fájlok és mappák visszaállítása"
+
+#: includes/Admin/ChooserView.php
+msgid "Tick files and folders above. The choice stays while you open other folders."
+msgstr "Jelöld be fent a fájlokat és mappákat. A kijelölés megmarad, ha közben más mappákat nyitsz meg."
+
+#: includes/Admin/ChooserView.php
+msgid "Chosen so far:"
+msgstr "Eddig kiválasztva:"
+
+#. translators: %s: path of a file or folder
+#: includes/Admin/ChooserView.php
+msgid "Remove"
+msgstr "Eltávolítás"
+
+#: includes/Admin/ChooserView.php
+#, php-format
+msgid "Remove %s from the choice"
+msgstr "Eltávolítás a kiválasztottak közül: %s"
+
+#. translators: %s: date and time
+#: includes/Admin/ChooserView.php
+#, php-format
+msgid "The chosen files are overwritten. A chosen folder becomes what it was on %s: what was changed or added in it since then is lost. The database stays as it is."
+msgstr "A kiválasztott fájlok felülíródnak. A kiválasztott mappák visszakerülnek a mentéskori állapotukba (%s): ami azóta változott vagy került beléjük, elvész. Az adatbázis nem változik."
+
+#: includes/Admin/ChooserView.php
+msgid "I understand that the present content of these files and folders will be overwritten."
+msgstr "Megértettem, hogy ezeknek a fájloknak és mappáknak a mostani tartalma felülíródik."
+
+#: includes/Admin/DashboardWidget.php includes/Admin/SiteHealth.php
+msgid "cpKamra backups"
+msgstr "cpKamra-mentések"
+
+#: includes/Admin/DashboardWidget.php includes/Admin/StatusPage.php
+msgid "Last backup of the account:"
+msgstr "A fiók utolsó mentése:"
+
+#: includes/Admin/DownloadAction.php
+msgid "Download the file"
+msgstr "A fájl letöltése"
+
+#: includes/Admin/DownloadAction.php
+msgid "You are not allowed to do this."
+msgstr "Ehhez nincs jogosultságod."
+
+#: includes/Admin/DownloadAction.php
+msgid "The file cannot be sent: another plugin has already sent something to the browser."
+msgstr "A fájlt nem lehet elküldeni: egy másik bővítmény már küldött valamit a böngészőnek."
+
+#: includes/Admin/JobView.php includes/Admin/Labels.php
+msgid "cpKamra does not answer at the moment"
+msgstr "A cpKamra most nem válaszol"
+
+#: includes/Admin/JobView.php
+msgid "It may be restarting. A restore goes on without this page."
+msgstr "Lehet, hogy éppen újraindul. A visszaállítás e nélkül az oldal nélkül is folytatódik."
+
+#: includes/Admin/JobView.php includes/Admin/PointView.php
+#: includes/Admin/RestorePage.php
+msgid "← All backups"
+msgstr "← Az összes mentés"
+
+#: includes/Admin/JobView.php
+msgid "You can leave this page: the server does the restore. Visitors see a maintenance page while the site is being changed. If your login ends, log in again and this page shows the result. The backup screen in cPanel shows it too."
+msgstr "Ezt az oldalt elhagyhatod: a visszaállítást a szerver végzi. Amíg a webhely módosul, a látogatók karbantartási oldalt látnak. Ha a bejelentkezésed megszűnik, jelentkezz be újra, és ez az oldal megmutatja az eredményt. A cPanel mentési oldalán is látható."
+
+#: includes/Admin/JobView.php
+msgid "Cancel"
+msgstr "Megszakítás"
+
+#: includes/Admin/JobView.php
+msgid "What it did before that:"
+msgstr "Amit előtte elvégzett:"
+
+#: includes/Admin/JobView.php
+msgid "PHP does not let this plugin clear its cache of compiled files here. If the site goes on with old code, ask your hosting provider to reload PHP."
+msgstr "A PHP itt nem engedi, hogy ez a bővítmény ürítse a lefordított fájlok gyorsítótárát. Ha a webhely továbbra is a régi kóddal fut, kérd meg a tárhelyszolgáltatódat, hogy töltse újra a PHP-t."
+
+#: includes/Admin/JobView.php
+msgid "Look at the site now. A page cache (a caching plugin, the web server or a CDN) may still show old pages: clear it if you use one."
+msgstr "Nézd meg most a webhelyet. Az oldalgyorsítótár (gyorsítótárazó bővítmény, a webszerver vagy egy CDN) még régi oldalakat mutathat: ha használsz ilyet, ürítsd ki."
+
+#: includes/Admin/JobView.php
+msgid "Open the site"
+msgstr "Webhely megnyitása"
+
+#: includes/Admin/JobView.php
+msgid "You can start the restore again, or ask your hosting provider for help. The backup screen in cPanel shows this restore too."
+msgstr "Újraindíthatod a visszaállítást, vagy kérj segítséget a tárhelyszolgáltatódtól. Ezt a visszaállítást a cPanel mentési oldala is mutatja."
+
+#: includes/Admin/JobView.php
+msgid "The file stays on the server for some days and counts against your disk quota until it is deleted."
+msgstr "A fájl néhány napig a szerveren marad, és a törléséig beleszámít a lemezkvótádba."
+
+#: includes/Admin/Labels.php
+msgid "There is no cpKamra on this server"
+msgstr "Ezen a szerveren nincs cpKamra"
+
+#: includes/Admin/Labels.php
+msgid "PHP cannot ask cpKamra on this server"
+msgstr "A PHP nem tudja megszólítani a cpKamrát ezen a szerveren"
+
+#: includes/Admin/Labels.php includes/Admin/SettingsPage.php
+msgid "Your hosting provider has not turned this on for this account"
+msgstr "A tárhelyszolgáltatód ezt ennél a fióknál nem kapcsolta be"
+
+#: includes/Admin/Labels.php
+msgid "cpKamra is ready on this account"
+msgstr "A cpKamra használatra kész ennél a fióknál"
+
+#: includes/Admin/Labels.php
+msgid "This plugin works on cPanel servers where the hosting provider runs cpKamra. Nothing is wrong with your site; without cpKamra the plugin has nothing to do and can be removed."
+msgstr "Ez a bővítmény olyan cPanel-szervereken működik, ahol a tárhelyszolgáltató cpKamrát futtat. A webhelyeddel nincs semmi baj; cpKamra nélkül a bővítménynek nincs dolga, el is távolíthatod."
+
+#: includes/Admin/Labels.php
+msgid "It may be restarting. Your site is not affected; look again in a few minutes."
+msgstr "Lehet, hogy éppen újraindul. A webhelyedet ez nem érinti; nézz vissza néhány perc múlva."
+
+#: includes/Admin/Labels.php
+msgid "cpKamra runs on this server, but restoring from WordPress is not turned on for this account. Your site is not affected."
+msgstr "Ezen a szerveren fut a cpKamra, de a WordPressből való visszaállítás ennél a fióknál nincs bekapcsolva. A webhelyedet ez nem érinti."
+
+#: includes/Admin/Labels.php
+msgid "The backups of this account are made by your hosting provider with cpKamra."
+msgstr "Ennek a fióknak a mentéseit a tárhelyszolgáltatód készíti a cpKamrával."
+
+#: includes/Admin/Labels.php
+msgid "Does this server run cpKamra 1.3 or later? If it does, please make its socket available to the PHP of this account."
+msgstr "Fut ezen a szerveren cpKamra 1.3 vagy újabb? Ha igen, kérem, tegyék elérhetővé a socketjét ennek a fióknak a PHP-ja számára."
+
+#: includes/Admin/Labels.php
+msgid "Please allow the PHP functions stream_socket_client and stream_select for this site (disable_functions in the PHP settings)."
+msgstr "Kérem, engedélyezzék ennél a webhelynél a stream_socket_client és a stream_select PHP-függvényt (disable_functions a PHP beállításaiban)."
+
+#: includes/Admin/Labels.php
+msgid "Please let the PHP of this site run as the user of the cPanel account, for example with PHP-FPM, LSAPI or suPHP."
+msgstr "Kérem, állítsák be, hogy ennek a webhelynek a PHP-ja a cPanel-fiók felhasználójaként fusson, például PHP-FPM, LSAPI vagy suPHP használatával."
+
+#: includes/Admin/Labels.php
+msgid "If this does not change: please check whether the cpKamra service (cpkamrad) runs on this server, and its log."
+msgstr "Ha ez nem változik: kérem, ellenőrizzék, fut-e ezen a szerveren a cpKamra szolgáltatása (cpkamrad), és nézzék meg a naplóját."
+
+#. translators: 1: name of a setting, 2: name of a cPanel feature
+#: includes/Admin/Labels.php
+#, php-format
+msgid "Please turn on restoring from WordPress in cpKamra (the setting %1$s of the server), and check that this account may use cpKamra (the feature %2$s in the Feature Manager of WHM). It needs cpKamra 1.3 or later."
+msgstr "Kérem, kapcsolják be a cpKamrában a WordPressből való visszaállítást (a szerver %1$s beállítását), és nézzék meg, hogy ez a fiók használhatja-e a cpKamrát (a(z) %2$s funkció a WHM Feature Managerében). cpKamra 1.3 vagy újabb kell hozzá."
+
+#: includes/Admin/Labels.php
+msgid "The socket of cpKamra is not on this server, or PHP cannot see it."
+msgstr "A cpKamra socketje nincs ezen a szerveren, vagy a PHP nem látja."
+
+#: includes/Admin/Labels.php
+msgid "The PHP function stream_socket_client or stream_select is disabled."
+msgstr "A stream_socket_client vagy a stream_select PHP-függvény le van tiltva."
+
+#: includes/Admin/Labels.php
+msgid "PHP runs as another user than the owner of the files of this site. cpKamra recognizes the account by that user, so the plugin does not ask it."
+msgstr "A PHP nem a webhely fájljainak tulajdonosaként fut. A cpKamra erről a felhasználóról ismeri fel a fiókot, ezért a bővítmény nem szólítja meg."
+
+#: includes/Admin/Labels.php
+msgid "PHP runs as root here. The plugin does not ask cpKamra then: it must act as the account only."
+msgstr "A PHP itt rootként fut. Ilyenkor a bővítmény nem szólítja meg a cpKamrát: csak a fiók nevében járhat el."
+
+#: includes/Admin/Labels.php
+msgid "PHP cannot tell which user it runs as, so the plugin does not ask cpKamra."
+msgstr "A PHP nem tudja megállapítani, melyik felhasználóként fut, ezért a bővítmény nem szólítja meg a cpKamrát."
+
+#: includes/Admin/Labels.php
+msgid "cpKamra does not accept connections."
+msgstr "A cpKamra nem fogad kapcsolatot."
+
+#: includes/Admin/Labels.php
+msgid "cpKamra did not answer in time."
+msgstr "A cpKamra nem válaszolt időben."
+
+#: includes/Admin/Labels.php
+msgid "cpKamra answered with an error."
+msgstr "A cpKamra hibával válaszolt."
+
+#: includes/Admin/Labels.php
+msgid "The file is no longer there: a download is deleted after some days."
+msgstr "A fájl már nincs meg: a letöltések néhány nap múlva törlődnek."
+
+#: includes/Admin/Labels.php
+msgid "cpKamra gave an answer that this plugin does not understand."
+msgstr "A cpKamra olyan választ adott, amelyet ez a bővítmény nem ért."
+
+#. translators: %s: a message of cpKamra
+#: includes/Admin/Labels.php
+#, php-format
+msgid "cpKamra says: %s"
+msgstr "A cpKamra üzenete: %s"
+
+#: includes/Admin/Labels.php
+msgid "None yet"
+msgstr "Még nincs"
+
+#. translators: %s: when, e.g. "5 hours ago (December 24, 2026 2:00 am)"
+#: includes/Admin/Labels.php
+#, php-format
+msgid "%s: it failed"
+msgstr "%s: sikertelen"
+
+#. translators: 1, 2: when, e.g. "5 hours ago (December 24, 2026 2:00 am)"
+#: includes/Admin/Labels.php
+#, php-format
+msgid "%1$s: it failed. The one before: %2$s"
+msgstr "%1$s: sikertelen. Az előző: %2$s"
+
+#. translators: %s: when, e.g. "5 hours ago (December 24, 2026 2:00 am)"
+#: includes/Admin/Labels.php
+#, php-format
+msgid "%s: some parts of the account could not be saved"
+msgstr "%s: a fiók egyes részeit nem sikerült menteni"
+
+#. translators: %s: time span, e.g. "5 hours"
+#: includes/Admin/Labels.php
+#, php-format
+msgid "%s ago"
+msgstr "%s telt el azóta"
+
+#. translators: 1: time span, e.g. "5 hours", 2: date and time
+#: includes/Admin/Labels.php
+#, php-format
+msgid "%1$s ago (%2$s)"
+msgstr "%2$s (%1$s telt el azóta)"
+
+#: includes/Admin/PointView.php
+msgid "WordPress does not allow plugins to change files here (DISALLOW_FILE_MODS in wp-config.php, or another plugin). A restore writes files, so it is not offered. You can look into the backups and download from them."
+msgstr "A WordPress itt nem engedi, hogy a bővítmények fájlokat módosítsanak (a wp-config.php DISALLOW_FILE_MODS beállítása vagy egy másik bővítmény miatt). A visszaállítás fájlokat ír, ezért itt nem érhető el. A mentésekbe belenézhetsz, és le is tölthetsz belőlük."
+
+#: includes/Admin/PointView.php includes/Restore/Order.php
+msgid "cpKamra does not offer this for this site."
+msgstr "A cpKamra ezt ennél a webhelynél nem kínálja."
+
+#. translators: %s: date and time of a backup
+#: includes/Admin/PointView.php
+#, php-format
+msgid "Backup of %s"
+msgstr "Mentés: %s"
+
+#: includes/Admin/PointView.php
+msgid "Restore the site"
+msgstr "A webhely visszaállítása"
+
+#: includes/Admin/PointView.php
+msgid "Or only a part of it"
+msgstr "Vagy csak egy része"
+
+#: includes/Admin/PointView.php
+msgid "Look into the backup"
+msgstr "Betekintés a mentésbe"
+
+#: includes/Admin/PointView.php includes/Admin/PointsTable.php
+msgid "What it holds"
+msgstr "Tartalma"
+
+#. translators: %s: date and time
+#: includes/Admin/PointView.php
+msgid "Files"
+msgstr "Fájlok"
+
+#: includes/Admin/PointView.php
+#, php-format
+msgid "Saved on %s: the backups after it found no change in them, or no longer have them."
+msgstr "Mentve: %s. Az utána készült mentések nem találtak bennük változást, vagy már nem tartalmazzák őket."
+
+#. translators: 1: WordPress version of the backup, 2: WordPress version of the site
+#: includes/Admin/PointView.php
+#, php-format
+msgid "%1$s (the site has %2$s now)"
+msgstr "%1$s (a webhelyen most %2$s van)"
+
+#. translators: %s: WordPress version
+#: includes/Admin/PointView.php
+#, php-format
+msgid "%s, as the site has now"
+msgstr "%s, ugyanaz, mint most a webhelyen"
+
+#: includes/Admin/PointView.php includes/Admin/PointsTable.php
+#: includes/Admin/StatusPage.php
+msgid "Note"
+msgstr "Megjegyzés"
+
+#: includes/Admin/PointView.php
+msgid "Everything"
+msgstr "Minden"
+
+#: includes/Admin/PointView.php
+msgid "The files and the database: the site as it was."
+msgstr "A fájlok és az adatbázis: a webhely, ahogy akkor volt."
+
+#: includes/Admin/PointView.php
+msgid "Only the database"
+msgstr "Csak az adatbázis"
+
+#: includes/Admin/PointView.php
+msgid "Posts, pages, comments, orders, users and settings. The files stay."
+msgstr "Bejegyzések, oldalak, hozzászólások, rendelések, felhasználók és beállítások. A fájlok maradnak."
+
+#: includes/Admin/PointView.php
+msgid "Only the files"
+msgstr "Csak a fájlok"
+
+#: includes/Admin/PointView.php
+msgid "WordPress, plugins, themes and uploads. The database stays."
+msgstr "WordPress, bővítmények, sablonok és feltöltések. Az adatbázis marad."
+
+#: includes/Admin/PointView.php
+msgid "What to restore"
+msgstr "Mit állítsunk vissza?"
+
+#. translators: %s: date and time of a backup
+#: includes/Admin/PointView.php
+#, php-format
+msgid "This overwrites the site. What was changed or added after %s is lost: posts, comments, orders, users, uploads, updates."
+msgstr "Ez felülírja a webhelyet. Elvész, ami a mentés (%s) után változott vagy került fel: bejegyzések, hozzászólások, rendelések, felhasználók, feltöltések, frissítések."
+
+#: includes/Admin/PointView.php
+msgid "Visitors see a maintenance page while the site is being changed."
+msgstr "Amíg a webhely módosul, a látogatók karbantartási oldalt látnak."
+
+#: includes/Admin/PointView.php
+msgid "Restoring the database ends your login. Log in again with the password you had at the time of the backup."
+msgstr "Az adatbázis visszaállítása megszünteti a bejelentkezésedet. Azzal a jelszóval jelentkezz be újra, amelyet a mentés idején használtál."
+
+#: includes/Admin/PointView.php
+msgid "These stay as they are: wp-config.php, this plugin, and what your hosting provider leaves out of the backups."
+msgstr "Változatlan marad: a wp-config.php, ez a bővítmény, és amit a tárhelyszolgáltatód kihagy a mentésekből."
+
+#: includes/Admin/PointView.php
+msgid "PHP is set here not to look for changes of files (opcache.validate_timestamps is off). Some visitors may get the old site, or a mix of both, until the restore has ended."
+msgstr "A PHP itt úgy van beállítva, hogy ne figyelje a fájlok változását (az opcache.validate_timestamps ki van kapcsolva). A visszaállítás végéig egyes látogatók a régi webhelyet vagy a kettő keverékét kaphatják."
+
+#: includes/Admin/PointView.php
+msgid "I understand that the present content of the site will be overwritten."
+msgstr "Megértettem, hogy a webhely mostani tartalma felülíródik."
+
+#: includes/Admin/PointView.php
+msgid "Restore this backup"
+msgstr "Mentés visszaállítása"
+
+#. translators: %s: comma-separated folders, some with their domains
+#: includes/Admin/PointView.php
+#, php-format
+msgid "Other sites below the folder of this site are not part of it and stay as they are: %s"
+msgstr "A webhely mappája alatt lévő más webhelyek nem részei ennek, és változatlanok maradnak: %s"
+
+#. translators: 1: WordPress version of the backup, 2: WordPress version of the site
+#: includes/Admin/PointView.php
+#, php-format
+msgid "The backup has WordPress %1$s, the site has %2$s."
+msgstr "A mentésben WordPress %1$s van, a webhelyen %2$s."
+
+#: includes/Admin/PointView.php
+msgid "Only the database: WordPress asks for an update of the database at the next login."
+msgstr "Csak az adatbázis: a következő bejelentkezéskor a WordPress az adatbázis frissítését kéri."
+
+#: includes/Admin/PointView.php
+msgid "Only the files: the older WordPress then runs with the database of the newer one, which may not work. Restore everything instead."
+msgstr "Csak a fájlok: utána a régebbi WordPress az újabb adatbázisával fut, és lehet, hogy ez nem működik. Inkább mindent állíts vissza."
+
+#: includes/Admin/PointView.php
+msgid "Only the database: the older WordPress then runs with the database of a newer one, which may not work. Restore everything instead."
+msgstr "Csak az adatbázis: utána a régebbi WordPress egy újabb adatbázisával fut, és lehet, hogy ez nem működik. Inkább mindent állíts vissza."
+
+#. translators: %s: WordPress version
+#: includes/Admin/PointView.php
+#, php-format
+msgid "With the files, put back WordPress %s too."
+msgstr "A fájlokkal együtt a WordPress %s is kerüljön vissza."
+
+#: includes/Admin/PointView.php
+msgid "Single files and folders, for example one plugin or the uploads of a month: restore them, or download them as they were."
+msgstr "Egyes fájlok és mappák, például egy bővítmény vagy egy hónap feltöltései: visszaállíthatod őket, vagy letöltheted a mentéskori állapotukat."
+
+#: includes/Admin/PointView.php
+msgid "Choose files and folders…"
+msgstr "Fájlok és mappák kiválasztása…"
+
+#: includes/Admin/PointView.php
+msgid "The database as a file (.sql.gz), for a look at it elsewhere. It holds all data of the site, the users too: keep it safe."
+msgstr "Az adatbázis egy fájlban (.sql.gz), ha máshol szeretnéd megnézni. A webhely minden adatát tartalmazza, a felhasználókét is: tartsd biztonságos helyen."
+
+#: includes/Admin/PointView.php
+msgid "Download the database"
+msgstr "Az adatbázis letöltése"
+
+#: includes/Admin/PointsTable.php includes/Admin/RestoreText.php
+msgid "Backup"
+msgstr "Mentés"
+
+#: includes/Admin/PointsTable.php
+msgid "There is no backup of this site yet. Your hosting provider makes the backups on a schedule."
+msgstr "Ennek a webhelynek még nincs mentése. A mentéseket a tárhelyszolgáltatód készíti, ütemezés szerint."
+
+#. translators: %s: date and time of a backup
+#: includes/Admin/PointsTable.php
+#, php-format
+msgid "Restore the backup of %s"
+msgstr "Mentés visszaállítása: %s"
+
+#: includes/Admin/PointsTable.php
+msgid "Restore…"
+msgstr "Visszaállítás…"
+
+#. translators: %s: date and time of a backup
+#: includes/Admin/PointsTable.php
+#, php-format
+msgid "Choose files and folders in the backup of %s"
+msgstr "Fájlok és mappák kiválasztása a mentésből: %s"
+
+#: includes/Admin/PointsTable.php
+msgid "Files and folders…"
+msgstr "Fájlok és mappák…"
+
+#. translators: %s: date and time
+#: includes/Admin/PointsTable.php
+#, php-format
+msgid "Files from %s"
+msgstr "A fájlok mentése: %s"
+
+#: includes/Admin/RestorePage.php
+msgid "See what is missing"
+msgstr "Nézd meg, mi hiányzik"
+
+#: includes/Admin/RestorePage.php
+msgid "WordPress does not allow plugins to change files here, so nothing can be restored from this screen."
+msgstr "A WordPress itt nem engedi, hogy a bővítmények fájlokat módosítsanak, ezért erről az oldalról semmit sem lehet visszaállítani."
+
+#: includes/Admin/RestorePage.php
+msgid "The choice of files could not be read, so nothing was started. Choose again."
+msgstr "A kiválasztott fájlokat nem sikerült beolvasni, ezért semmi sem indult el. Válassz újra."
+
+#: includes/Admin/RestorePage.php
+msgid "Nothing was started: confirm first that the present content will be overwritten."
+msgstr "Semmi sem indult el: előbb erősítsd meg, hogy a mostani tartalom felülíródhat."
+
+#. translators: %s: WordPress version
+#: includes/Admin/RestorePage.php
+#, php-format
+msgid "Nothing was started: this backup has another WordPress. Confirm that WordPress %s is to be put back."
+msgstr "Semmi sem indult el: ebben a mentésben másik WordPress van. Erősítsd meg, hogy a WordPress %s kerüljön vissza."
+
+#: includes/Admin/RestorePage.php
+msgid "This backup does not hold that."
+msgstr "Ez nincs benne ebben a mentésben."
+
+#: includes/Admin/RestorePage.php
+msgid "These are the backups that your hosting provider made of this site. Choose one to see what can be restored from it; nothing changes before you confirm it."
+msgstr "Ezeket a mentéseket a tárhelyszolgáltatód készítette erről a webhelyről. Válassz egyet, és megnézheted, mit lehet belőle visszaállítani; amíg meg nem erősíted, semmi sem változik."
+
+#: includes/Admin/RestoreText.php
+msgid "Files only"
+msgstr "Csak fájlok"
+
+#: includes/Admin/RestoreText.php
+msgid "Database only"
+msgstr "Csak adatbázis"
+
+#: includes/Admin/RestoreText.php
+msgid "Files and database"
+msgstr "Fájlok és adatbázis"
+
+#. translators: %s: size, e.g. "50 MB"
+#: includes/Admin/RestoreText.php
+#, php-format
+msgid "Database: %s"
+msgstr "Adatbázis: %s"
+
+#. translators: %s: size, e.g. "2 GB"
+#: includes/Admin/RestoreText.php
+#, php-format
+msgid "Whole hosting account: %s"
+msgstr "Teljes tárhelyfiók: %s"
+
+#: includes/Admin/RestoreText.php
+msgid "Before an update"
+msgstr "Frissítés előtt"
+
+#: includes/Admin/RestoreText.php
+msgid "During an update: its files can be partly old and partly new"
+msgstr "Frissítés közben: a fájljai részben régiek, részben újak lehetnek"
+
+#: includes/Admin/RestoreText.php
+msgid "It was canceled. Nothing was changed."
+msgstr "Megszakítva. Semmi sem változott."
+
+#: includes/Admin/RestoreText.php
+msgid "The backup is running."
+msgstr "A mentés fut."
+
+#: includes/Admin/RestoreText.php
+msgid "The file is being made from the backup."
+msgstr "A fájl most készül a mentésből."
+
+#: includes/Admin/RestoreText.php
+msgid "The restore is running and is changing the site now."
+msgstr "A visszaállítás fut, és most módosítja a webhelyet."
+
+#: includes/Admin/RestoreText.php
+msgid "The restore is running. It is reading the backup."
+msgstr "A visszaállítás fut. Most a mentést olvassa."
+
+#: includes/Admin/RestoreText.php
+msgid "The backup has finished."
+msgstr "A mentés elkészült."
+
+#: includes/Admin/RestoreText.php
+msgid "The file is ready."
+msgstr "A fájl elkészült."
+
+#: includes/Admin/RestoreText.php
+msgid "The restore has finished."
+msgstr "A visszaállítás befejeződött."
+
+#: includes/Admin/RestoreText.php
+msgid "The restore has finished, but something needs your attention."
+msgstr "A visszaállítás befejeződött, de valamire oda kell figyelned."
+
+#: includes/Admin/RestoreText.php
+msgid "The backup failed."
+msgstr "A mentés nem sikerült."
+
+#: includes/Admin/RestoreText.php
+msgid "The file could not be made."
+msgstr "A fájl nem készült el."
+
+#: includes/Admin/RestoreText.php
+msgid "The restore failed."
+msgstr "A visszaállítás nem sikerült."
+
+#: includes/Admin/RestoreText.php
+msgid "Queued. It starts as soon as the server gets to it."
+msgstr "Sorban áll. Elindul, amint a szerver sorra veszi."
+
+#: includes/Admin/RestoreText.php
+msgid "Queued. It waits for the end of a maintenance of the backups."
+msgstr "Sorban áll. A mentések karbantartásának végére vár."
+
+#: includes/Admin/RestoreText.php
+msgid "Queued. It waits for the end of a backup of this account."
+msgstr "Sorban áll. A fiók egyik mentésének végére vár."
+
+#: includes/Admin/RestoreText.php
+msgid "Queued. It waits for the end of a WordPress restore of this account."
+msgstr "Sorban áll. A fiók egy másik WordPress-visszaállításának végére vár."
+
+#: includes/Admin/RestoreText.php
+msgid "Queued. It waits for other work on the server."
+msgstr "Sorban áll. A szerver más munkáira vár."
+
+#: includes/Admin/RestoreText.php
+msgid "The site is in maintenance while it is being changed. This page goes on by itself."
+msgstr "A webhely karbantartás alatt áll, amíg módosul. Ez az oldal magától folytatja."
+
+#: includes/Admin/RestoreText.php
+msgid "Your login has ended. That is normal when the database is restored: the logins in it are those of the backup. Log in again to see the result, with the password you had at the time of the backup."
+msgstr "Megszűnt a bejelentkezésed. Az adatbázis visszaállításakor ez természetes: a benne lévő bejelentkezések a mentés idejéből valók. Az eredményhez jelentkezz be újra azzal a jelszóval, amelyet a mentés idején használtál."
+
+#: includes/Admin/RestoreText.php
+msgid "Log in and see the result"
+msgstr "Bejelentkezés és az eredmény megtekintése"
+
+#: includes/Admin/RestoreText.php
+msgid "There is no answer from the site right now. Trying again."
+msgstr "A webhely most nem válaszol. Újra próbálkozunk."
+
+#: includes/Admin/RestoreText.php
+msgid "The site has not answered for some minutes. This page goes on trying. The restore does not need this page, and the backup screen in cPanel shows it too."
+msgstr "A webhely néhány perce nem válaszol. Ez az oldal tovább próbálkozik. A visszaállításnak nincs szüksége erre az oldalra, és a cPanel mentési oldala is mutatja."
+
+#: includes/Admin/SettingsPage.php
+msgid "Automatic updates"
+msgstr "Automatikus frissítések"
+
+#: includes/Admin/SettingsPage.php
+msgid "Backup before updates"
+msgstr "Mentés frissítés előtt"
+
+#: includes/Admin/SettingsPage.php
+msgid "Back up the account before WordPress updates itself, a plugin or a theme automatically"
+msgstr "A fiók mentése, mielőtt a WordPress automatikusan frissíti magát, egy bővítményt vagy egy sablont"
+
+#: includes/Admin/SettingsPage.php
+msgid "Not available:"
+msgstr "Nem érhető el:"
+
+#: includes/Admin/SettingsPage.php
+msgid "The update waits for the backup, 2 minutes at most, and then goes ahead in any case: also when the backup fails, takes longer or cannot be started."
+msgstr "A frissítés legfeljebb 2 percet vár a mentésre, aztán mindenképp folytatódik: akkor is, ha a mentés nem sikerül, tovább tart vagy nem indítható el."
+
+#: includes/Admin/SettingsPage.php
+msgid "Updates that you start yourself, with “Update now” for example, are not covered: press “Back up now” on the Status screen first."
+msgstr "Az általad indított frissítésekre ez nem vonatkozik (ilyen például a „Frissítés most”): azok előtt kattints az Állapot oldalon a „Mentés most” gombra."
+
+#: includes/Admin/SettingsPage.php
+msgid "The last backup before an update cannot be read at the moment."
+msgstr "A frissítés előtti utolsó mentés adatai most nem olvashatók."
+
+#. translators: %s: when, e.g. "5 hours ago (December 24, 2026 2:00 am)"
+#: includes/Admin/SettingsPage.php
+#, php-format
+msgid "Last backup before an update: %s."
+msgstr "Utolsó mentés frissítés előtt: %s."
+
+#. translators: %s: when, e.g. "5 hours ago (December 24, 2026 2:00 am)"
+#: includes/Admin/SettingsPage.php
+#, php-format
+msgid "Last backup before an update: %s. It ended after the update had gone ahead, so it may hold parts of both versions."
+msgstr "Utolsó mentés frissítés előtt: %s. Csak azután ért véget, hogy a frissítés már folytatódott, ezért mindkét verzióból tartalmazhat részeket."
+
+#: includes/Admin/SettingsPage.php
+msgid "There is no backup from before an update yet."
+msgstr "Még nincs frissítés előtti mentés."
+
+#: includes/Admin/SiteHealth.php
+msgid "Only your hosting provider can change this."
+msgstr "Ezen csak a tárhelyszolgáltatód tud változtatni."
+
+#. translators: %s: when, e.g. "5 hours ago (December 24, 2026 2:00 am)"
+#: includes/Admin/SiteHealth.php
+#, php-format
+msgid "Last backup of the account: %s."
+msgstr "A fiók utolsó mentése: %s."
+
+#: includes/Admin/SiteHealth.php
+msgid "This account has no backup yet"
+msgstr "Ennek a fióknak még nincs mentése"
+
+#: includes/Admin/SiteHealth.php
+msgid "The hosting provider makes the backups on a schedule; a new account gets its first one with the next run."
+msgstr "A mentéseket a tárhelyszolgáltató készíti, ütemezés szerint; egy új fióké a következő alkalommal készül el először."
+
+#: includes/Admin/SiteHealth.php
+msgid "Your hosting provider backs up this account with cpKamra"
+msgstr "A tárhelyszolgáltatód a cpKamrával menti ezt a fiókot"
+
+#: includes/Admin/SiteHealth.php
+msgid "The last backup of this account is old"
+msgstr "Ennek a fióknak az utolsó mentése régi"
+
+#: includes/Admin/SiteHealth.php
+msgid "Ask your hosting provider why there is no newer one."
+msgstr "Kérdezd meg a tárhelyszolgáltatódat, miért nincs újabb."
+
+#: includes/Admin/SiteHealth.php
+msgid "Backups"
+msgstr "Mentések"
+
+#. translators: %s: the message of cpKamra
+#: includes/Admin/StatusPage.php
+#, php-format
+msgid "cpKamra did not start a backup. It says: %s"
+msgstr "A cpKamra nem indított mentést. Az üzenete: %s"
+
+#: includes/Admin/StatusPage.php
+msgid "Start a backup"
+msgstr "Mentés indítása"
+
+#: includes/Admin/StatusPage.php
+msgid "Next scheduled backup:"
+msgstr "Következő ütemezett mentés:"
+
+#: includes/Admin/StatusPage.php
+msgid "What to ask your hosting provider"
+msgstr "Mit kérj a tárhelyszolgáltatódtól?"
+
+#: includes/Admin/StatusPage.php
+msgid "Checks"
+msgstr "Ellenőrzések"
+
+#: includes/Admin/StatusPage.php
+msgid "Check"
+msgstr "Ellenőrzés"
+
+#: includes/Admin/StatusPage.php
+msgid "Result"
+msgstr "Eredmény"
+
+#: includes/Admin/StatusPage.php
+msgid "Details"
+msgstr "Részletek"
+
+#: includes/Admin/StatusPage.php
+msgid "OK"
+msgstr "Rendben"
+
+#: includes/Admin/StatusPage.php
+msgid "Problem"
+msgstr "Hiba"
+
+#: includes/Admin/StatusPage.php
+msgid "Not checked"
+msgstr "Nem ellenőrzött"
+
+#: includes/Agent/Messages.php
+msgid "not a cPanel account"
+msgstr "nem cPanel-fiók"
+
+#: includes/Agent/Messages.php
+msgid "backup restore is not enabled for this account"
+msgstr "ennél a fióknál nincs bekapcsolva a visszaállítás a mentésekből"
+
+#: includes/Agent/Messages.php
+msgid "restoring from WordPress is turned off on this server; the hosting provider can turn it on"
+msgstr "a WordPressből való visszaállítás ki van kapcsolva ezen a szerveren; a tárhelyszolgáltató tudja bekapcsolni"
+
+#: includes/Agent/Messages.php
+msgid "the cPanel features of this account cannot be checked right now; the server administrator can see why in the cpkamrad log"
+msgstr "ennek a fióknak a cPanel-funkcióit most nem lehet ellenőrizni; az okát a szerver rendszergazdája a cpkamrad naplójában látja"
+
+#: includes/Agent/Messages.php
+msgid "your account is suspended: restores, downloads and exports are not available"
+msgstr "a fiókod fel van függesztve: visszaállítás, letöltés és exportálás nem érhető el"
+
+#: includes/Agent/Messages.php
+msgid "starting backups is not enabled for this account"
+msgstr "ennél a fióknál nincs bekapcsolva a mentés indítása"
+
+#: includes/Agent/Messages.php
+msgid "starting backups is turned off on this server"
+msgstr "ezen a szerveren ki van kapcsolva a mentés indítása"
+
+#: includes/Agent/Messages.php
+msgid "backups before WordPress updates are turned off on this server"
+msgstr "a WordPress-frissítések előtti mentés ki van kapcsolva ezen a szerveren"
+
+#: includes/Agent/Messages.php
+msgid "the {n} backup(s) before WordPress updates that this account has in 24 hours are used"
+msgstr "a fiók elhasználta a WordPress-frissítések előtti mentéseit (24 óránként {n})"
+
+#: includes/Agent/Messages.php
+msgid "a backup of your account is already queued or running"
+msgstr "a fiókod mentése már sorban áll vagy fut"
+
+#: includes/Agent/Messages.php
+msgid "you can start {n} backup(s) in 24 hours; try again later"
+msgstr "24 óránként legfeljebb ennyi mentést indíthatsz: {n}; próbáld újra később"
+
+#: includes/Agent/Messages.php
+msgid "the backup service could not complete the request; the server administrator can see why in the cpkamrad log"
+msgstr "a mentési szolgáltatás nem tudta teljesíteni a kérést; az okát a szerver rendszergazdája a cpkamrad naplójában látja"
+
+#: includes/Agent/Messages.php
+msgid "the request names no database"
+msgstr "a kérés nem nevez meg adatbázist"
+
+#: includes/Agent/Messages.php
+msgid "the MySQL server of this site cannot be checked right now; the server administrator can see why in the cpkamrad log"
+msgstr "ennek a webhelynek a MySQL-szervere most nem ellenőrizhető; az okát a szerver rendszergazdája a cpkamrad naplójában látja"
+
+#: includes/Agent/Messages.php
+msgid "the database of this site is on another MySQL server ({host}), which these backups do not have; files can be restored"
+msgstr "ennek a webhelynek az adatbázisa egy másik MySQL-szerveren van ({host}), amely nincs benne ezekben a mentésekben; a fájlok visszaállíthatók"
+
+#: includes/Agent/Messages.php
+msgid "MySQL databases are not enabled for this account (its cPanel feature list, an account override or the server's disabled list)"
+msgstr "ennél a fióknál nincsenek bekapcsolva a MySQL-adatbázisok (a fiók cPanel-funkciólistája, egy rá vonatkozó felülbírálás vagy a szerver letiltott funkcióinak listája)"
+
+#: includes/Agent/Messages.php
+msgid "the databases of this account cannot be listed right now; the server administrator can see why in the cpkamrad log"
+msgstr "ennek a fióknak az adatbázisait most nem lehet listázni; az okát a szerver rendszergazdája a cpkamrad naplójában látja"
+
+#: includes/Agent/Messages.php
+msgid "the database {database} is not one of this account's databases"
+msgstr "a(z) {database} adatbázis nem ennek a fióknak az adatbázisa"
+
+#: includes/Agent/Messages.php
+msgid "this is not a valid path"
+msgstr "ez nem érvényes útvonal"
+
+#: includes/Agent/Messages.php
+msgid "the folder of the WordPress site is missing in the request"
+msgstr "a kérésből hiányzik a WordPress-webhely mappája"
+
+#: includes/Agent/Messages.php
+msgid "too many folders for one WordPress site"
+msgstr "túl sok mappa egy WordPress-webhelyhez"
+
+#: includes/Agent/Messages.php
+msgid "the folder of the WordPress site must be below your home directory"
+msgstr "a WordPress-webhely mappájának a kezdőkönyvtárad alatt kell lennie"
+
+#: includes/Agent/Messages.php
+msgid "the content folder of the WordPress site must not hold the site itself"
+msgstr "a WordPress-webhely tartalommappája nem tartalmazhatja magát a webhelyet"
+
+#: includes/Agent/Messages.php
+msgid "this is not a valid table prefix"
+msgstr "ez nem érvényes táblaelőtag"
+
+#: includes/Agent/Messages.php
+msgid "this is not a valid database name"
+msgstr "ez nem érvényes adatbázisnév"
+
+#: includes/Agent/Messages.php
+msgid "there is no WordPress in {folder}"
+msgstr "itt nincs WordPress: {folder}"
+
+#: includes/Agent/Messages.php
+msgid "{folder} is not a folder"
+msgstr "ez nem mappa: {folder}"
+
+#: includes/Agent/Messages.php
+msgid "the site has too many files to look through all of them for other sites"
+msgstr "a webhelynek túl sok fájlja van ahhoz, hogy mindet át lehessen nézni más webhelyek után"
+
+#: includes/Agent/Messages.php
+msgid "looking for other sites took too long and was stopped"
+msgstr "a más webhelyek keresése túl sokáig tartott, ezért leállt"
+
+#: includes/Agent/Messages.php
+msgid "some folders lie too deep to look into them for other sites"
+msgstr "néhány mappa túl mélyen van ahhoz, hogy más webhelyeket lehessen bennük keresni"
+
+#: includes/Agent/Messages.php
+msgid "some folders could not be read to look for other sites in them"
+msgstr "néhány mappát nem sikerült beolvasni, ezért ezekben nem lehetett más webhelyeket keresni"
+
+#: includes/Agent/Messages.php
+msgid "cPanel's list of the document roots could not be read, so only other WordPress sites are found"
+msgstr "a cPanel dokumentumgyökér-listáját nem sikerült beolvasni, ezért csak a többi WordPress-webhely található meg"
+
+#: includes/Agent/Messages.php
+msgid "the files are from {files}, the database is from {database}: they may not belong together"
+msgstr "a fájlok mentése {files}, az adatbázisé {database}: lehet, hogy nem tartoznak össze"
+
+#: includes/Agent/Messages.php
+msgid "this folder is not part of the WordPress site"
+msgstr "ez a mappa nem része a WordPress-webhelynek"
+
+#: includes/Agent/Messages.php
+msgid "wp-config.php cannot be downloaded from WordPress: it holds the password of the site's database"
+msgstr "a wp-config.php nem tölthető le a WordPressből: a webhely adatbázisának jelszavát tartalmazza"
+
+#: includes/Agent/Messages.php
+msgid "this file or folder belongs to another site of the account"
+msgstr "ez a fájl vagy mappa a fiók egy másik webhelyéhez tartozik"
+
+#: includes/Agent/Messages.php
+msgid "this file or folder is not in this backup"
+msgstr "ez a fájl vagy mappa nincs benne ebben a mentésben"
+
+#: includes/Agent/Messages.php
+msgid "download incomplete: {err}; the partial file ~/{file} could not be removed: its process was stopped by a signal"
+msgstr "a letöltés nem teljes: {err}; a részleges ~/{file} fájlt nem sikerült törölni: a törlés folyamatát egy jelzés megállította"
+
+#: includes/Agent/Messages.php
+msgid "download incomplete: {err}; the partial file ~/{file} could not be removed: its process made no progress"
+msgstr "a letöltés nem teljes: {err}; a részleges ~/{file} fájlt nem sikerült törölni: a törlés folyamata nem haladt előre"
+
+#: includes/Agent/Messages.php
+msgid "download incomplete: {err}; the partial file ~/{file} could not be removed"
+msgstr "a letöltés nem teljes: {err}; a részleges ~/{file} fájlt nem sikerült törölni"
+
+#: includes/Agent/Messages.php
+msgid "download incomplete: {err}; the partial file ~/{file} could not be removed: {why}"
+msgstr "a letöltés nem teljes: {err}; a részleges ~/{file} fájlt nem sikerült törölni: {why}"
+
+#: includes/Agent/Messages.php
+msgid "this file or folder is not part of the WordPress site"
+msgstr "ez a fájl vagy mappa nem része a WordPress-webhelynek"
+
+#: includes/Agent/Messages.php
+msgid "too many entries: this folder has more than {n} entries, too many to list; restore or download the whole folder instead"
+msgstr "túl sok elem: ebben a mappában több mint {n} elem van, ennyit nem lehet listázni; állítsd vissza vagy töltsd le inkább az egész mappát"
+
+#: includes/Agent/Messages.php
+msgid "{path} is not in this backup"
+msgstr "{path} nincs ebben a mentésben"
+
+#: includes/Agent/Messages.php
+msgid "{path} is a {type}; restore the folder that contains it"
+msgstr "{path} típusa: {type}; az ezt tartalmazó mappát állítsd vissza"
+
+#: includes/Agent/Messages.php
+msgid "a folder in this path has a control character in its name: restore or download {folder} instead"
+msgstr "az útvonal egyik mappájának nevében vezérlőkarakter van: állítsd vissza vagy töltsd le inkább a(z) {folder} mappát"
+
+#: includes/Agent/Messages.php
+msgid "this path has a control character in its name: restore or download its folder instead"
+msgstr "az útvonal nevében vezérlőkarakter van: állítsd vissza vagy töltsd le inkább a mappáját"
+
+#: includes/Agent/Messages.php
+msgid "{n} backup listings are already running for the account {account}; wait until they finish and try again"
+msgstr "a(z) {account} fiók mentéseinek listázása már fut (egyszerre: {n}); várd meg a végét, és próbáld újra"
+
+#: includes/Agent/Messages.php
+msgid "the server is busy reading backups ({n} at a time); try again in a moment"
+msgstr "a szerver éppen mentéseket olvas (egyszerre {n}); próbáld újra egy kicsit később"
+
+#: includes/Agent/Messages.php
+msgid "snapshot not found in this account's backups"
+msgstr "a mentés nem található a fiók mentései között"
+
+#: includes/Agent/Messages.php
+msgid "bad snapshot id"
+msgstr "hibás mentésazonosító"
+
+#: includes/Agent/Messages.php
+msgid "choose a snapshot"
+msgstr "válassz egy mentést"
+
+#: includes/Agent/Messages.php
+msgid "snapshot {snapshot} is not a backup of database {db}"
+msgstr "a(z) {snapshot} mentés nem a(z) {db} adatbázis mentése"
+
+#: includes/Agent/Messages.php
+msgid "the backup storage could not be read; the server administrator can see the details in WHM"
+msgstr "a mentési tárhely nem olvasható; a részleteket a szerver rendszergazdája látja a WHM-ben"
+
+#: includes/Agent/Messages.php
+msgid "no such job"
+msgstr "nincs ilyen feladat"
+
+#: includes/Agent/Messages.php
+msgid "job {id} is not queued any more"
+msgstr "a(z) {id} feladat már nem áll sorban"
+
+#: includes/Agent/Messages.php
+msgid "this job was queued in WHM; it can be canceled there"
+msgstr "ezt a feladatot a WHM-ben indították; ott lehet megszakítani"
+
+#: includes/Agent/Messages.php
+msgid "the scheduled backup took this backup over; it can no longer be canceled"
+msgstr "ezt a mentést átvette az ütemezett mentés; már nem lehet megszakítani"
+
+#: includes/Agent/Messages.php
+msgid "you already have {n} restores or downloads waiting; wait until one finishes"
+msgstr "már ennyi visszaállításod vagy letöltésed vár: {n}; várd meg, amíg valamelyik véget ér"
+
+#: includes/Agent/Messages.php
+msgid "the backup service restarts once the work in progress is done: start the download again after the restart"
+msgstr "a mentési szolgáltatás újraindul, amint a folyamatban lévő munka véget ért: az újraindítás után indítsd újra a letöltést"
+
+#: includes/Agent/Messages.php
+msgid "stopped after {limit}: the time limit of restores and downloads on this server"
+msgstr "{limit} után leállítva: ennyi a visszaállítások és letöltések időkorlátja ezen a szerveren"
+
+#: includes/Agent/Messages.php
+msgid "database {db} restored from {time} into {target}"
+msgstr "a(z) {db} adatbázis visszaállítva a(z) {time} mentésből ide: {target}"
+
+#: includes/Agent/Messages.php
+msgid "database {db} does not exist any more; restore it into a new database"
+msgstr "a(z) {db} adatbázis már nem létezik; állítsd vissza új adatbázisba"
+
+#: includes/Agent/Messages.php
+msgid "not enough free space in {dir} for a safety copy of {db} (database data {size}; about {need} needed, {free} free)"
+msgstr "nincs elég szabad hely a(z) {db} tartalékmásolatához (hely: {dir}; adatbázis-adatok: {size}; kb. {need} kell, {free} szabad)"
+
+#: includes/Agent/Messages.php
+msgid "the restore was ended: its process was stopped by a signal"
+msgstr "a visszaállítás leállt: a folyamatát egy jelzés megállította"
+
+#: includes/Agent/Messages.php
+msgid "the restore was ended: its process made no progress"
+msgstr "a visszaállítás leállt: a folyamata nem haladt előre"
+
+#: includes/Agent/Messages.php
+msgid "the restore was ended: its process was killed"
+msgstr "a visszaállítás leállt: a folyamatát leállították"
+
+#: includes/Agent/Messages.php
+msgid "the restore was ended: its process ended unexpectedly"
+msgstr "a visszaállítás leállt: a folyamata váratlanul véget ért"
+
+#: includes/Agent/Messages.php
+msgid "not enough free space in your account (disk quota): free some space and try again"
+msgstr "nincs elég szabad hely a fiókodban (lemezkvóta): szabadíts fel helyet, és próbáld újra"
+
+#: includes/Agent/Messages.php
+msgid "not enough free space on the server's disk: your hosting provider can fix it"
+msgstr "nincs elég szabad hely a szerver lemezén: a tárhelyszolgáltatód ki tudja javítani"
+
+#: includes/Agent/Messages.php
+msgid "entries that could not be restored: {n}"
+msgstr "nem visszaállítható elemek: {n}"
+
+#: includes/Agent/Messages.php
+msgid "restored files and folders that did not get back their group from the backup: {n} (the web or mail server may not be able to read them; your hosting provider can fix it)"
+msgstr "visszaállított fájlok és mappák, amelyek nem kapták vissza a mentésben lévő csoportjukat: {n} (lehet, hogy a web- vagy a levelezőszerver nem tudja olvasni őket; a tárhelyszolgáltatód ki tudja javítani)"
+
+#: includes/Agent/Messages.php
+msgid "download ready: {file}"
+msgstr "a letöltés kész: {file}"
+
+#: includes/Agent/Messages.php
+msgid "wp-config.php is not in the download: it holds the password of the site's database"
+msgstr "a wp-config.php nincs benne a letöltésben: a webhely adatbázisának jelszavát tartalmazza"
+
+#: includes/Agent/Messages.php
+msgid "other sites of the account are not in the download: {folders} and {n} more"
+msgstr "a fiók más webhelyei nincsenek benne a letöltésben: {folders} és még {n}"
+
+#: includes/Agent/Messages.php
+msgid "other tables of the database are not in the download: they do not belong to this site (its prefix is {prefix})"
+msgstr "az adatbázis többi táblája nincs benne a letöltésben: nem ehhez a webhelyhez tartoznak (ennek az előtagja {prefix})"
+
+#: includes/Agent/Messages.php
+msgid "stored procedures, functions and events of the database are not in the download: they belong to no single site"
+msgstr "az adatbázis tárolt eljárásai, függvényei és eseményei nincsenek benne a letöltésben: nem köthetők egyetlen webhelyhez"
+
+#: includes/Agent/Messages.php
+msgid "the tables of this site cannot be told apart safely in this backup of the database; the owner of the hosting account can download the whole database in cPanel"
+msgstr "ebben az adatbázismentésben a webhely táblái nem választhatók el biztonságosan a többitől; a teljes adatbázist a tárhelyfiók tulajdonosa töltheti le a cPanelben"
+
+#: includes/Agent/Messages.php
+msgid "other sites of the account are not in the download: {folders}"
+msgstr "a fiók más webhelyei nincsenek benne a letöltésben: {folders}"
+
+#: includes/Agent/Messages.php
+msgid "download incomplete, nothing saved: {err}"
+msgstr "a letöltés nem teljes, semmi sem lett mentve: {err}"
+
+#: includes/Agent/Messages.php
+msgid "the download was ended: its process was stopped by a signal"
+msgstr "a letöltés leállt: a folyamatát egy jelzés megállította"
+
+#: includes/Agent/Messages.php
+msgid "the download was ended: its process made no progress"
+msgstr "a letöltés leállt: a folyamata nem haladt előre"
+
+#: includes/Agent/Messages.php
+msgid "the download was ended: its process was killed"
+msgstr "a letöltés leállt: a folyamatát leállították"
+
+#: includes/Agent/Messages.php
+msgid "the download was ended: its process ended unexpectedly"
+msgstr "a letöltés leállt: a folyamata váratlanul véget ért"
+
+#: includes/Agent/Messages.php
+msgid "the download could not be saved: {err}"
+msgstr "a letöltést nem sikerült menteni: {err}"
+
+#: includes/Agent/Messages.php
+msgid "there is not enough free space on the server to prepare this download; contact your provider"
+msgstr "nincs elég szabad hely a szerveren a letöltés elkészítéséhez; fordulj a szolgáltatódhoz"
+
+#: includes/Agent/Messages.php
+msgid "the server could not prepare this download; contact your provider, who can see the details in WHM"
+msgstr "a szerver nem tudta elkészíteni ezt a letöltést; fordulj a szolgáltatódhoz, aki a WHM-ben látja a részleteket"
+
+#: includes/Agent/Messages.php
+msgid "the site is being restored now: this can no longer be canceled"
+msgstr "a webhely visszaállítása már folyik: ezt most már nem lehet megszakítani"
+
+#: includes/Agent/Messages.php
+msgid "a restore of this site is already waiting or running"
+msgstr "ennek a webhelynek egy visszaállítása már vár vagy fut"
+
+#: includes/Agent/Messages.php
+msgid "the backup has no WordPress in {folder}"
+msgstr "a mentésben itt nincs WordPress: {folder}"
+
+#: includes/Agent/Messages.php
+msgid "nothing was changed: {path} is not in this backup"
+msgstr "semmi sem változott: {path} nincs benne ebben a mentésben"
+
+#: includes/Agent/Messages.php
+msgid "nothing was changed: the backup has nothing in {folder}, so restoring all files would delete what is there"
+msgstr "semmi sem változott: a mentésben itt nincs semmi: {folder}, ezért minden fájl visszaállítása törölné, ami most ott van"
+
+#: includes/Agent/Messages.php
+msgid "nothing was changed: the backup has no WordPress in {folder}"
+msgstr "semmi sem változott: a mentésben itt nincs WordPress: {folder}"
+
+#: includes/Agent/Messages.php
+msgid "nothing was changed: the prepared files in ~/{dir} were changed or deleted meanwhile"
+msgstr "semmi sem változott: az itt előkészített fájlok közben megváltoztak vagy törlődtek: ~/{dir}"
+
+#: includes/Agent/Messages.php
+msgid "nothing was changed: the files cannot be put in place: {why}"
+msgstr "semmi sem változott: a fájlokat nem lehet a helyükre tenni: {why}"
+
+#: includes/Agent/Messages.php
+msgid "nothing was changed: {n} of WordPress's own files could not be written: {why}"
+msgstr "semmi sem változott: a WordPress saját fájljai közül nem írható: {n} ({why})"
+
+#: includes/Agent/Messages.php
+msgid "{n} of WordPress's own files could not be restored, so the site may not work: restore it again, or ask your hosting provider"
+msgstr "a WordPress saját fájljai közül nem sikerült visszaállítani: {n}, ezért lehet, hogy a webhely nem működik: állítsd vissza újra, vagy fordulj a tárhelyszolgáltatódhoz"
+
+#: includes/Agent/Messages.php
+msgid "nothing was changed: not enough free space on the server's disk to prepare the files (about {need} needed, {free} free)"
+msgstr "semmi sem változott: nincs elég szabad hely a szerver lemezén a fájlok előkészítéséhez (kb. {need} kell, {free} szabad)"
+
+#: includes/Agent/Messages.php
+msgid "nothing was changed: not enough free space in your account (disk quota) to prepare the files: about {need} needed, {free} free"
+msgstr "semmi sem változott: nincs elég szabad hely a fiókodban (lemezkvóta) a fájlok előkészítéséhez: kb. {need} kell, {free} szabad"
+
+#: includes/Agent/Messages.php
+msgid "nothing was changed: your account may not have as many files as the preparation needs ({need} needed, {free} left)"
+msgstr "semmi sem változott: a fiókodban nem lehet annyi fájl, amennyi az előkészítéshez kell ({need} kell, {free} maradt)"
+
+#: includes/Agent/Messages.php
+msgid "the files of the WordPress site were not all restored from {time}: {created} created, {replaced} replaced, {deleted} deleted"
+msgstr "a WordPress-webhely fájljait nem sikerült mind visszaállítani ebből a mentésből: {time} (létrehozva: {created}, felülírva: {replaced}, törölve: {deleted})"
+
+#: includes/Agent/Messages.php
+msgid "the files of the WordPress site were restored from {time}: {created} created, {replaced} replaced, {deleted} deleted"
+msgstr "a WordPress-webhely fájljai vissza lettek állítva ebből a mentésből: {time} (létrehozva: {created}, felülírva: {replaced}, törölve: {deleted})"
+
+#: includes/Agent/Messages.php
+msgid "the chosen files were restored from {time}: {created} created, {replaced} replaced, {deleted} deleted"
+msgstr "a kiválasztott fájlok vissza lettek állítva ebből a mentésből: {time} (létrehozva: {created}, felülírva: {replaced}, törölve: {deleted})"
+
+#: includes/Agent/Messages.php
+msgid "other sites in the folders of this one, left as they are: {n}"
+msgstr "más webhelyek ennek a webhelynek a mappáiban, amelyek érintetlenek maradtak: {n}"
+
+#: includes/Agent/Messages.php
+msgid "the backup has another WordPress in {folder} that is not there now; it was not restored"
+msgstr "a mentésben egy másik WordPress is van, amely most nincs meg; nem lett visszaállítva: {folder}"
+
+#: includes/Agent/Messages.php
+msgid "wp-config.php files in other folders are never written or deleted; these are not as in the backup: {files}"
+msgstr "a más mappákban lévő wp-config.php fájlokat a visszaállítás sosem írja felül és sosem törli; ezek eltérnek a mentéstől: {files}"
+
+#: includes/Agent/Messages.php
+msgid "wp-config.php files in other folders are never written or deleted; these are not as in the backup: {files} and {n} more"
+msgstr "a más mappákban lévő wp-config.php fájlokat a visszaállítás sosem írja felül és sosem törli; ezek eltérnek a mentéstől: {files} és még {n}"
+
+#: includes/Agent/Messages.php
+msgid "nothing was changed: another site in the folders of this one could have been overwritten, as {err}"
+msgstr "semmi sem változott: egy másik webhely ennek a webhelynek a mappáiban felülíródhatott volna, mert {err}"
+
+#: includes/Agent/Messages.php
+msgid "cPanel's list of the account's domains cannot be read: {err}"
+msgstr "a fiók domainjeinek cPanel-listája nem olvasható: {err}"
+
+#: includes/Agent/Messages.php
+msgid "cPanel names no main domain of the account"
+msgstr "a cPanel nem adja meg a fiók fő domainjét"
+
+#: includes/Agent/Messages.php
+msgid "cPanel names no folder for these domains of the account: {domains}"
+msgstr "a cPanel nem ad meg mappát a fiók ezen domainjeihez: {domains}"
+
+#: includes/Agent/Messages.php
+msgid "nothing was changed: the folder ~/{dir} for the preparation of the files cannot be used: {err}"
+msgstr "semmi sem változott: a fájlok előkészítésére szolgáló mappa nem használható (~/{dir}): {err}"
+
+#: includes/Agent/Messages.php
+msgid "nothing was changed: the files of the backup could not be prepared: {err}"
+msgstr "semmi sem változott: a mentés fájljait nem sikerült előkészíteni: {err}"
+
+#: includes/Agent/Messages.php
+msgid "nothing was changed: {err}"
+msgstr "semmi sem változott: {err}"
+
+#: includes/Agent/Messages.php
+msgid "the files of the site could not all be put in place, so it may be half restored: {err}; restore it again"
+msgstr "a webhely fájljait nem sikerült mind a helyükre tenni, ezért lehet, hogy csak félig van visszaállítva: {err}; állítsd vissza újra"
+
+#: includes/Agent/Messages.php
+msgid "a chosen file or folder belongs to another site, which is not part of this one"
+msgstr "egy kiválasztott fájl vagy mappa egy másik webhelyhez tartozik, amely nem része ennek"
+
+#: includes/Agent/Messages.php
+msgid "WordPress's own files cannot be restored one by one from a backup with another WordPress version: restore all files"
+msgstr "a WordPress saját fájljait nem lehet egyenként visszaállítani olyan mentésből, amelyben más a WordPress verziója: állítsd vissza az összes fájlt"
+
+#: includes/Agent/Messages.php
+msgid "the site is in the folder in which cpKamra prepares restores: move it out of ~/{dir}"
+msgstr "a webhely abban a mappában van, amelyben a cpKamra a visszaállításokat előkészíti: helyezd át máshová innen: ~/{dir}"
+
+#: includes/Agent/Messages.php
+msgid "scope must be everything, files, database or paths"
+msgstr "a scope értéke everything, files, database vagy paths lehet"
+
+#: includes/Agent/Messages.php
+msgid "the request names a backup that its scope does not restore"
+msgstr "a kérés olyan mentést nevez meg, amelyet a scope értéke szerint nem állít vissza"
+
+#: includes/Agent/Messages.php
+msgid "the request must name the site's database and its table prefix"
+msgstr "a kérésben meg kell adni a webhely adatbázisát és a táblák előtagját"
+
+#: includes/Agent/Messages.php
+msgid "the request names files that its scope does not restore"
+msgstr "a kérés olyan fájlokat nevez meg, amelyeket a scope értéke szerint nem állít vissza"
+
+#: includes/Agent/Messages.php
+msgid "choose the files and folders to restore"
+msgstr "válaszd ki a visszaállítandó fájlokat és mappákat"
+
+#: includes/Agent/Messages.php
+msgid "choose at most {n} files and folders; for more, choose the folder they are in"
+msgstr "legfeljebb ennyi fájlt és mappát válassz: {n}; ha több kell, válaszd azt a mappát, amelyben vannak"
+
+#: includes/Agent/Messages.php
+msgid "this is not a valid site number"
+msgstr "ez nem érvényes webhelyszám"
+
+#: includes/Agent/Messages.php
+msgid "this is not a valid opcache setting"
+msgstr "ez nem érvényes opcache-beállítás"
+
+#: includes/Agent/Messages.php
+msgid "choose files and folders below the folders of the WordPress site"
+msgstr "a WordPress-webhely mappái alatti fájlokat és mappákat válassz"
+
+#: includes/Agent/Messages.php
+msgid "wp-config.php is never restored: it holds the site's settings for this server"
+msgstr "a wp-config.php sosem lesz visszaállítva: a webhely beállításait tartalmazza ehhez a szerverhez"
+
+#: includes/Agent/Messages.php
+msgid "the plugin that runs this restore cannot be restored with it"
+msgstr "az a bővítmény, amely ezt a visszaállítást futtatja, nem állítható vissza vele"
+
+#: includes/Agent/Messages.php
+msgid "the backup has WordPress {backup}, the site has {live}: confirm the other version to restore it"
+msgstr "a mentésben WordPress {backup} van, a webhelyen {live}: a visszaállításhoz erősítsd meg a másik verziót"
+
+#: includes/Agent/Messages.php
+msgid "nothing was changed: WordPress is being updated right now (its .maintenance file is new); try again when the update has ended"
+msgstr "semmi sem változott: a WordPress éppen frissül (a .maintenance fájlja új); próbáld újra, amikor a frissítés véget ért"
+
+#: includes/Agent/Messages.php
+msgid "the database {db} of the WordPress site was restored from {time}"
+msgstr "a WordPress-webhely adatbázisa ({db}) vissza lett állítva ebből a mentésből: {time}"
+
+#: includes/Agent/Messages.php
+msgid "the database as it was at {time}, before the restore, is in {path} (gzip-compressed SQL)"
+msgstr "az adatbázis visszaállítás előtti állapota ({time}) itt van: {path} (gzippel tömörített SQL)"
+
+#: includes/Agent/Messages.php
+msgid "the WordPress plugin could not be told that the site was restored ({err}): clear the site's caches yourself"
+msgstr "a WordPress-bővítményt nem sikerült értesíteni arról, hogy a webhely vissza lett állítva ({err}): ürítsd ki magad a webhely gyorsítótárait"
+
+#: includes/Agent/Messages.php
+msgid "the site is still in maintenance ({err}): it opens by itself within ten minutes"
+msgstr "a webhely még karbantartás alatt áll ({err}): tíz percen belül magától megnyílik"
+
+#: includes/Agent/Messages.php
+msgid "the restore was interrupted and could not go on, so the site's files were not changed, but its database may already be the backup's: {err}; restore the site again"
+msgstr "a visszaállítás megszakadt, és nem tudott folytatódni, ezért a webhely fájljai nem változtak, de az adatbázisa már a mentésé lehet: {err}; állítsd vissza újra a webhelyet"
+
+#: includes/Agent/Messages.php
+msgid "this is not a valid plugin name"
+msgstr "ez nem érvényes bővítménynév"
+
+#: includes/Agent/Messages.php
+msgid "the plugin's folder must be below the folders of the WordPress site and hold the plugin"
+msgstr "a bővítmény mappájának a WordPress-webhely mappái alatt kell lennie, és a bővítményt kell tartalmaznia"
+
+#: includes/Agent/Messages.php
+msgid "the tables of the site in database {db} were restored, but the old ones, named {old}…, could not be removed yet: {err}. The agent tries again; the database as it was at {time}, before the restore, is in {path} (gzip-compressed SQL)"
+msgstr "a webhely táblái visszaálltak a(z) {db} adatbázisban, de a régieket ({old}… nevűek) még nem sikerült eltávolítani: {err}. A mentési szolgáltatás újra megpróbálja; az adatbázis visszaállítás előtti állapota ({time}) itt van: {path} (gzippel tömörített SQL)"
+
+#: includes/Agent/Messages.php
+msgid "the tables of the site in database {db} were restored, but not yet all of their foreign keys and CHECK constraints: {err}. The agent tries again; the database as it was at {time}, before the restore, is in {path} (gzip-compressed SQL)"
+msgstr "a webhely táblái visszaálltak a(z) {db} adatbázisban, de az idegen kulcsaik és CHECK-megkötéseik még nem mind: {err}. A mentési szolgáltatás újra megpróbálja; az adatbázis visszaállítás előtti állapota ({time}) itt van: {path} (gzippel tömörített SQL)"
+
+#: includes/Agent/Messages.php
+msgid "the tables of the site in database {db} were restored, but not yet all of its views and triggers: {err}. The agent tries again; the database as it was at {time}, before the restore, is in {path} (gzip-compressed SQL)"
+msgstr "a webhely táblái visszaálltak a(z) {db} adatbázisban, de a nézetei és triggerei még nem mind: {err}. A mentési szolgáltatás újra megpróbálja; az adatbázis visszaállítás előtti állapota ({time}) itt van: {path} (gzippel tömörített SQL)"
+
+#: includes/Agent/Messages.php
+msgid "the tables of the site in database {db} were restored, but perhaps not yet all of their foreign keys, views and triggers: {err}"
+msgstr "a webhely táblái visszaálltak a(z) {db} adatbázisban, de az idegen kulcsaik, a nézeteik és a triggereik talán még nem mind: {err}"
+
+#: includes/Agent/Messages.php
+msgid "the foreign key {key} of table {table}, which does not belong to the site, was removed, as the restored table {ref} cannot take it"
+msgstr "a webhelyhez nem tartozó {table} tábla {key} nevű idegen kulcsa el lett távolítva, mert a visszaállított {ref} táblára nem hivatkozhat"
+
+#: includes/Agent/Messages.php
+msgid "the constraint {name} of table {table} could not be restored; the backup has it as {definition}"
+msgstr "a(z) {table} tábla {name} nevű megkötését nem sikerült visszaállítani; a mentésben így szerepel: {definition}"
+
+#: includes/Agent/Messages.php
+msgid "the trigger {name} of table {table} could not be restored: {err}"
+msgstr "a(z) {table} tábla {name} nevű triggerét nem sikerült visszaállítani: {err}"
+
+#: includes/Agent/Messages.php
+msgid "the view {name} could not be restored: {err}"
+msgstr "a(z) {name} nézetet nem sikerült visszaállítani: {err}"
+
+#: includes/Agent/Messages.php
+msgid "the list of active plugins of the backup was left as it is, as it does not have the form WordPress gives it; if the plugin {plugin} is not active now, activate it in WordPress"
+msgstr "a mentésben lévő aktív bővítmények listája változatlan maradt, mert nem olyan alakú, amilyennek a WordPress írja; ha a(z) {plugin} bővítmény most nem aktív, kapcsold be a WordPressben"
+
+#: includes/Agent/Messages.php
+msgid "the backup has no table {table}, so the plugin that restored this site is not active in it; activate it in WordPress"
+msgstr "a mentésben nincs {table} tábla, ezért a webhelyet visszaállító bővítmény nem aktív benne; kapcsold be a WordPressben"
+
+#: includes/Agent/Messages.php
+msgid "the restore's journal could not be written: {err}"
+msgstr "a visszaállítás naplófájlját nem sikerült megírni: {err}"
+
+#: includes/Agent/Messages.php
+msgid "table {table}, which does not belong to the site, has a foreign key to {ref}, and the backup has no such table; remove the foreign key {key}, or restore the whole database"
+msgstr "a webhelyhez nem tartozó {table} tábla idegen kulccsal hivatkozik erre: {ref}, de a mentésben nincs ilyen tábla; töröld a(z) {key} idegen kulcsot, vagy állítsd vissza az egész adatbázist"
+
+#: includes/Agent/Messages.php
+msgid "table {table}, which does not belong to the site, has a foreign key to {ref} that the backup's table cannot take ({err}); remove the foreign key {key}, or restore the whole database"
+msgstr "a webhelyhez nem tartozó {table} tábla olyan idegen kulccsal hivatkozik erre: {ref}, amely a mentésben lévő táblára nem hivatkozhat ({err}); töröld a(z) {key} idegen kulcsot, vagy állítsd vissza az egész adatbázist"
+
+#: includes/Agent/Messages.php
+msgid "the view {view}, which does not belong to the site, uses a table or column that the restored tables do not have; backups of database {db} fail until you change or remove it"
+msgstr "a webhelyhez nem tartozó {view} nézet olyan táblát vagy oszlopot használ, amely a visszaállított táblákban nincs meg; amíg nem módosítod vagy törlöd, a(z) {db} adatbázis mentései sikertelenek"
+
+#: includes/Agent/Messages.php
+msgid "table {table}, which does not belong to the site, has rows that refer to rows the restored table {ref} does not have (foreign key {key}, number of rows: {n}). They were left as they are"
+msgstr "a webhelyhez nem tartozó {table} táblának vannak olyan sorai, amelyek a visszaállított {ref} táblában nem létező sorokra hivatkoznak (idegen kulcs: {key}, a sorok száma: {n}). Ezek a sorok változatlanok maradtak"
+
+#: includes/Agent/Messages.php
+msgid "it could not be checked whether table {table}, which does not belong to the site, has rows that refer to rows the restored table {ref} does not have (foreign key {key}): {err}"
+msgstr "nem sikerült ellenőrizni, hogy a webhelyhez nem tartozó {table} táblának vannak-e olyan sorai, amelyek a visszaállított {ref} táblában nem létező sorokra hivatkoznak (idegen kulcs: {key}): {err}"
+
+#: includes/Agent/Messages.php
+msgid "the restored table {table} has rows that refer to rows table {ref}, which does not belong to the site, does not have (foreign key {key}, number of rows: {n}). They are as in the backup"
+msgstr "a visszaállított {table} táblának vannak olyan sorai, amelyek a webhelyhez nem tartozó {ref} táblában nem létező sorokra hivatkoznak (idegen kulcs: {key}, a sorok száma: {n}). Ezek a sorok olyanok, amilyenek a mentésben"
+
+#: includes/Agent/Messages.php
+msgid "it could not be checked whether the restored table {table} has rows that refer to rows which a table outside the site does not have (foreign key {key}): {err}"
+msgstr "nem sikerült ellenőrizni, hogy a visszaállított {table} táblának vannak-e olyan sorai, amelyek egy a webhelyhez nem tartozó táblában nem létező sorokra hivatkoznak (idegen kulcs: {key}): {err}"
+
+#: includes/Agent/Messages.php
+msgid "the foreign key {key} of the restored table {table} refers to table {ref}, which does not exist: no row with a value in this key can be written. Remove the key, or restore that table too"
+msgstr "a visszaállított {table} tábla {key} nevű idegen kulcsa a(z) {ref} táblára hivatkozik, amely nem létezik: olyan sor, amelyben ennek a kulcsnak értéke van, nem írható. Töröld a kulcsot, vagy állítsd vissza azt a táblát is"
+
+#: includes/Agent/Messages.php
+msgid "the time for this check, {seconds} seconds, was not enough"
+msgstr "az ellenőrzésre szánt idő ({seconds} másodperc) nem volt elég"
+
+#: includes/Agent/Messages.php
+msgid "the backup service was stopped"
+msgstr "a mentési szolgáltatás leállt"
+
+#: includes/Agent/Messages.php
+msgid "another WordPress site with the prefix of table {table} was installed in the database while the restore ran"
+msgstr "a visszaállítás közben egy másik WordPress-webhely települt az adatbázisba, amelynek az előtagjával a(z) {table} tábla neve kezdődik"
+
+#: includes/Agent/Messages.php
+msgid "the tables of the site in database {db} were being replaced when the restore was stopped: {err}. The agent tries again to finish it; the database as it was at {time}, before the restore, is in {path} (gzip-compressed SQL)"
+msgstr "a visszaállítás a webhely tábláinak cseréje közben állt le a(z) {db} adatbázisban: {err}. A mentési szolgáltatás újra megpróbálja befejezni; az adatbázis visszaállítás előtti állapota ({time}) itt van: {path} (gzippel tömörített SQL)"
+
+#: includes/Agent/Messages.php
+msgid "database {db} was not changed, as an earlier restore of a WordPress site in it has not ended yet: {err}"
+msgstr "a(z) {db} adatbázis nem változott, mert egy benne lévő WordPress-webhely korábbi visszaállítása még nem ért véget: {err}"
+
+#: includes/Agent/Messages.php
+msgid "the views and triggers of the backup are longer than {size}"
+msgstr "a mentés nézetei és triggerei hosszabbak ennél: {size}"
+
+#: includes/Agent/Messages.php
+msgid "the backup has the tables {table} and {other}, which are one name on this server"
+msgstr "a mentésben {table} és {other} tábla is van, de ezen a szerveren ez a két név ugyanaz"
+
+#: includes/Agent/Messages.php
+msgid "this backup of database {db} has no WordPress tables with the prefix {prefix}"
+msgstr "a(z) {db} adatbázisnak ebben a mentésében nincsenek {prefix} előtagú WordPress-táblák"
+
+#: includes/Agent/Messages.php
+msgid "the backup of database {db} also has stored procedures, functions or events; they belong to no single site and were not restored"
+msgstr "a(z) {db} adatbázis mentésében tárolt eljárások, függvények vagy események is vannak; ezek egyik webhelyhez sem tartoznak külön, ezért nem lettek visszaállítva"
+
+#: includes/Agent/Messages.php
+msgid "not enough free space in {dir} for the temporary tables of the restore (about {need} needed, {free} free)"
+msgstr "nincs elég szabad hely a visszaállítás ideiglenes tábláihoz (hely: {dir}; kb. {need} kell, {free} szabad)"
+
+#: includes/Agent/Messages.php
+msgid "the import was stopped as the free space in {dir} ran out ({free} left)"
+msgstr "a betöltés leállt, mert elfogyott a szabad hely itt: {dir} ({free} maradt)"
+
+#: includes/Agent/Messages.php
+msgid "something else changed the temporary tables of the restore while it ran"
+msgstr "a visszaállítás közben valami más módosította az ideiglenes tábláit"
+
+#: includes/Agent/Messages.php
+msgid "the server does not let the agent create the views and triggers of the backup: {err}"
+msgstr "a szerver nem engedi, hogy a mentési szolgáltatás létrehozza a mentés nézeteit és triggereit: {err}"
+
+#: includes/Agent/Messages.php
+msgid "no safety copy of it could be made: {err}"
+msgstr "nem sikerült tartalékmásolatot készíteni róla: {err}"
+
+#: includes/Agent/Messages.php
+msgid "a step of the restore's earlier run still runs on the MySQL server"
+msgstr "a visszaállítás korábbi futásának egyik lépése még fut a MySQL-szerveren"
+
+#: includes/Agent/Messages.php
+msgid "canceled"
+msgstr "megszakítva"
+
+#: includes/Agent/Messages.php
+msgid "database {db} was not changed: {err}"
+msgstr "a(z) {db} adatbázis nem változott: {err}"
+
+#: includes/Agent/Messages.php
+msgid "the restore could not write the files: {err}"
+msgstr "a visszaállítás nem tudta kiírni a fájlokat: {err}"
+
+#: includes/Agent/Messages.php
+msgid "import into {db}: {err}"
+msgstr "betöltés a(z) {db} adatbázisba: {err}"
+
+#: includes/Agent/Messages.php
+msgid "nothing was changed: what this backup left out on purpose could not be read, so an overwrite could delete those files; try again, or restore without overwrite: {err}"
+msgstr "semmi sem változott: nem sikerült kiolvasni, mit hagyott ki szándékosan ez a mentés, így a felülírás törölhetné ezeket a fájlokat; próbáld újra, vagy állítsd vissza felülírás nélkül: {err}"
+
+#: includes/Agent/Messages.php
+msgid "nothing was changed: this backup's record of what it left out on purpose (account.json) is damaged or too large, so an overwrite from this backup could delete those files; overwrite from another backup, or restore with merge or into a new folder: {err}"
+msgstr "semmi sem változott: az, amit ez a mentés arról rögzített, mit hagyott ki szándékosan (account.json), sérült vagy túl nagy, így egy ebből a mentésből végzett felülírás törölhetné ezeket a fájlokat; írj felül egy másik mentésből, vagy állítsd vissza összefésüléssel vagy új mappába: {err}"
+
+#: includes/Agent/Messages.php
+msgid "a safety copy of {db} from an earlier attempt of this restore is still at {path}; the database may not be as it was: check it (the file is gzip-compressed SQL), then remove the file and try again"
+msgstr "a(z) {db} tartalékmásolata a visszaállítás egy korábbi kísérletéből még itt van: {path}; lehet, hogy az adatbázis már nem olyan, mint volt: ellenőrizd (a fájl gzippel tömörített SQL), aztán töröld a fájlt, és próbáld újra"
+
+#: includes/Agent/Messages.php
+msgid "the SQL dump contains a statement that a database restore does not run: {statement}"
+msgstr "az SQL-mentés olyan utasítást tartalmaz, amit az adatbázis-visszaállítás nem futtat le: {statement}"
+
+#: includes/Agent/Messages.php
+msgid "the SQL dump contains a statement longer than {size}, the longest a database restore checks (a very large row); download the dump and import it by hand with the mysql client and its option --max-allowed-packet=1G (the server's max_allowed_packet must be at least as large as the statement)"
+msgstr "az SQL-mentésben van egy utasítás, amely hosszabb, mint {size}, a leghosszabb, amelyet egy adatbázis-visszaállítás ellenőriz (egy nagyon nagy sor); töltsd le a mentést, és importáld kézzel a mysql klienssel, a --max-allowed-packet=1G kapcsolóval (a szerver max_allowed_packet beállításának legalább akkorának kell lennie, mint az utasítás)"
+
+#: includes/Agent/Messages.php
+msgid "the SQL dump has version comments, and the database server's version could not be read: {err}"
+msgstr "az SQL-mentésben verziófüggő megjegyzések vannak, és az adatbázis-szerver verzióját nem sikerült lekérdezni: {err}"
+
+#: includes/Agent/Messages.php
+msgid "the MySQL server ended the import ({line}): a statement in the dump is probably longer than the server's max_allowed_packet ({size}); raise it (at most 1G: SET GLOBAL max_allowed_packet, and in the [mysqld] section of /etc/my.cnf so that it stays), then restore again"
+msgstr "a MySQL-szerver megszakította a betöltést ({line}): a mentésben valószínűleg van egy utasítás, amely hosszabb, mint a szerver max_allowed_packet beállítása ({size}); emeld meg (legfeljebb 1G: SET GLOBAL max_allowed_packet, és hogy megmaradjon, az /etc/my.cnf [mysqld] szakaszában is), majd indítsd újra a visszaállítást"
+
+#: includes/Agent/Messages.php
+msgid "the MySQL server ended the import ({line}): a statement in the dump is probably longer than the server's max_allowed_packet; raise it (at most 1G: SET GLOBAL max_allowed_packet, and in the [mysqld] section of /etc/my.cnf so that it stays), then restore again"
+msgstr "a MySQL-szerver megszakította a betöltést ({line}): a mentésben valószínűleg van egy utasítás, amely hosszabb, mint a szerver max_allowed_packet beállítása; emeld meg (legfeljebb 1G: SET GLOBAL max_allowed_packet, és hogy megmaradjon, az /etc/my.cnf [mysqld] szakaszában is), majd indítsd újra a visszaállítást"
+
+#: includes/Agent/Messages.php
+msgid "the SQL dump has a view, trigger, routine or event made in phpMyAdmin: its DEFINER {user} is a temporary cPanel session user, and a restore creates objects only for the account's own MySQL users. Download the dump, replace that DEFINER with the account's MySQL user and import it by hand; objects created again with the account's user restore from later backups"
+msgstr "az SQL-mentésben van egy phpMyAdminban létrehozott nézet, trigger, rutin vagy esemény: a DEFINER-e, {user}, egy ideiglenes cPanel-munkamenet felhasználója, a visszaállítás pedig csak a fiók saját MySQL-felhasználóinak hoz létre objektumokat. Töltsd le a mentést, cseréld ki ezt a DEFINER-t a fiók MySQL-felhasználójára, és importáld kézzel; a fiók felhasználójával újra létrehozott objektumok a későbbi mentésekből visszaállíthatók"
+
+#: includes/Agent/Messages.php
+msgid "the view {view} uses a table, a column or a function that does not exist, or one that is not in the account's own databases; correct the view or delete it ({err})"
+msgstr "a(z) {view} nézet olyan táblát, oszlopot vagy függvényt használ, amely nem létezik, vagy nem a fiók saját adatbázisaiban van; javítsd vagy töröld a nézetet ({err})"
+
+#: includes/Agent/Messages.php
+msgid "MySQL runs with super_read_only, which does not let cpKamra make the temporary user it reads databases with; switch super_read_only off on this server"
+msgstr "a MySQL super_read_only módban fut, így a cpKamra nem tudja létrehozni az ideiglenes felhasználót, amellyel az adatbázisokat olvassa; kapcsold ki a super_read_only beállítást ezen a szerveren"
+
+#: includes/Agent/Messages.php
+msgid "MySQL {version} cannot let a temporary user read the stored routines that {db} has; update MySQL to 8.0.20 or later"
+msgstr "a MySQL {version} nem tud ideiglenes felhasználónak jogot adni a(z) {db} tárolt eljárásainak olvasására; frissítsd a MySQL-t 8.0.20-ra vagy újabbra"
+
+#: includes/Agent/Messages.php
+msgid "the temporary MySQL user it is read with could not be made: {err}"
+msgstr "nem sikerült létrehozni az ideiglenes MySQL-felhasználót, amellyel a cpKamra olvassa: {err}"
+
+#: includes/Agent/Messages.php
+msgid "the temporary MySQL user it is read with cannot log in: {err}"
+msgstr "az ideiglenes MySQL-felhasználó, amellyel a cpKamra olvassa, nem tud bejelentkezni: {err}"
+
+#: includes/Agent/Messages.php
+msgid "the MySQL server gives its users sessions with {variable} = {value}, in which a dump would not hold all of {db}; remove that from init_connect and from the [mysqld] section of /etc/my.cnf (the value it needs is {want})"
+msgstr "a MySQL-szerver a felhasználóinak {variable} = {value} beállítású munkamenetet ad, amelyben a dumpba nem kerülne bele a(z) {db} teljes tartalma; vedd ki ezt az init_connect értékéből és az /etc/my.cnf [mysqld] szakaszából (a szükséges érték: {want})"
+
+#: includes/Agent/Messages.php
+msgid "the MySQL administrator that cpKamra uses cannot let a temporary user read the stored routines that {db} has: {err}"
+msgstr "a MySQL-adminisztrátor, akit a cpKamra használ, nem tud ideiglenes felhasználónak jogot adni a(z) {db} tárolt eljárásainak olvasására: {err}"
+
+#: includes/Agent/Messages.php
+msgid "MySQL runs with {variable} on, so the temporary user of a restore cannot write into the database; switch it off on this server, then restore again"
+msgstr "a MySQL-ben be van kapcsolva a(z) {variable}, így a visszaállítás ideiglenes felhasználója nem tud az adatbázisba írni; kapcsold ki ezen a szerveren, majd indítsd újra a visszaállítást"
+
+#: includes/Agent/Messages.php
+msgid "MySQL {version} cannot let a temporary user create the views that {db} has; update to MySQL 8.0 or MariaDB 10.6, or later"
+msgstr "a MySQL {version} nem tud ideiglenes felhasználónak jogot adni a(z) {db} nézeteinek létrehozására; frissíts MySQL 8.0-ra vagy MariaDB 10.6-ra, vagy újabbra"
+
+#: includes/Agent/Messages.php
+msgid "the view {view} uses the database {other}, which is not one of this account's, and a restore can use only the account's own databases; if the view is in the database now and no longer needed, delete it and restore again, otherwise the server's administrator can import the dump by hand"
+msgstr "a(z) {view} nézet a(z) {other} adatbázist használja, amely nem ehhez a fiókhoz tartozik, a visszaállítás pedig csak a fiók saját adatbázisait használhatja; ha a nézet most is megvan az adatbázisban, és már nem kell, töröld, és indítsd újra a visszaállítást, különben a szerver rendszergazdája kézzel importálhatja a dumpot"
+
+#: includes/Agent/Messages.php
+msgid "the view {view} uses the database {other}, whose name is too long for a MySQL grant of its own, and a grant for it would also reach a database that is not this account's; rename that database, or let the server's administrator import the dump by hand"
+msgstr "a(z) {view} nézet a(z) {other} adatbázist használja, amelynek a neve túl hosszú ahhoz, hogy a MySQL-ben csak rá szóló jogot lehessen adni, és a jog egy másik fiók adatbázisára is kiterjedne; nevezd át azt az adatbázist, vagy kérd meg a szerver rendszergazdáját, hogy importálja kézzel a dumpot"
+
+#: includes/Agent/Messages.php
+msgid "the name {db} is too long for a MySQL grant of its own, and a grant for it would also reach a database that is not this account's; rename the database"
+msgstr "a(z) {db} név túl hosszú ahhoz, hogy a MySQL-ben csak rá szóló jogot lehessen adni, és a jog egy másik fiók adatbázisára is kiterjedne; nevezd át az adatbázist"
+
+#: includes/Agent/Messages.php
+msgid "the table {table} has no primary key, and the MySQL server accepts no such table as long as {variable} is on; switch it off on this server for the restore, then restore again"
+msgstr "a(z) {table} táblának nincs elsődleges kulcsa, és a MySQL szerver nem fogad el ilyen táblát, amíg a(z) {variable} be van kapcsolva; kapcsold ki ezen a szerveren a visszaállítás idejére, majd indítsd újra a visszaállítást"
+
+#: includes/Agent/Messages.php
+msgid "the temporary MySQL user it is restored with could not be made: {err}"
+msgstr "nem sikerült létrehozni az ideiglenes MySQL-felhasználót, amellyel a cpKamra visszaállítja: {err}"
+
+#: includes/Agent/Messages.php
+msgid "the temporary MySQL user it is restored with cannot log in: {err}"
+msgstr "az ideiglenes MySQL-felhasználó, amellyel a cpKamra visszaállítja, nem tud bejelentkezni: {err}"
+
+#: includes/Agent/Messages.php
+msgid "the MySQL administrator that cpKamra uses cannot let a temporary user create the views, routines, triggers and events that {db} has for the account's MySQL users: {err}"
+msgstr "a MySQL-adminisztrátor, akit a cpKamra használ, nem tud ideiglenes felhasználónak jogot adni arra, hogy a(z) {db} nézeteit, tárolt eljárásait, triggereit és eseményeit a fiók MySQL-felhasználóinak nevében létrehozza: {err}"
+
+#: includes/Agent/Messages.php
+msgid "the MySQL administrator that cpKamra uses cannot let a temporary user create the functions and triggers that {db} has, as the server writes a binary log; switch log_bin_trust_function_creators on (SET GLOBAL log_bin_trust_function_creators = 1, and in the [mysqld] section of /etc/my.cnf so that it stays), then restore again: {err}"
+msgstr "a MySQL-adminisztrátor, akit a cpKamra használ, nem tud ideiglenes felhasználónak jogot adni a(z) {db} függvényeinek és triggereinek létrehozására, mert a szerver bináris naplót ír; kapcsold be a log_bin_trust_function_creators beállítást (SET GLOBAL log_bin_trust_function_creators = 1, és hogy megmaradjon, az /etc/my.cnf [mysqld] szakaszában is), majd indítsd újra a visszaállítást: {err}"
+
+#: includes/Agent/Messages.php
+msgid "the SQL dump has something that a restore cannot check: a package, or a routine, trigger or event created with the sql_mode ANSI_QUOTES, ORACLE or NO_BACKSLASH_ESCAPES. The server's administrator can import the dump by hand. It was found at: {statement}"
+msgstr "az SQL-mentésben olyasmi van, amit a visszaállítás nem tud ellenőrizni: egy csomag (PACKAGE), vagy az ANSI_QUOTES, ORACLE vagy NO_BACKSLASH_ESCAPES sql_mode-dal létrehozott tárolt eljárás, trigger vagy esemény. A mentést a szerver rendszergazdája importálhatja kézzel. Itt található: {statement}"
+
+#. translators: 1: WordPress version, 2: PHP version, 3: PHP version
+#: includes/Restore/Compat.php
+#, php-format
+msgid "WordPress %1$s needs PHP %2$s or newer, and this site uses PHP %3$s."
+msgstr "A WordPress %1$s legalább PHP %2$s verziót igényel, ez a webhely viszont PHP %3$s verziót használ."
+
+#. translators: 1: PHP version, 2: WordPress version, 3: WordPress version
+#: includes/Restore/Compat.php
+#, php-format
+msgid "WordPress supports PHP %1$s only from version %2$s on, and this site uses it. If the site did not run like this at the time of the backup, WordPress %3$s may show errors or not start at all."
+msgstr "A WordPress csak a %2$s verziótól támogatja a PHP %1$s verziót, amelyet ez a webhely használ. Ha a webhely a mentés idején nem így futott, a WordPress %3$s hibákat írhat ki, vagy el sem indul."
+
+#: includes/Restore/Order.php
+msgid "Choose what to restore."
+msgstr "Válaszd ki, mit szeretnél visszaállítani."
+
+#: includes/Restore/Order.php
+msgid "This backup does not hold the database of this site."
+msgstr "Ebben a mentésben nincs benne ennek a webhelynek az adatbázisa."
+
+#: includes/Restore/Order.php
+msgid "This backup does not hold the files of this site."
+msgstr "Ebben a mentésben nincsenek benne ennek a webhelynek a fájljai."
+
+#: includes/Restore/Order.php
+msgid "The files of this backup have no WordPress in the folder of this site, so only single files and folders can be restored from them."
+msgstr "A mentés fájljai között nincs WordPress a webhely mappájában, ezért csak egyes fájlok és mappák állíthatók vissza belőle."
+
+#: includes/Restore/Order.php
+msgid "Tick at least one file or folder."
+msgstr "Jelölj be legalább egy fájlt vagy mappát."
+
+#. translators: %s: number of files and folders
+#: includes/Restore/Order.php
+#, php-format
+msgid "These are too many: choose at most %s files and folders at once, or a folder that holds them."
+msgstr "Ez túl sok: egyszerre legfeljebb ennyi fájlt és mappát választhatsz: %s. Vagy válassz egy mappát, amelyben benne vannak."
+
+#: includes/Restore/Order.php
+msgid "This is not a part of this site."
+msgstr "Ez nem része ennek a webhelynek."
+
+#: includes/Restore/Order.php
+msgid "Stays as it is: it holds the present access to the database."
+msgstr "Változatlan marad: az adatbázis mostani hozzáférési adatait tartalmazza."
+
+#: includes/Restore/Order.php
+msgid "Stays as it is: this plugin runs the restore."
+msgstr "Változatlan marad: ez a bővítmény végzi a visszaállítást."
+
+#: includes/Restore/Order.php
+msgid "Stays as it is: this is another site."
+msgstr "Változatlan marad: ez egy másik webhely."
+
+#: includes/Restore/Order.php
+msgid "Part of WordPress, which this backup does not have in the folder of this site."
+msgstr "A WordPress része, az pedig ebben a mentésben nincs meg a webhely mappájában."
+
+#. translators: %s: WordPress version
+#: includes/Restore/Order.php
+#, php-format
+msgid "Part of WordPress %s, another version than the one of the site: it can only come back with all files."
+msgstr "A WordPress %s része, ami nem a webhely mostani verziója: csak az összes fájllal együtt kerülhet vissza."
