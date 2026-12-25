@@ -4,7 +4,7 @@ Tags: restore, backup, hosting backup, server backup
 Requires at least: 5.3
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.3.0
+Stable tag: 1.3.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -42,7 +42,7 @@ The plugin contacts no server on the internet. It talks to cpKamra on the same s
 
 = I am a hosting provider. How do I turn it on? =
 
-Turn on *Let customers restore from the WordPress plugin* in the settings of cpKamra in WHM (`wordpress.enabled` in the agent's configuration). It is off by default. With it on, every account that may use cpKamra may use this plugin. The agent's package brings this plugin along, for your own scripts and plugin sets: `/usr/local/cpkamra/share/wordpress/cpkamra-restore.zip`.
+Turn on *Let customers restore from the WordPress plugin* on the WordPress page of cpKamra in WHM (`wordpress.enabled` in the agent's configuration). It is off by default. With it on, every account that may use cpKamra may use this plugin. The same page installs this plugin on the WordPress sites of all accounts, when you start it, and on new sites, if you turn that on. For your own scripts and plugin sets the agent's package has it as `/usr/local/cpkamra/share/wordpress/cpkamra-restore.zip`.
 
 = What does a restore not change? =
 
@@ -87,10 +87,16 @@ cpKamra recognizes the account by the system user of PHP, so PHP has to run as t
 
 == Changelog ==
 
+= 1.3.1 =
+* No change in the plugin itself: the version of cpKamra 1.3.1, with which the hosting provider can install the plugin on the sites of the server.
+
 = 1.3.0 =
 * First version: restore a site, its database or single files and folders from the backups of cpKamra, download them, back up now, and a backup before automatic updates.
 
 == Upgrade Notice ==
+
+= 1.3.1 =
+No change in the plugin itself.
 
 = 1.3.0 =
 First version. It needs a cPanel server with cpKamra 1.3 or later, turned on by the hosting provider.
