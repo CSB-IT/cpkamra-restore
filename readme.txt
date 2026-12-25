@@ -4,7 +4,7 @@ Tags: restore, backup, hosting backup, server backup
 Requires at least: 5.3
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.3.1
+Stable tag: 1.3.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -68,6 +68,10 @@ No. While a restore waits or runs, the plugin tells WordPress to leave out that 
 
 Your hosting provider sets that, separately for "Back up now" and for the backups before updates. cpKamra tells the plugin what is left.
 
+= How many restores can I start? =
+
+As many as you need, unless your hosting provider set a limit. Then the page of each backup says how many are left, or from when the next one is possible. Restores that you start in cPanel count too; downloads do not.
+
 = Does it work on a multisite network? =
 
 Only on the main site of the main network, for super admins, because the sites of a network share their files and tables.
@@ -87,6 +91,9 @@ cpKamra recognizes the account by the system user of PHP, so PHP has to run as t
 
 == Changelog ==
 
+= 1.3.2 =
+* When the hosting provider limits the restores of an account, the page of a backup says how many are left.
+
 = 1.3.1 =
 * No change in the plugin itself: the version of cpKamra 1.3.1, with which the hosting provider can install the plugin on the sites of the server.
 
@@ -94,6 +101,9 @@ cpKamra recognizes the account by the system user of PHP, so PHP has to run as t
 * First version: restore a site, its database or single files and folders from the backups of cpKamra, download them, back up now, and a backup before automatic updates.
 
 == Upgrade Notice ==
+
+= 1.3.2 =
+Shows how many restores are left when the hosting provider limits them.
 
 = 1.3.1 =
 No change in the plugin itself.

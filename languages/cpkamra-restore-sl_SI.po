@@ -490,6 +490,12 @@ msgstr "cpKamra tega za to spletišče ne ponuja."
 msgid "Backup of %s"
 msgstr "Varnostna kopija: %s"
 
+#. translators: 1: number of restores left, 2: number of restores allowed, 3: number of hours
+#: includes/Admin/PointView.php
+#, php-format
+msgid "Restores you can still start: %1$d. Your hosting provider allows %2$d within %3$d hours."
+msgstr "Obnovitve, ki jih še lahko zaženeš: %1$d. Ponudnik gostovanja jih dovoljuje %2$d v %3$d urah."
+
 #: includes/Admin/PointView.php
 msgid "Restore the site"
 msgstr "Obnovi spletišče"
@@ -988,6 +994,10 @@ msgstr "varnostno kopiranje tvojega računa je že v čakalni vrsti ali poteka"
 #: includes/Agent/Messages.php
 msgid "you can start {n} backup(s) in 24 hours; try again later"
 msgstr "največje število varnostnih kopiranj, ki jih lahko zaženeš v 24 urah: {n}; poskusi znova pozneje"
+
+#: includes/Agent/Messages.php
+msgid "you have started all {n} restore(s) you may start within {hours} hours: the next one can be started from {time}"
+msgstr "vse obnovitve, ki jih lahko zaženeš v {hours} urah ({n}), so že zagnane: naslednjo lahko zaženeš od {time}"
 
 #: includes/Agent/Messages.php
 msgid "the backup service could not complete the request; the server administrator can see why in the cpkamrad log"

@@ -490,6 +490,12 @@ msgstr "cpKamra bietet dies für diese Website nicht an."
 msgid "Backup of %s"
 msgstr "Backup vom %s"
 
+#. translators: 1: number of restores left, 2: number of restores allowed, 3: number of hours
+#: includes/Admin/PointView.php
+#, php-format
+msgid "Restores you can still start: %1$d. Your hosting provider allows %2$d within %3$d hours."
+msgstr "Wiederherstellungen, die Sie noch starten können: %1$d. Ihr Hosting-Anbieter erlaubt %2$d innerhalb von %3$d Stunden."
+
 #: includes/Admin/PointView.php
 msgid "Restore the site"
 msgstr "Website wiederherstellen"
@@ -988,6 +994,10 @@ msgstr "ein Backup Ihres Kontos ist bereits in der Warteschlange oder läuft"
 #: includes/Agent/Messages.php
 msgid "you can start {n} backup(s) in 24 hours; try again later"
 msgstr "Backups, die Sie in 24 Stunden starten können: {n}; versuchen Sie es später erneut"
+
+#: includes/Agent/Messages.php
+msgid "you have started all {n} restore(s) you may start within {hours} hours: the next one can be started from {time}"
+msgstr "Sie haben alle Wiederherstellungen gestartet, die innerhalb von {hours} Stunden möglich sind ({n}): Die nächste kann ab {time} gestartet werden"
 
 #: includes/Agent/Messages.php
 msgid "the backup service could not complete the request; the server administrator can see why in the cpkamrad log"

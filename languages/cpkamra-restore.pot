@@ -489,6 +489,12 @@ msgstr ""
 msgid "Backup of %s"
 msgstr ""
 
+#. translators: 1: number of restores left, 2: number of restores allowed, 3: number of hours
+#: includes/Admin/PointView.php
+#, php-format
+msgid "Restores you can still start: %1$d. Your hosting provider allows %2$d within %3$d hours."
+msgstr ""
+
 #: includes/Admin/PointView.php
 msgid "Restore the site"
 msgstr ""
@@ -986,6 +992,10 @@ msgstr ""
 
 #: includes/Agent/Messages.php
 msgid "you can start {n} backup(s) in 24 hours; try again later"
+msgstr ""
+
+#: includes/Agent/Messages.php
+msgid "you have started all {n} restore(s) you may start within {hours} hours: the next one can be started from {time}"
 msgstr ""
 
 #: includes/Agent/Messages.php

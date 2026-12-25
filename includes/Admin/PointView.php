@@ -72,6 +72,11 @@ final class PointView {
 		$this->facts();
 		self::not_offered( $this->site );
 		$offered = RestorePage::may_write() && $this->site->can( 'restore' );
+		$limit   = $this->site->restore_limit();
+		if ( $offered && null !== $limit ) {
+			/* translators: 1: number of restores left, 2: number of restores allowed, 3: number of hours */
+			echo '<p class="description">' . esc_html( vsprintf( __( 'Restores you can still start: %1$d. Your hosting provider allows %2$d within %3$d hours.', 'cpkamra-restore' ), $limit ) ) . '</p>';
+		}
 		RestoreForm::render(
 			array( 'point' => $this->point->id() ),
 			function () use ( $offered ) {

@@ -70,6 +70,18 @@ final class SiteInfo {
 	}
 
 	/**
+	 * What the account's restore limit leaves: how many it can still start,
+	 * how many it may, and within how many hours; null without a limit.
+	 *
+	 * @return array{int,int,int}|null
+	 */
+	public function restore_limit(): ?array {
+		$restore = $this->capability( 'restore' );
+		$limit   = Json::number( $restore, 'limit' );
+		return $limit > 0 ? array( Json::number( $restore, 'left' ), $limit, Json::number( $restore, 'period_hours' ) ) : null;
+	}
+
+	/**
 	 * The other sites below the site's folders, which are not part of it:
 	 * their paths, each with the domains it has.
 	 *

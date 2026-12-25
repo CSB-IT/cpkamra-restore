@@ -490,6 +490,12 @@ msgstr "A cpKamra ezt ennél a webhelynél nem kínálja."
 msgid "Backup of %s"
 msgstr "Mentés: %s"
 
+#. translators: 1: number of restores left, 2: number of restores allowed, 3: number of hours
+#: includes/Admin/PointView.php
+#, php-format
+msgid "Restores you can still start: %1$d. Your hosting provider allows %2$d within %3$d hours."
+msgstr "Ennyi visszaállítást indíthatsz még: %1$d. A tárhelyszolgáltatód %3$d órán belül ennyit engedélyez: %2$d."
+
 #: includes/Admin/PointView.php
 msgid "Restore the site"
 msgstr "A webhely visszaállítása"
@@ -988,6 +994,10 @@ msgstr "a fiókod mentése már sorban áll vagy fut"
 #: includes/Agent/Messages.php
 msgid "you can start {n} backup(s) in 24 hours; try again later"
 msgstr "24 óránként legfeljebb ennyi mentést indíthatsz: {n}; próbáld újra később"
+
+#: includes/Agent/Messages.php
+msgid "you have started all {n} restore(s) you may start within {hours} hours: the next one can be started from {time}"
+msgstr "{hours} órán belül ennyi visszaállítást indíthatsz, és mindet elindítottad: {n}; a következő ekkortól indítható: {time}"
 
 #: includes/Agent/Messages.php
 msgid "the backup service could not complete the request; the server administrator can see why in the cpkamrad log"

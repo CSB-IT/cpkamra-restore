@@ -46,6 +46,7 @@ final class Messages {
 			'the {n} backup(s) before WordPress updates that this account has in 24 hours are used' => __( 'the {n} backup(s) before WordPress updates that this account has in 24 hours are used', 'cpkamra-restore' ),
 			'a backup of your account is already queued or running' => __( 'a backup of your account is already queued or running', 'cpkamra-restore' ),
 			'you can start {n} backup(s) in 24 hours; try again later' => __( 'you can start {n} backup(s) in 24 hours; try again later', 'cpkamra-restore' ),
+			'you have started all {n} restore(s) you may start within {hours} hours: the next one can be started from {time}' => __( 'you have started all {n} restore(s) you may start within {hours} hours: the next one can be started from {time}', 'cpkamra-restore' ),
 			'the backup service could not complete the request; the server administrator can see why in the cpkamrad log' => __( 'the backup service could not complete the request; the server administrator can see why in the cpkamrad log', 'cpkamra-restore' ),
 			'the request names no database'                => __( 'the request names no database', 'cpkamra-restore' ),
 			'the MySQL server of this site cannot be checked right now; the server administrator can see why in the cpkamrad log' => __( 'the MySQL server of this site cannot be checked right now; the server administrator can see why in the cpkamrad log', 'cpkamra-restore' ),
