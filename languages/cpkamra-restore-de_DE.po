@@ -1212,6 +1212,10 @@ msgid "not enough free space in {dir} for a safety copy of {db} (database data {
 msgstr "nicht genug freier Speicherplatz in {dir} für eine Sicherheitskopie von {db} (Datenbankdaten {size}; etwa {need} nötig, {free} frei)"
 
 #: includes/Agent/Messages.php
+msgid "this server has moved to another storage since this was asked for: the backup is on the storage of before"
+msgstr "dieser Server ist seit der Anforderung auf einen anderen Speicher umgezogen: Das Backup liegt auf dem alten Speicher"
+
+#: includes/Agent/Messages.php
 msgid "the restore was ended: its process was stopped by a signal"
 msgstr "die Wiederherstellung wurde beendet: Ihr Prozess wurde durch ein Signal gestoppt"
 

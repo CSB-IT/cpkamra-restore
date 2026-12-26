@@ -1212,6 +1212,10 @@ msgid "not enough free space in {dir} for a safety copy of {db} (database data {
 msgstr "v {dir} ni dovolj prostora za zaščitno kopijo baze podatkov {db} (podatki baze: {size}; potrebno približno {need}, prosto {free})"
 
 #: includes/Agent/Messages.php
+msgid "this server has moved to another storage since this was asked for: the backup is on the storage of before"
+msgstr "ta strežnik se je po tej zahtevi preselil v drugo shrambo: varnostna kopija je v prejšnji shrambi"
+
+#: includes/Agent/Messages.php
 msgid "the restore was ended: its process was stopped by a signal"
 msgstr "obnovitev je bila prekinjena: njen proces je ustavil signal"
 

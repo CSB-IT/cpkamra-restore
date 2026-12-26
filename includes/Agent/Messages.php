@@ -100,6 +100,7 @@ final class Messages {
 			'database {db} restored from {time} into {target}' => __( 'database {db} restored from {time} into {target}', 'cpkamra-restore' ),
 			'database {db} does not exist any more; restore it into a new database' => __( 'database {db} does not exist any more; restore it into a new database', 'cpkamra-restore' ),
 			'not enough free space in {dir} for a safety copy of {db} (database data {size}; about {need} needed, {free} free)' => __( 'not enough free space in {dir} for a safety copy of {db} (database data {size}; about {need} needed, {free} free)', 'cpkamra-restore' ),
+			'this server has moved to another storage since this was asked for: the backup is on the storage of before' => __( 'this server has moved to another storage since this was asked for: the backup is on the storage of before', 'cpkamra-restore' ),
 			'the restore was ended: its process was stopped by a signal' => __( 'the restore was ended: its process was stopped by a signal', 'cpkamra-restore' ),
 			'the restore was ended: its process made no progress' => __( 'the restore was ended: its process made no progress', 'cpkamra-restore' ),
 			'the restore was ended: its process was killed' => __( 'the restore was ended: its process was killed', 'cpkamra-restore' ),
