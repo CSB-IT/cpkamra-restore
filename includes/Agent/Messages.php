@@ -69,6 +69,8 @@ final class Messages {
 			'some folders could not be read to look for other sites in them' => __( 'some folders could not be read to look for other sites in them', 'cpkamra-restore' ),
 			'cPanel\'s list of the document roots could not be read, so only other WordPress sites are found' => __( 'cPanel\'s list of the document roots could not be read, so only other WordPress sites are found', 'cpkamra-restore' ),
 			'the files are from {files}, the database is from {database}: they may not belong together' => __( 'the files are from {files}, the database is from {database}: they may not belong together', 'cpkamra-restore' ),
+			'this backup was repaired: some files are missing' => __( 'this backup was repaired: some files are missing', 'cpkamra-restore' ),
+			'this backup was repaired, some files are missing from it: what it does not have was left in place, not deleted' => __( 'this backup was repaired, some files are missing from it: what it does not have was left in place, not deleted', 'cpkamra-restore' ),
 			'this folder is not part of the WordPress site' => __( 'this folder is not part of the WordPress site', 'cpkamra-restore' ),
 			'wp-config.php cannot be downloaded from WordPress: it holds the password of the site\'s database' => __( 'wp-config.php cannot be downloaded from WordPress: it holds the password of the site\'s database', 'cpkamra-restore' ),
 			'this file or folder belongs to another site of the account' => __( 'this file or folder belongs to another site of the account', 'cpkamra-restore' ),

@@ -4,7 +4,7 @@ Tags: restore, backup, hosting backup, server backup
 Requires at least: 5.3
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.4.0
+Stable tag: 1.5.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -91,6 +91,9 @@ cpKamra recognizes the account by the system user of PHP, so PHP has to run as t
 
 == Changelog ==
 
+= 1.5.0 =
+* When the hosting provider had to repair a backup and some files are missing from it, the backup says so, and a restore leaves those files of the site in place.
+
 = 1.4.0 =
 * A clear message when the backup is on the storage the server used before it moved to another one.
 
@@ -104,6 +107,9 @@ cpKamra recognizes the account by the system user of PHP, so PHP has to run as t
 * First version: restore a site, its database or single files and folders from the backups of cpKamra, download them, back up now, and a backup before automatic updates.
 
 == Upgrade Notice ==
+
+= 1.5.0 =
+Shows when a backup had to be repaired and lacks some files.
 
 = 1.4.0 =
 A clearer message after the server has moved to another storage.

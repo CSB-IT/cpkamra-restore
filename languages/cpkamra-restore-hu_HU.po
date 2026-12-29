@@ -1088,6 +1088,14 @@ msgid "the files are from {files}, the database is from {database}: they may not
 msgstr "a fájlok mentése {files}, az adatbázisé {database}: lehet, hogy nem tartoznak össze"
 
 #: includes/Agent/Messages.php
+msgid "this backup was repaired: some files are missing"
+msgstr "ezt a mentést javítani kellett: néhány fájl hiányzik belőle"
+
+#: includes/Agent/Messages.php
+msgid "this backup was repaired, some files are missing from it: what it does not have was left in place, not deleted"
+msgstr "ezt a mentést javítani kellett, néhány fájl hiányzik belőle: ami nincs benne, az a helyén maradt, nem törlődött"
+
+#: includes/Agent/Messages.php
 msgid "this folder is not part of the WordPress site"
 msgstr "ez a mappa nem része a WordPress-webhelynek"
 

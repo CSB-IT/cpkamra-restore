@@ -1088,6 +1088,14 @@ msgid "the files are from {files}, the database is from {database}: they may not
 msgstr "datoteke so iz kopije {files}, baza podatkov pa iz kopije {database}: morda ne sodijo skupaj"
 
 #: includes/Agent/Messages.php
+msgid "this backup was repaired: some files are missing"
+msgstr "ta varnostna kopija je bila popravljena: nekatere datoteke manjkajo"
+
+#: includes/Agent/Messages.php
+msgid "this backup was repaired, some files are missing from it: what it does not have was left in place, not deleted"
+msgstr "ta varnostna kopija je bila popravljena, nekatere datoteke v njej manjkajo: česar nima, je ostalo na svojem mestu in ni bilo izbrisano"
+
+#: includes/Agent/Messages.php
 msgid "this folder is not part of the WordPress site"
 msgstr "ta mapa ni del spletišča WordPress"
 

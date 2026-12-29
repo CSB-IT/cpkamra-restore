@@ -1087,6 +1087,14 @@ msgid "the files are from {files}, the database is from {database}: they may not
 msgstr ""
 
 #: includes/Agent/Messages.php
+msgid "this backup was repaired: some files are missing"
+msgstr ""
+
+#: includes/Agent/Messages.php
+msgid "this backup was repaired, some files are missing from it: what it does not have was left in place, not deleted"
+msgstr ""
+
+#: includes/Agent/Messages.php
 msgid "this folder is not part of the WordPress site"
 msgstr ""
 
