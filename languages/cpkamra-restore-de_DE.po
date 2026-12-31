@@ -1076,6 +1076,18 @@ msgid "some folders lie too deep to look into them for other sites"
 msgstr "einige Ordner liegen zu tief, um in ihnen nach anderen Websites zu suchen"
 
 #: includes/Agent/Messages.php
+msgid "there are too many other sites in the folders of this one to find them all"
+msgstr "in den Ordnern dieser Website liegen zu viele andere Websites, um sie alle zu finden"
+
+#: includes/Agent/Messages.php
+msgid "a WordPress site of this account is being looked at already; wait until that has finished and try again"
+msgstr "eine WordPress-Website dieses Kontos wird bereits untersucht; warten Sie, bis das beendet ist, und versuchen Sie es erneut"
+
+#: includes/Agent/Messages.php
+msgid "this is too much for one request: choose fewer files, or the folder they are in"
+msgstr "das ist zu viel für eine Anfrage: Wählen Sie weniger Dateien oder den Ordner, in dem sie liegen"
+
+#: includes/Agent/Messages.php
 msgid "some folders could not be read to look for other sites in them"
 msgstr "einige Ordner konnten nicht gelesen werden, um in ihnen nach anderen Websites zu suchen"
 
@@ -1106,6 +1118,14 @@ msgstr "wp-config.php kann nicht aus WordPress heruntergeladen werden: Die Datei
 #: includes/Agent/Messages.php
 msgid "this file or folder belongs to another site of the account"
 msgstr "diese Datei oder dieser Ordner gehört zu einer anderen Website des Kontos"
+
+#: includes/Agent/Messages.php
+msgid "there are too many other sites in this folder to leave them all out of the download"
+msgstr "in diesem Ordner liegen zu viele andere Websites, um sie alle aus dem Download wegzulassen"
+
+#: includes/Agent/Messages.php
+msgid "cPanel's list of the account's domains could not be read completely, so the folders of other domains cannot be told from the site's own; try again later"
+msgstr "die cPanel-Liste der Domains des Kontos konnte nicht vollständig gelesen werden, deshalb lassen sich die Ordner anderer Domains nicht von denen der Website unterscheiden; versuchen Sie es später erneut"
 
 #: includes/Agent/Messages.php
 msgid "this file or folder is not in this backup"
@@ -1166,6 +1186,10 @@ msgstr "Snapshot nicht in den Backups dieses Kontos gefunden"
 #: includes/Agent/Messages.php
 msgid "bad snapshot id"
 msgstr "ungültige Snapshot-ID"
+
+#: includes/Agent/Messages.php
+msgid "this short snapshot id fits more than one backup: give the whole id"
+msgstr "diese kurze Snapshot-ID passt zu mehr als einem Backup: Geben Sie die vollständige ID an"
 
 #: includes/Agent/Messages.php
 msgid "choose a snapshot"

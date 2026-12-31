@@ -1075,6 +1075,18 @@ msgid "some folders lie too deep to look into them for other sites"
 msgstr ""
 
 #: includes/Agent/Messages.php
+msgid "there are too many other sites in the folders of this one to find them all"
+msgstr ""
+
+#: includes/Agent/Messages.php
+msgid "a WordPress site of this account is being looked at already; wait until that has finished and try again"
+msgstr ""
+
+#: includes/Agent/Messages.php
+msgid "this is too much for one request: choose fewer files, or the folder they are in"
+msgstr ""
+
+#: includes/Agent/Messages.php
 msgid "some folders could not be read to look for other sites in them"
 msgstr ""
 
@@ -1104,6 +1116,14 @@ msgstr ""
 
 #: includes/Agent/Messages.php
 msgid "this file or folder belongs to another site of the account"
+msgstr ""
+
+#: includes/Agent/Messages.php
+msgid "there are too many other sites in this folder to leave them all out of the download"
+msgstr ""
+
+#: includes/Agent/Messages.php
+msgid "cPanel's list of the account's domains could not be read completely, so the folders of other domains cannot be told from the site's own; try again later"
 msgstr ""
 
 #: includes/Agent/Messages.php
@@ -1164,6 +1184,10 @@ msgstr ""
 
 #: includes/Agent/Messages.php
 msgid "bad snapshot id"
+msgstr ""
+
+#: includes/Agent/Messages.php
+msgid "this short snapshot id fits more than one backup: give the whole id"
 msgstr ""
 
 #: includes/Agent/Messages.php

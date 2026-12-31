@@ -1076,6 +1076,18 @@ msgid "some folders lie too deep to look into them for other sites"
 msgstr "nekatere mape so pregloboko, da bi v njih iskali druga spletišča"
 
 #: includes/Agent/Messages.php
+msgid "there are too many other sites in the folders of this one to find them all"
+msgstr "v mapah tega spletišča je preveč drugih spletišč, da bi našli vsa"
+
+#: includes/Agent/Messages.php
+msgid "a WordPress site of this account is being looked at already; wait until that has finished and try again"
+msgstr "eno od spletišč WordPress tega računa se že pregleduje; počakaj, da se konča, in poskusi znova"
+
+#: includes/Agent/Messages.php
+msgid "this is too much for one request: choose fewer files, or the folder they are in"
+msgstr "to je preveč za eno zahtevo: izberi manj datotek ali mapo, v kateri so"
+
+#: includes/Agent/Messages.php
 msgid "some folders could not be read to look for other sites in them"
 msgstr "nekaterih map ni bilo mogoče prebrati, zato v njih ni bilo mogoče iskati drugih spletišč"
 
@@ -1106,6 +1118,14 @@ msgstr "datoteke wp-config.php ni mogoče prenesti iz WordPressa: vsebuje geslo 
 #: includes/Agent/Messages.php
 msgid "this file or folder belongs to another site of the account"
 msgstr "ta datoteka ali mapa pripada drugemu spletišču računa"
+
+#: includes/Agent/Messages.php
+msgid "there are too many other sites in this folder to leave them all out of the download"
+msgstr "v tej mapi je preveč drugih spletišč, da bi lahko vsa izpustili iz prenosa"
+
+#: includes/Agent/Messages.php
+msgid "cPanel's list of the account's domains could not be read completely, so the folders of other domains cannot be told from the site's own; try again later"
+msgstr "cPanelovega seznama domen računa ni bilo mogoče v celoti prebrati, zato map drugih domen ni mogoče ločiti od map spletišča; poskusi znova pozneje"
 
 #: includes/Agent/Messages.php
 msgid "this file or folder is not in this backup"
@@ -1166,6 +1186,10 @@ msgstr "varnostne kopije med kopijami tega računa ni mogoče najti"
 #: includes/Agent/Messages.php
 msgid "bad snapshot id"
 msgstr "napačen ID varnostne kopije"
+
+#: includes/Agent/Messages.php
+msgid "this short snapshot id fits more than one backup: give the whole id"
+msgstr "ta kratki ID se ujema z več varnostnimi kopijami: vnesi celoten ID"
 
 #: includes/Agent/Messages.php
 msgid "choose a snapshot"

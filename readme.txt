@@ -4,7 +4,7 @@ Tags: restore, backup, hosting backup, server backup
 Requires at least: 5.3
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.5.0
+Stable tag: 1.5.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -91,6 +91,10 @@ cpKamra recognizes the account by the system user of PHP, so PHP has to run as t
 
 == Changelog ==
 
+= 1.5.1 =
+* A restore of all files no longer empties a content folder that you renamed after the backup (`WP_CONTENT_DIR`): it is refused, and nothing changes. It needs cpKamra 1.5.1 on the server.
+* Clear messages when a download is refused: when the list of the account's domains cannot be read in full, when too many files are chosen at once, or when too many other sites are in the folders of this one.
+
 = 1.5.0 =
 * When the hosting provider had to repair a backup and some files are missing from it, the backup says so, and a restore leaves those files of the site in place.
 
@@ -108,17 +112,14 @@ cpKamra recognizes the account by the system user of PHP, so PHP has to run as t
 
 == Upgrade Notice ==
 
+= 1.5.1 =
+Protects a renamed content folder in a restore of all files.
+
 = 1.5.0 =
 Shows when a backup had to be repaired and lacks some files.
 
 = 1.4.0 =
 A clearer message after the server has moved to another storage.
-
-= 1.3.2 =
-Shows how many restores are left when the hosting provider limits them.
-
-= 1.3.1 =
-No change in the plugin itself.
 
 = 1.3.0 =
 First version. It needs a cPanel server with cpKamra 1.3 or later, turned on by the hosting provider.

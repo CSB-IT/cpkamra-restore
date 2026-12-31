@@ -27,6 +27,8 @@ final class Roots {
 	private $left_out = array();
 	/** @var bool */
 	private $config_above;
+	/** @var string */
+	private $content = '';
 
 	public function __construct( Environment $env ) {
 		$abspath            = self::real( $env->abspath() );
@@ -41,6 +43,7 @@ final class Roots {
 				$this->left_out[] = $content;
 			}
 		}
+		$this->content = $this->covers( $content ) ? $content : '';
 		foreach ( $env->other_dirs() as $dir ) {
 			$dir = '' === $dir ? '' : self::real( $dir );
 			if ( '' !== $dir && self::is_dir( $dir ) && ! $this->covers( $dir ) && ! in_array( $dir, $this->left_out, true ) ) {
@@ -56,6 +59,14 @@ final class Roots {
 	 */
 	public function roots(): array {
 		return $this->roots;
+	}
+
+	/**
+	 * The content directory (wp-content, or whatever WP_CONTENT_DIR names);
+	 * '' when it is not in the roots.
+	 */
+	public function content(): string {
+		return $this->content;
 	}
 
 	/**

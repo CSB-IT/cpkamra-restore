@@ -15,6 +15,7 @@ use CPKamra\Agent\Messages;
 use CPKamra\Agent\Point;
 use CPKamra\Agent\SiteInfo;
 use CPKamra\Site\Path;
+use CPKamra\Site\Roots;
 use CPKamra\Site\WpEnvironment;
 
 /**
@@ -223,6 +224,13 @@ final class Order {
 		}
 		if ( self::FILES !== $scope ) {
 			$request['db_snapshot'] = $this->point->database();
+		}
+		if ( self::DATABASE !== $scope && $this->site->takes_content_dir() ) {
+			// all files of a backup without this folder would empty it
+			$content = ( new Roots( new WpEnvironment() ) )->content();
+			if ( '' !== $content ) {
+				$request['content_dir'] = bin2hex( $content );
+			}
 		}
 		// what keeps this plugin active in the restored database
 		$request['network_active']    = is_multisite() && array_key_exists( $basename, (array) get_site_option( 'active_sitewide_plugins', array() ) );

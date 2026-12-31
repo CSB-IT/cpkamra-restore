@@ -63,6 +63,14 @@ final class SiteInfo {
 	}
 
 	/**
+	 * Whether a restore may name the site's content folder; an agent before
+	 * 1.5.1 refuses a request with a field that it does not know.
+	 */
+	public function takes_content_dir(): bool {
+		return true === ( $this->capability( 'restore' )['content_dir'] ?? false );
+	}
+
+	/**
 	 * Why not.
 	 */
 	public function reason( string $what ): ?Text {
